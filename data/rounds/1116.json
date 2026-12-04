@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1116,
+  "drawDate": "2024-04-20",
+  "numbers": [
+    15,
+    16,
+    17,
+    25,
+    30,
+    31
+  ],
+  "bonus": 32,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2695000238,
+      "totalAmount": 26950002380
+    },
+    {
+      "rank": 2,
+      "winners": 114,
+      "amountPerWinner": 39400589,
+      "totalAmount": 4491667146
+    },
+    {
+      "rank": 3,
+      "winners": 2896,
+      "amountPerWinner": 1550991,
+      "totalAmount": 4491669936
+    },
+    {
+      "rank": 4,
+      "winners": 145548,
+      "amountPerWinner": 50000,
+      "totalAmount": 7277400000
+    },
+    {
+      "rank": 5,
+      "winners": 2444108,
+      "amountPerWinner": 5000,
+      "totalAmount": 12220540000
+    }
+  ],
+  "totalSales": 110862553000
+}

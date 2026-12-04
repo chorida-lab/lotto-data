@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 201,
+  "drawDate": "2006-10-07",
+  "numbers": [
+    3,
+    11,
+    24,
+    38,
+    39,
+    44
+  ],
+  "bonus": 26,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 1,
+      "amountPerWinner": 9719465400,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 37,
+      "amountPerWinner": 43781376,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1347,
+      "amountPerWinner": 1202607,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 61045,
+      "amountPerWinner": 53073,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 985655,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 42254768000
+}

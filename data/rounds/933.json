@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 933,
+  "drawDate": "2020-10-17",
+  "numbers": [
+    23,
+    27,
+    29,
+    31,
+    36,
+    45
+  ],
+  "bonus": 37,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2927797079,
+      "totalAmount": 23422376632
+    },
+    {
+      "rank": 2,
+      "winners": 63,
+      "amountPerWinner": 61963960,
+      "totalAmount": 3903729480
+    },
+    {
+      "rank": 3,
+      "winners": 2215,
+      "amountPerWinner": 1762407,
+      "totalAmount": 3903731505
+    },
+    {
+      "rank": 4,
+      "winners": 114043,
+      "amountPerWinner": 50000,
+      "totalAmount": 5702150000
+    },
+    {
+      "rank": 5,
+      "winners": 1962088,
+      "amountPerWinner": 5000,
+      "totalAmount": 9810440000
+    }
+  ],
+  "totalSales": 93484851000
+}

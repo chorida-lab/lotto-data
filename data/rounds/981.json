@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 981,
+  "drawDate": "2021-09-18",
+  "numbers": [
+    27,
+    36,
+    37,
+    41,
+    43,
+    45
+  ],
+  "bonus": 32,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 13,
+      "amountPerWinner": 1992863193,
+      "totalAmount": 25907221509
+    },
+    {
+      "rank": 2,
+      "winners": 65,
+      "amountPerWinner": 66428774,
+      "totalAmount": 4317870310
+    },
+    {
+      "rank": 3,
+      "winners": 2824,
+      "amountPerWinner": 1528991,
+      "totalAmount": 4317870584
+    },
+    {
+      "rank": 4,
+      "winners": 136630,
+      "amountPerWinner": 50000,
+      "totalAmount": 6831500000
+    },
+    {
+      "rank": 5,
+      "winners": 2289650,
+      "amountPerWinner": 5000,
+      "totalAmount": 11448250000
+    }
+  ],
+  "totalSales": 105645424000
+}

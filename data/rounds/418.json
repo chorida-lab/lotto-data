@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 418,
+  "drawDate": "2010-12-04",
+  "numbers": [
+    11,
+    13,
+    15,
+    26,
+    28,
+    34
+  ],
+  "bonus": 31,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1435649766,
+      "totalAmount": 11485198125
+    },
+    {
+      "rank": 2,
+      "winners": 46,
+      "amountPerWinner": 41613037,
+      "totalAmount": 1914199688
+    },
+    {
+      "rank": 3,
+      "winners": 1316,
+      "amountPerWinner": 1454560,
+      "totalAmount": 1914199688
+    },
+    {
+      "rank": 4,
+      "winners": 61748,
+      "amountPerWinner": 50000,
+      "totalAmount": 3087400000
+    },
+    {
+      "rank": 5,
+      "winners": 1025606,
+      "amountPerWinner": 5000,
+      "totalAmount": 5128030000
+    }
+  ],
+  "totalSales": 47058055000
+}

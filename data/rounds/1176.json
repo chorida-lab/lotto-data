@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1176,
+  "drawDate": "2025-06-14",
+  "numbers": [
+    7,
+    9,
+    11,
+    21,
+    30,
+    35
+  ],
+  "bonus": 29,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 13,
+      "amountPerWinner": 2052166154,
+      "totalAmount": 26678160002
+    },
+    {
+      "rank": 2,
+      "winners": 89,
+      "amountPerWinner": 49959102,
+      "totalAmount": 4446360078
+    },
+    {
+      "rank": 3,
+      "winners": 3533,
+      "amountPerWinner": 1258523,
+      "totalAmount": 4446361759
+    },
+    {
+      "rank": 4,
+      "winners": 171545,
+      "amountPerWinner": 50000,
+      "totalAmount": 8577250000
+    },
+    {
+      "rank": 5,
+      "winners": 2746919,
+      "amountPerWinner": 5000,
+      "totalAmount": 13734595000
+    }
+  ],
+  "totalSales": 115765450000
+}

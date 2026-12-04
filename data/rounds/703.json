@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 703,
+  "drawDate": "2016-05-21",
+  "numbers": [
+    10,
+    28,
+    31,
+    33,
+    41,
+    44
+  ],
+  "bonus": 21,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 3235784100,
+      "totalAmount": 16178920500
+    },
+    {
+      "rank": 2,
+      "winners": 51,
+      "amountPerWinner": 52872290,
+      "totalAmount": 2696486790
+    },
+    {
+      "rank": 3,
+      "winners": 1719,
+      "amountPerWinner": 1568637,
+      "totalAmount": 2696487003
+    },
+    {
+      "rank": 4,
+      "winners": 84194,
+      "amountPerWinner": 50000,
+      "totalAmount": 4209700000
+    },
+    {
+      "rank": 5,
+      "winners": 1416580,
+      "amountPerWinner": 5000,
+      "totalAmount": 7082900000
+    }
+  ],
+  "totalSales": 65728988000
+}

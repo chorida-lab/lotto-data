@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 427,
+  "drawDate": "2011-02-05",
+  "numbers": [
+    6,
+    7,
+    15,
+    24,
+    28,
+    30
+  ],
+  "bonus": 21,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 1,
+      "amountPerWinner": 12571445625,
+      "totalAmount": 12571445625
+    },
+    {
+      "rank": 2,
+      "winners": 33,
+      "amountPerWinner": 63492150,
+      "totalAmount": 2095240938
+    },
+    {
+      "rank": 3,
+      "winners": 1415,
+      "amountPerWinner": 1480736,
+      "totalAmount": 2095240938
+    },
+    {
+      "rank": 4,
+      "winners": 71400,
+      "amountPerWinner": 50000,
+      "totalAmount": 3570000000
+    },
+    {
+      "rank": 5,
+      "winners": 1184720,
+      "amountPerWinner": 5000,
+      "totalAmount": 5923600000
+    }
+  ],
+  "totalSales": 52511055000
+}

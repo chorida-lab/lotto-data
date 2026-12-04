@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 615,
+  "drawDate": "2014-09-13",
+  "numbers": [
+    10,
+    17,
+    18,
+    19,
+    23,
+    27
+  ],
+  "bonus": 35,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 1535062417,
+      "totalAmount": 13815561753
+    },
+    {
+      "rank": 2,
+      "winners": 31,
+      "amountPerWinner": 74277214,
+      "totalAmount": 2302593634
+    },
+    {
+      "rank": 3,
+      "winners": 1670,
+      "amountPerWinner": 1378799,
+      "totalAmount": 2302594330
+    },
+    {
+      "rank": 4,
+      "winners": 83981,
+      "amountPerWinner": 50000,
+      "totalAmount": 4199050000
+    },
+    {
+      "rank": 5,
+      "winners": 1383278,
+      "amountPerWinner": 5000,
+      "totalAmount": 6916390000
+    }
+  ],
+  "totalSales": 59072378000
+}

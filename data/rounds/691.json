@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 691,
+  "drawDate": "2016-02-27",
+  "numbers": [
+    15,
+    27,
+    33,
+    35,
+    43,
+    45
+  ],
+  "bonus": 16,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 2839296750,
+      "totalAmount": 17035780500
+    },
+    {
+      "rank": 2,
+      "winners": 31,
+      "amountPerWinner": 91590218,
+      "totalAmount": 2839296758
+    },
+    {
+      "rank": 3,
+      "winners": 1708,
+      "amountPerWinner": 1662352,
+      "totalAmount": 2839297216
+    },
+    {
+      "rank": 4,
+      "winners": 86063,
+      "amountPerWinner": 50000,
+      "totalAmount": 4303150000
+    },
+    {
+      "rank": 5,
+      "winners": 1455528,
+      "amountPerWinner": 5000,
+      "totalAmount": 7277640000
+    }
+  ],
+  "totalSales": 68590328000
+}

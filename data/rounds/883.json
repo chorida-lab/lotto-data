@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 883,
+  "drawDate": "2019-11-02",
+  "numbers": [
+    9,
+    18,
+    32,
+    33,
+    37,
+    44
+  ],
+  "bonus": 22,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 15,
+      "amountPerWinner": 1360519525,
+      "totalAmount": 20407792875
+    },
+    {
+      "rank": 2,
+      "winners": 65,
+      "amountPerWinner": 52327675,
+      "totalAmount": 3401298875
+    },
+    {
+      "rank": 3,
+      "winners": 2538,
+      "amountPerWinner": 1340150,
+      "totalAmount": 3401300700
+    },
+    {
+      "rank": 4,
+      "winners": 119613,
+      "amountPerWinner": 50000,
+      "totalAmount": 5980650000
+    },
+    {
+      "rank": 5,
+      "winners": 1924209,
+      "amountPerWinner": 5000,
+      "totalAmount": 9621045000
+    }
+  ],
+  "totalSales": 85624171000
+}

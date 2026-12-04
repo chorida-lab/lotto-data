@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 911,
+  "drawDate": "2020-05-16",
+  "numbers": [
+    4,
+    5,
+    12,
+    14,
+    32,
+    42
+  ],
+  "bonus": 35,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2113538625,
+      "totalAmount": 21135386250
+    },
+    {
+      "rank": 2,
+      "winners": 58,
+      "amountPerWinner": 60733869,
+      "totalAmount": 3522564402
+    },
+    {
+      "rank": 3,
+      "winners": 2571,
+      "amountPerWinner": 1370115,
+      "totalAmount": 3522565665
+    },
+    {
+      "rank": 4,
+      "winners": 123236,
+      "amountPerWinner": 50000,
+      "totalAmount": 6161800000
+    },
+    {
+      "rank": 5,
+      "winners": 2064778,
+      "amountPerWinner": 5000,
+      "totalAmount": 10323890000
+    }
+  ],
+  "totalSales": 89332410000
+}

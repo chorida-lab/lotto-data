@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 995,
+  "drawDate": "2021-12-25",
+  "numbers": [
+    1,
+    4,
+    13,
+    29,
+    38,
+    39
+  ],
+  "bonus": 7,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 3447271875,
+      "totalAmount": 24130903125
+    },
+    {
+      "rank": 2,
+      "winners": 69,
+      "amountPerWinner": 58287206,
+      "totalAmount": 4021817214
+    },
+    {
+      "rank": 3,
+      "winners": 2793,
+      "amountPerWinner": 1439964,
+      "totalAmount": 4021819452
+    },
+    {
+      "rank": 4,
+      "winners": 138372,
+      "amountPerWinner": 50000,
+      "totalAmount": 6918600000
+    },
+    {
+      "rank": 5,
+      "winners": 2269218,
+      "amountPerWinner": 5000,
+      "totalAmount": 11346090000
+    }
+  ],
+  "totalSales": 100878455000
+}

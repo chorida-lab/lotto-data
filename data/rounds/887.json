@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 887,
+  "drawDate": "2019-11-30",
+  "numbers": [
+    8,
+    14,
+    17,
+    27,
+    36,
+    45
+  ],
+  "bonus": 10,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2535268688,
+      "totalAmount": 20282149504
+    },
+    {
+      "rank": 2,
+      "winners": 66,
+      "amountPerWinner": 51217550,
+      "totalAmount": 3380358300
+    },
+    {
+      "rank": 3,
+      "winners": 2388,
+      "amountPerWinner": 1415561,
+      "totalAmount": 3380359668
+    },
+    {
+      "rank": 4,
+      "winners": 114719,
+      "amountPerWinner": 50000,
+      "totalAmount": 5735950000
+    },
+    {
+      "rank": 5,
+      "winners": 1885924,
+      "amountPerWinner": 5000,
+      "totalAmount": 9429620000
+    }
+  ],
+  "totalSales": 84416872000
+}

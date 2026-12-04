@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 533,
+  "drawDate": "2013-02-16",
+  "numbers": [
+    9,
+    14,
+    15,
+    17,
+    31,
+    33
+  ],
+  "bonus": 23,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1785671579,
+      "totalAmount": 14285372625
+    },
+    {
+      "rank": 2,
+      "winners": 44,
+      "amountPerWinner": 54111260,
+      "totalAmount": 2380895438
+    },
+    {
+      "rank": 3,
+      "winners": 1517,
+      "amountPerWinner": 1569477,
+      "totalAmount": 2380895438
+    },
+    {
+      "rank": 4,
+      "winners": 78509,
+      "amountPerWinner": 50000,
+      "totalAmount": 3925450000
+    },
+    {
+      "rank": 5,
+      "winners": 1333013,
+      "amountPerWinner": 5000,
+      "totalAmount": 6665065000
+    }
+  ],
+  "totalSales": 59275357000
+}

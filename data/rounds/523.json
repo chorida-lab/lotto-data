@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 523,
+  "drawDate": "2012-12-08",
+  "numbers": [
+    1,
+    4,
+    37,
+    38,
+    40,
+    45
+  ],
+  "bonus": 7,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 1780355840,
+      "totalAmount": 12462490875
+    },
+    {
+      "rank": 2,
+      "winners": 43,
+      "amountPerWinner": 48304229,
+      "totalAmount": 2077081813
+    },
+    {
+      "rank": 3,
+      "winners": 1557,
+      "amountPerWinner": 1334029,
+      "totalAmount": 2077081813
+    },
+    {
+      "rank": 4,
+      "winners": 79706,
+      "amountPerWinner": 50000,
+      "totalAmount": 3985300000
+    },
+    {
+      "rank": 5,
+      "winners": 1247454,
+      "amountPerWinner": 5000,
+      "totalAmount": 6237270000
+    }
+  ],
+  "totalSales": 53678449000
+}

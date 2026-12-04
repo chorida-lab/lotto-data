@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 450,
+  "drawDate": "2011-07-16",
+  "numbers": [
+    6,
+    14,
+    19,
+    21,
+    23,
+    31
+  ],
+  "bonus": 13,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 1990391625,
+      "totalAmount": 11942349750
+    },
+    {
+      "rank": 2,
+      "winners": 34,
+      "amountPerWinner": 58540931,
+      "totalAmount": 1990391625
+    },
+    {
+      "rank": 3,
+      "winners": 1349,
+      "amountPerWinner": 1475458,
+      "totalAmount": 1990391625
+    },
+    {
+      "rank": 4,
+      "winners": 67461,
+      "amountPerWinner": 50000,
+      "totalAmount": 3373050000
+    },
+    {
+      "rank": 5,
+      "winners": 1113967,
+      "amountPerWinner": 5000,
+      "totalAmount": 5569835000
+    }
+  ],
+  "totalSales": 49732036000
+}

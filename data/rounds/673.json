@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 673,
+  "drawDate": "2015-10-24",
+  "numbers": [
+    7,
+    10,
+    17,
+    29,
+    33,
+    44
+  ],
+  "bonus": 5,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 1491453300,
+      "totalAmount": 14914533000
+    },
+    {
+      "rank": 2,
+      "winners": 35,
+      "amountPerWinner": 71021586,
+      "totalAmount": 2485755510
+    },
+    {
+      "rank": 3,
+      "winners": 1864,
+      "amountPerWinner": 1333560,
+      "totalAmount": 2485755840
+    },
+    {
+      "rank": 4,
+      "winners": 88838,
+      "amountPerWinner": 50000,
+      "totalAmount": 4441900000
+    },
+    {
+      "rank": 5,
+      "winners": 1450769,
+      "amountPerWinner": 5000,
+      "totalAmount": 7253845000
+    }
+  ],
+  "totalSales": 63163578000
+}

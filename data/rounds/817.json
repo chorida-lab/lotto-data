@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 817,
+  "drawDate": "2018-07-28",
+  "numbers": [
+    3,
+    9,
+    12,
+    13,
+    25,
+    43
+  ],
+  "bonus": 34,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 1868477334,
+      "totalAmount": 16816296006
+    },
+    {
+      "rank": 2,
+      "winners": 54,
+      "amountPerWinner": 51902149,
+      "totalAmount": 2802716046
+    },
+    {
+      "rank": 3,
+      "winners": 2068,
+      "amountPerWinner": 1355279,
+      "totalAmount": 2802716972
+    },
+    {
+      "rank": 4,
+      "winners": 105276,
+      "amountPerWinner": 50000,
+      "totalAmount": 5263800000
+    },
+    {
+      "rank": 5,
+      "winners": 1718171,
+      "amountPerWinner": 5000,
+      "totalAmount": 8590855000
+    }
+  ],
+  "totalSales": 72552766000
+}

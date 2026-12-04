@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 692,
+  "drawDate": "2016-03-05",
+  "numbers": [
+    3,
+    11,
+    14,
+    15,
+    32,
+    36
+  ],
+  "bonus": 44,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 2301273697,
+      "totalAmount": 16108915879
+    },
+    {
+      "rank": 2,
+      "winners": 44,
+      "amountPerWinner": 61018621,
+      "totalAmount": 2684819324
+    },
+    {
+      "rank": 3,
+      "winners": 1770,
+      "amountPerWinner": 1516848,
+      "totalAmount": 2684820960
+    },
+    {
+      "rank": 4,
+      "winners": 87763,
+      "amountPerWinner": 50000,
+      "totalAmount": 4388150000
+    },
+    {
+      "rank": 5,
+      "winners": 1465709,
+      "amountPerWinner": 5000,
+      "totalAmount": 7328545000
+    }
+  ],
+  "totalSales": 66390499000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 683,
+  "drawDate": "2016-01-02",
+  "numbers": [
+    6,
+    13,
+    20,
+    27,
+    28,
+    40
+  ],
+  "bonus": 15,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 16,
+      "amountPerWinner": 1010930883,
+      "totalAmount": 16174894128
+    },
+    {
+      "rank": 2,
+      "winners": 45,
+      "amountPerWinner": 59907016,
+      "totalAmount": 2695815720
+    },
+    {
+      "rank": 3,
+      "winners": 2704,
+      "amountPerWinner": 996974,
+      "totalAmount": 2695817696
+    },
+    {
+      "rank": 4,
+      "winners": 117974,
+      "amountPerWinner": 50000,
+      "totalAmount": 5898700000
+    },
+    {
+      "rank": 5,
+      "winners": 1700964,
+      "amountPerWinner": 5000,
+      "totalAmount": 8504820000
+    }
+  ],
+  "totalSales": 71940091000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 811,
+  "drawDate": "2018-06-16",
+  "numbers": [
+    8,
+    11,
+    19,
+    21,
+    36,
+    45
+  ],
+  "bonus": 25,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 2524148197,
+      "totalAmount": 17669037379
+    },
+    {
+      "rank": 2,
+      "winners": 49,
+      "amountPerWinner": 60098767,
+      "totalAmount": 2944839583
+    },
+    {
+      "rank": 3,
+      "winners": 2151,
+      "amountPerWinner": 1369057,
+      "totalAmount": 2944841607
+    },
+    {
+      "rank": 4,
+      "winners": 104155,
+      "amountPerWinner": 50000,
+      "totalAmount": 5207750000
+    },
+    {
+      "rank": 5,
+      "winners": 1703788,
+      "amountPerWinner": 5000,
+      "totalAmount": 8518940000
+    }
+  ],
+  "totalSales": 74570813000
+}

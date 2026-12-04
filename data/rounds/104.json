@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 104,
+  "drawDate": "2004-11-27",
+  "numbers": [
+    17,
+    32,
+    33,
+    34,
+    42,
+    44
+  ],
+  "bonus": 35,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 2,
+      "amountPerWinner": 6610743750,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 23,
+      "amountPerWinner": 95807881,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1293,
+      "amountPerWinner": 1704240,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 71824,
+      "amountPerWinner": 61361,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1246208,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 56533705000
+}

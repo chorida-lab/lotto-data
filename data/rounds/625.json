@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 625,
+  "drawDate": "2014-11-22",
+  "numbers": [
+    3,
+    6,
+    7,
+    20,
+    21,
+    39
+  ],
+  "bonus": 13,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 2765184675,
+      "totalAmount": 13825923375
+    },
+    {
+      "rank": 2,
+      "winners": 45,
+      "amountPerWinner": 51207124,
+      "totalAmount": 2304320580
+    },
+    {
+      "rank": 3,
+      "winners": 1654,
+      "amountPerWinner": 1393181,
+      "totalAmount": 2304321374
+    },
+    {
+      "rank": 4,
+      "winners": 82014,
+      "amountPerWinner": 50000,
+      "totalAmount": 4100700000
+    },
+    {
+      "rank": 5,
+      "winners": 1354445,
+      "amountPerWinner": 5000,
+      "totalAmount": 6772225000
+    }
+  ],
+  "totalSales": 58614979000
+}

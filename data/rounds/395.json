@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 395,
+  "drawDate": "2010-06-26",
+  "numbers": [
+    11,
+    15,
+    20,
+    26,
+    31,
+    35
+  ],
+  "bonus": 7,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 1534635000,
+      "totalAmount": 10742445000
+    },
+    {
+      "rank": 2,
+      "winners": 42,
+      "amountPerWinner": 42628750,
+      "totalAmount": 1790407500
+    },
+    {
+      "rank": 3,
+      "winners": 1420,
+      "amountPerWinner": 1260851,
+      "totalAmount": 1790407500
+    },
+    {
+      "rank": 4,
+      "winners": 64267,
+      "amountPerWinner": 55718,
+      "totalAmount": 3580815000
+    },
+    {
+      "rank": 5,
+      "winners": 1038443,
+      "amountPerWinner": 5000,
+      "totalAmount": 5192215000
+    }
+  ],
+  "totalSales": 46192580000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 681,
+  "drawDate": "2015-12-19",
+  "numbers": [
+    21,
+    24,
+    27,
+    29,
+    43,
+    44
+  ],
+  "bonus": 7,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 2696328938,
+      "totalAmount": 16177973628
+    },
+    {
+      "rank": 2,
+      "winners": 37,
+      "amountPerWinner": 72873756,
+      "totalAmount": 2696328972
+    },
+    {
+      "rank": 3,
+      "winners": 1441,
+      "amountPerWinner": 1871152,
+      "totalAmount": 2696330032
+    },
+    {
+      "rank": 4,
+      "winners": 73062,
+      "amountPerWinner": 50000,
+      "totalAmount": 3653100000
+    },
+    {
+      "rank": 5,
+      "winners": 1282079,
+      "amountPerWinner": 5000,
+      "totalAmount": 6410395000
+    }
+  ],
+  "totalSales": 63268253000
+}

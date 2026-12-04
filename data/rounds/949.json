@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 949,
+  "drawDate": "2021-02-06",
+  "numbers": [
+    14,
+    21,
+    35,
+    36,
+    40,
+    44
+  ],
+  "bonus": 30,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2458569713,
+      "totalAmount": 24585697130
+    },
+    {
+      "rank": 2,
+      "winners": 65,
+      "amountPerWinner": 63040250,
+      "totalAmount": 4097616250
+    },
+    {
+      "rank": 3,
+      "winners": 2594,
+      "amountPerWinner": 1579652,
+      "totalAmount": 4097617288
+    },
+    {
+      "rank": 4,
+      "winners": 130363,
+      "amountPerWinner": 50000,
+      "totalAmount": 6518150000
+    },
+    {
+      "rank": 5,
+      "winners": 2192075,
+      "amountPerWinner": 5000,
+      "totalAmount": 10960375000
+    }
+  ],
+  "totalSales": 100518909000
+}

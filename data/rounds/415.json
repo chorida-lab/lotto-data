@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 415,
+  "drawDate": "2010-11-13",
+  "numbers": [
+    7,
+    17,
+    20,
+    26,
+    30,
+    40
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1334182407,
+      "totalAmount": 10673459250
+    },
+    {
+      "rank": 2,
+      "winners": 35,
+      "amountPerWinner": 50825997,
+      "totalAmount": 1778909875
+    },
+    {
+      "rank": 3,
+      "winners": 1587,
+      "amountPerWinner": 1120927,
+      "totalAmount": 1778909875
+    },
+    {
+      "rank": 4,
+      "winners": 71409,
+      "amountPerWinner": 50000,
+      "totalAmount": 3570450000
+    },
+    {
+      "rank": 5,
+      "winners": 1114259,
+      "amountPerWinner": 5000,
+      "totalAmount": 5571295000
+    }
+  ],
+  "totalSales": 46746048000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 316,
+  "drawDate": "2008-12-20",
+  "numbers": [
+    10,
+    11,
+    21,
+    27,
+    31,
+    39
+  ],
+  "bonus": 43,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 1673586400,
+      "totalAmount": 10041518400
+    },
+    {
+      "rank": 2,
+      "winners": 29,
+      "amountPerWinner": 57709876,
+      "totalAmount": 1673586400
+    },
+    {
+      "rank": 3,
+      "winners": 1398,
+      "amountPerWinner": 1197130,
+      "totalAmount": 1673586400
+    },
+    {
+      "rank": 4,
+      "winners": 68356,
+      "amountPerWinner": 48967,
+      "totalAmount": 3347172800
+    },
+    {
+      "rank": 5,
+      "winners": 1060204,
+      "amountPerWinner": 5000,
+      "totalAmount": 5301020000
+    }
+  ],
+  "totalSales": 44073768000
+}

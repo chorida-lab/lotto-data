@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1025,
+  "drawDate": "2022-07-23",
+  "numbers": [
+    8,
+    9,
+    20,
+    25,
+    29,
+    33
+  ],
+  "bonus": 7,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 6118853344,
+      "totalAmount": 24475413376
+    },
+    {
+      "rank": 2,
+      "winners": 69,
+      "amountPerWinner": 59119356,
+      "totalAmount": 4079235564
+    },
+    {
+      "rank": 3,
+      "winners": 2671,
+      "amountPerWinner": 1527232,
+      "totalAmount": 4079236672
+    },
+    {
+      "rank": 4,
+      "winners": 134665,
+      "amountPerWinner": 50000,
+      "totalAmount": 6733250000
+    },
+    {
+      "rank": 5,
+      "winners": 2258426,
+      "amountPerWinner": 5000,
+      "totalAmount": 11292130000
+    }
+  ],
+  "totalSales": 101318529000
+}

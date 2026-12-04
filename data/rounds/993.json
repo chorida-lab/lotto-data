@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 993,
+  "drawDate": "2021-12-11",
+  "numbers": [
+    6,
+    14,
+    16,
+    18,
+    24,
+    42
+  ],
+  "bonus": 44,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 3991197063,
+      "totalAmount": 23947182378
+    },
+    {
+      "rank": 2,
+      "winners": 70,
+      "amountPerWinner": 57017101,
+      "totalAmount": 3991197070
+    },
+    {
+      "rank": 3,
+      "winners": 2732,
+      "amountPerWinner": 1460907,
+      "totalAmount": 3991197924
+    },
+    {
+      "rank": 4,
+      "winners": 132583,
+      "amountPerWinner": 50000,
+      "totalAmount": 6629150000
+    },
+    {
+      "rank": 5,
+      "winners": 2220620,
+      "amountPerWinner": 5000,
+      "totalAmount": 11103100000
+    }
+  ],
+  "totalSales": 99323653000
+}

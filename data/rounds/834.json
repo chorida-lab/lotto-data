@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 834,
+  "drawDate": "2018-11-24",
+  "numbers": [
+    6,
+    8,
+    18,
+    35,
+    42,
+    43
+  ],
+  "bonus": 3,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 1690693671,
+      "totalAmount": 18597630381
+    },
+    {
+      "rank": 2,
+      "winners": 47,
+      "amountPerWinner": 65949044,
+      "totalAmount": 3099605068
+    },
+    {
+      "rank": 3,
+      "winners": 1967,
+      "amountPerWinner": 1575804,
+      "totalAmount": 3099606468
+    },
+    {
+      "rank": 4,
+      "winners": 99132,
+      "amountPerWinner": 50000,
+      "totalAmount": 4956600000
+    },
+    {
+      "rank": 5,
+      "winners": 1643491,
+      "amountPerWinner": 5000,
+      "totalAmount": 8217455000
+    }
+  ],
+  "totalSales": 75941791000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 746,
+  "drawDate": "2017-03-18",
+  "numbers": [
+    3,
+    12,
+    33,
+    36,
+    42,
+    45
+  ],
+  "bonus": 25,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 2038623709,
+      "totalAmount": 18347613381
+    },
+    {
+      "rank": 2,
+      "winners": 58,
+      "amountPerWinner": 52723027,
+      "totalAmount": 3057935566
+    },
+    {
+      "rank": 3,
+      "winners": 1904,
+      "amountPerWinner": 1606059,
+      "totalAmount": 3057936336
+    },
+    {
+      "rank": 4,
+      "winners": 94197,
+      "amountPerWinner": 50000,
+      "totalAmount": 4709850000
+    },
+    {
+      "rank": 5,
+      "winners": 1589291,
+      "amountPerWinner": 5000,
+      "totalAmount": 7946455000
+    }
+  ],
+  "totalSales": 74239579000
+}

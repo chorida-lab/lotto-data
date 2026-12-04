@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 841,
+  "drawDate": "2019-01-12",
+  "numbers": [
+    5,
+    11,
+    14,
+    30,
+    33,
+    38
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 17,
+      "amountPerWinner": 1116095714,
+      "totalAmount": 18973627138
+    },
+    {
+      "rank": 2,
+      "winners": 88,
+      "amountPerWinner": 35934900,
+      "totalAmount": 3162271200
+    },
+    {
+      "rank": 3,
+      "winners": 2490,
+      "amountPerWinner": 1269989,
+      "totalAmount": 3162272610
+    },
+    {
+      "rank": 4,
+      "winners": 119648,
+      "amountPerWinner": 50000,
+      "totalAmount": 5982400000
+    },
+    {
+      "rank": 5,
+      "winners": 1901965,
+      "amountPerWinner": 5000,
+      "totalAmount": 9509825000
+    }
+  ],
+  "totalSales": 81580789000
+}

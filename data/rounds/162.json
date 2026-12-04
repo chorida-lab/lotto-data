@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 162,
+  "drawDate": "2006-01-07",
+  "numbers": [
+    1,
+    5,
+    21,
+    25,
+    38,
+    41
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 2308265760,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 33,
+      "amountPerWinner": 58289540,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1172,
+      "amountPerWinner": 1641259,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 61205,
+      "amountPerWinner": 62857,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1057899,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 49050086000
+}

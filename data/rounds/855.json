@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 855,
+  "drawDate": "2019-04-20",
+  "numbers": [
+    8,
+    15,
+    17,
+    19,
+    43,
+    44
+  ],
+  "bonus": 7,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 2269510500,
+      "totalAmount": 20425594500
+    },
+    {
+      "rank": 2,
+      "winners": 61,
+      "amountPerWinner": 55807636,
+      "totalAmount": 3404265796
+    },
+    {
+      "rank": 3,
+      "winners": 2022,
+      "amountPerWinner": 1683614,
+      "totalAmount": 3404267508
+    },
+    {
+      "rank": 4,
+      "winners": 102532,
+      "amountPerWinner": 50000,
+      "totalAmount": 5126600000
+    },
+    {
+      "rank": 5,
+      "winners": 1765328,
+      "amountPerWinner": 5000,
+      "totalAmount": 8826640000
+    }
+  ],
+  "totalSales": 82374732000
+}

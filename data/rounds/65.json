@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 65,
+  "drawDate": "2004-02-28",
+  "numbers": [
+    4,
+    25,
+    33,
+    36,
+    40,
+    43
+  ],
+  "bonus": 39,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3727945800,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 27,
+      "amountPerWinner": 92048000,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1003,
+      "amountPerWinner": 2477800,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 52556,
+      "amountPerWinner": 94500,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 848960,
+      "amountPerWinner": 10000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 66685144000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 289,
+  "drawDate": "2008-06-14",
+  "numbers": [
+    3,
+    14,
+    33,
+    37,
+    38,
+    42
+  ],
+  "bonus": 10,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 0,
+      "amountPerWinner": 0,
+      "totalAmount": 9181683900
+    },
+    {
+      "rank": 2,
+      "winners": 24,
+      "amountPerWinner": 63761694,
+      "totalAmount": 1530280650
+    },
+    {
+      "rank": 3,
+      "winners": 1019,
+      "amountPerWinner": 1501748,
+      "totalAmount": 1530280650
+    },
+    {
+      "rank": 4,
+      "winners": 52281,
+      "amountPerWinner": 58541,
+      "totalAmount": 3060561300
+    },
+    {
+      "rank": 5,
+      "winners": 880103,
+      "amountPerWinner": 5000,
+      "totalAmount": 4400515000
+    }
+  ],
+  "totalSales": 39406643000
+}

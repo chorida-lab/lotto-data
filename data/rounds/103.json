@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 103,
+  "drawDate": "2004-11-20",
+  "numbers": [
+    5,
+    14,
+    15,
+    27,
+    30,
+    45
+  ],
+  "bonus": 10,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1691589563,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 38,
+      "amountPerWinner": 59354020,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1583,
+      "amountPerWinner": 1424797,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 75587,
+      "amountPerWinner": 59679,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1231156,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 57420615000
+}

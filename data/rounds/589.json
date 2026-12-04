@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 589,
+  "drawDate": "2014-03-15",
+  "numbers": [
+    6,
+    8,
+    28,
+    33,
+    38,
+    39
+  ],
+  "bonus": 22,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 2136877983,
+      "totalAmount": 14958145881
+    },
+    {
+      "rank": 2,
+      "winners": 42,
+      "amountPerWinner": 59357722,
+      "totalAmount": 2493024324
+    },
+    {
+      "rank": 3,
+      "winners": 1559,
+      "amountPerWinner": 1599118,
+      "totalAmount": 2493024962
+    },
+    {
+      "rank": 4,
+      "winners": 77435,
+      "amountPerWinner": 50000,
+      "totalAmount": 3871750000
+    },
+    {
+      "rank": 5,
+      "winners": 1301184,
+      "amountPerWinner": 5000,
+      "totalAmount": 6505920000
+    }
+  ],
+  "totalSales": 60643729000
+}

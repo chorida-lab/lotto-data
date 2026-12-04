@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1037,
+  "drawDate": "2022-10-15",
+  "numbers": [
+    2,
+    14,
+    15,
+    22,
+    27,
+    33
+  ],
+  "bonus": 31,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 15,
+      "amountPerWinner": 1708576825,
+      "totalAmount": 25628652375
+    },
+    {
+      "rank": 2,
+      "winners": 78,
+      "amountPerWinner": 54762078,
+      "totalAmount": 4271442084
+    },
+    {
+      "rank": 3,
+      "winners": 2713,
+      "amountPerWinner": 1574435,
+      "totalAmount": 4271442155
+    },
+    {
+      "rank": 4,
+      "winners": 137021,
+      "amountPerWinner": 50000,
+      "totalAmount": 6851050000
+    },
+    {
+      "rank": 5,
+      "winners": 2279500,
+      "amountPerWinner": 5000,
+      "totalAmount": 11397500000
+    }
+  ],
+  "totalSales": 104840173000
+}

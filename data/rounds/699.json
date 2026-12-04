@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 699,
+  "drawDate": "2016-04-23",
+  "numbers": [
+    4,
+    5,
+    8,
+    16,
+    21,
+    29
+  ],
+  "bonus": 3,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1995411375,
+      "totalAmount": 15963291000
+    },
+    {
+      "rank": 2,
+      "winners": 50,
+      "amountPerWinner": 53210970,
+      "totalAmount": 2660548500
+    },
+    {
+      "rank": 3,
+      "winners": 1799,
+      "amountPerWinner": 1478905,
+      "totalAmount": 2660550095
+    },
+    {
+      "rank": 4,
+      "winners": 90504,
+      "amountPerWinner": 50000,
+      "totalAmount": 4525200000
+    },
+    {
+      "rank": 5,
+      "winners": 1512397,
+      "amountPerWinner": 5000,
+      "totalAmount": 7561985000
+    }
+  ],
+  "totalSales": 66743146000
+}

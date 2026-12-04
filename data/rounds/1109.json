@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1109,
+  "drawDate": "2024-03-02",
+  "numbers": [
+    10,
+    12,
+    13,
+    19,
+    33,
+    40
+  ],
+  "bonus": 2,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 17,
+      "amountPerWinner": 1584352875,
+      "totalAmount": 26933998875
+    },
+    {
+      "rank": 2,
+      "winners": 84,
+      "amountPerWinner": 53440474,
+      "totalAmount": 4488999816
+    },
+    {
+      "rank": 3,
+      "winners": 3347,
+      "amountPerWinner": 1341202,
+      "totalAmount": 4489003094
+    },
+    {
+      "rank": 4,
+      "winners": 180255,
+      "amountPerWinner": 50000,
+      "totalAmount": 9012750000
+    },
+    {
+      "rank": 5,
+      "winners": 2734683,
+      "amountPerWinner": 5000,
+      "totalAmount": 13673415000
+    }
+  ],
+  "totalSales": 117196327000
+}

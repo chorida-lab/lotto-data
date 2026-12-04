@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 867,
+  "drawDate": "2019-07-13",
+  "numbers": [
+    14,
+    17,
+    19,
+    22,
+    24,
+    40
+  ],
+  "bonus": 41,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 3933755250,
+      "totalAmount": 19668776250
+    },
+    {
+      "rank": 2,
+      "winners": 57,
+      "amountPerWinner": 57511042,
+      "totalAmount": 3278129394
+    },
+    {
+      "rank": 3,
+      "winners": 2175,
+      "amountPerWinner": 1507186,
+      "totalAmount": 3278129550
+    },
+    {
+      "rank": 4,
+      "winners": 109516,
+      "amountPerWinner": 50000,
+      "totalAmount": 5475800000
+    },
+    {
+      "rank": 5,
+      "winners": 1820552,
+      "amountPerWinner": 5000,
+      "totalAmount": 9102760000
+    }
+  ],
+  "totalSales": 81607190000
+}

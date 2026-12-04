@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 760,
+  "drawDate": "2017-06-24",
+  "numbers": [
+    10,
+    22,
+    27,
+    31,
+    42,
+    43
+  ],
+  "bonus": 12,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2253299391,
+      "totalAmount": 18026395128
+    },
+    {
+      "rank": 2,
+      "winners": 45,
+      "amountPerWinner": 66764427,
+      "totalAmount": 3004399215
+    },
+    {
+      "rank": 3,
+      "winners": 1749,
+      "amountPerWinner": 1717782,
+      "totalAmount": 3004400718
+    },
+    {
+      "rank": 4,
+      "winners": 89221,
+      "amountPerWinner": 50000,
+      "totalAmount": 4461050000
+    },
+    {
+      "rank": 5,
+      "winners": 1520831,
+      "amountPerWinner": 5000,
+      "totalAmount": 7604155000
+    }
+  ],
+  "totalSales": 72200797000
+}

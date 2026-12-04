@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 946,
+  "drawDate": "2021-01-16",
+  "numbers": [
+    9,
+    18,
+    19,
+    30,
+    34,
+    40
+  ],
+  "bonus": 20,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 2157656182,
+      "totalAmount": 23734218002
+    },
+    {
+      "rank": 2,
+      "winners": 71,
+      "amountPerWinner": 55714127,
+      "totalAmount": 3955703017
+    },
+    {
+      "rank": 3,
+      "winners": 2949,
+      "amountPerWinner": 1341371,
+      "totalAmount": 3955703079
+    },
+    {
+      "rank": 4,
+      "winners": 138433,
+      "amountPerWinner": 50000,
+      "totalAmount": 6921650000
+    },
+    {
+      "rank": 5,
+      "winners": 2224563,
+      "amountPerWinner": 5000,
+      "totalAmount": 11122815000
+    }
+  ],
+  "totalSales": 99380178000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 847,
+  "drawDate": "2019-02-23",
+  "numbers": [
+    12,
+    16,
+    26,
+    28,
+    30,
+    42
+  ],
+  "bonus": 22,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2520846657,
+      "totalAmount": 20166773256
+    },
+    {
+      "rank": 2,
+      "winners": 40,
+      "amountPerWinner": 84028222,
+      "totalAmount": 3361128880
+    },
+    {
+      "rank": 3,
+      "winners": 2443,
+      "amountPerWinner": 1375821,
+      "totalAmount": 3361130703
+    },
+    {
+      "rank": 4,
+      "winners": 114324,
+      "amountPerWinner": 50000,
+      "totalAmount": 5716200000
+    },
+    {
+      "rank": 5,
+      "winners": 1857205,
+      "amountPerWinner": 5000,
+      "totalAmount": 9286025000
+    }
+  ],
+  "totalSales": 83782512000
+}

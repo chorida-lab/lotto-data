@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 342,
+  "drawDate": "2009-06-20",
+  "numbers": [
+    1,
+    13,
+    14,
+    33,
+    34,
+    43
+  ],
+  "bonus": 25,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 3,
+      "amountPerWinner": 3454095800,
+      "totalAmount": 10362287400
+    },
+    {
+      "rank": 2,
+      "winners": 29,
+      "amountPerWinner": 59553376,
+      "totalAmount": 1727047900
+    },
+    {
+      "rank": 3,
+      "winners": 1177,
+      "amountPerWinner": 1467331,
+      "totalAmount": 1727047900
+    },
+    {
+      "rank": 4,
+      "winners": 56149,
+      "amountPerWinner": 61517,
+      "totalAmount": 3454095800
+    },
+    {
+      "rank": 5,
+      "winners": 924123,
+      "amountPerWinner": 5000,
+      "totalAmount": 4620615000
+    }
+  ],
+  "totalSales": 43782188000
+}

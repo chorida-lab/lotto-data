@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 732,
+  "drawDate": "2016-12-10",
+  "numbers": [
+    2,
+    4,
+    5,
+    17,
+    27,
+    32
+  ],
+  "bonus": 43,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 2203270608,
+      "totalAmount": 15422894256
+    },
+    {
+      "rank": 2,
+      "winners": 45,
+      "amountPerWinner": 57121831,
+      "totalAmount": 2570482395
+    },
+    {
+      "rank": 3,
+      "winners": 2061,
+      "amountPerWinner": 1247202,
+      "totalAmount": 2570483322
+    },
+    {
+      "rank": 4,
+      "winners": 104583,
+      "amountPerWinner": 50000,
+      "totalAmount": 5229150000
+    },
+    {
+      "rank": 5,
+      "winners": 1705993,
+      "amountPerWinner": 5000,
+      "totalAmount": 8529965000
+    }
+  ],
+  "totalSales": 68645948000
+}

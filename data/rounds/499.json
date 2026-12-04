@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 499,
+  "drawDate": "2012-06-23",
+  "numbers": [
+    5,
+    20,
+    23,
+    27,
+    35,
+    40
+  ],
+  "bonus": 43,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 3,
+      "amountPerWinner": 4070480250,
+      "totalAmount": 12211440750
+    },
+    {
+      "rank": 2,
+      "winners": 46,
+      "amountPerWinner": 44244351,
+      "totalAmount": 2035240125
+    },
+    {
+      "rank": 3,
+      "winners": 1514,
+      "amountPerWinner": 1344281,
+      "totalAmount": 2035240125
+    },
+    {
+      "rank": 4,
+      "winners": 76797,
+      "amountPerWinner": 50000,
+      "totalAmount": 3839850000
+    },
+    {
+      "rank": 5,
+      "winners": 1252409,
+      "amountPerWinner": 5000,
+      "totalAmount": 6262045000
+    }
+  ],
+  "totalSales": 52767632000
+}

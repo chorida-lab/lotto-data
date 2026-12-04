@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 256,
+  "drawDate": "2007-10-27",
+  "numbers": [
+    4,
+    11,
+    14,
+    21,
+    23,
+    43
+  ],
+  "bonus": 32,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 2,
+      "amountPerWinner": 4891017000,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 34,
+      "amountPerWinner": 47951148,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1192,
+      "amountPerWinner": 1367735,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 56975,
+      "amountPerWinner": 57230,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 938980,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 41996580000
+}

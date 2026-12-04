@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 43,
+  "drawDate": "2003-09-27",
+  "numbers": [
+    6,
+    31,
+    35,
+    38,
+    39,
+    44
+  ],
+  "bonus": 1,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 1,
+      "amountPerWinner": 17749630800,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 21,
+      "amountPerWinner": 140870000,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 926,
+      "amountPerWinner": 3194600,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 45078,
+      "amountPerWinner": 131200,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 776043,
+      "amountPerWinner": 10000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 74686296000
+}

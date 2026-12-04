@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 742,
+  "drawDate": "2017-02-18",
+  "numbers": [
+    8,
+    10,
+    13,
+    36,
+    37,
+    40
+  ],
+  "bonus": 6,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 16,
+      "amountPerWinner": 1111814813,
+      "totalAmount": 17789037008
+    },
+    {
+      "rank": 2,
+      "winners": 44,
+      "amountPerWinner": 67382716,
+      "totalAmount": 2964839504
+    },
+    {
+      "rank": 3,
+      "winners": 1986,
+      "amountPerWinner": 1492870,
+      "totalAmount": 2964839820
+    },
+    {
+      "rank": 4,
+      "winners": 98348,
+      "amountPerWinner": 50000,
+      "totalAmount": 4917400000
+    },
+    {
+      "rank": 5,
+      "winners": 1658556,
+      "amountPerWinner": 5000,
+      "totalAmount": 8292780000
+    }
+  ],
+  "totalSales": 73857792000
+}

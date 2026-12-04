@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 830,
+  "drawDate": "2018-10-27",
+  "numbers": [
+    5,
+    6,
+    16,
+    18,
+    37,
+    38
+  ],
+  "bonus": 17,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 2060528750,
+      "totalAmount": 18544758750
+    },
+    {
+      "rank": 2,
+      "winners": 80,
+      "amountPerWinner": 38634915,
+      "totalAmount": 3090793200
+    },
+    {
+      "rank": 3,
+      "winners": 2142,
+      "amountPerWinner": 1442948,
+      "totalAmount": 3090794616
+    },
+    {
+      "rank": 4,
+      "winners": 106206,
+      "amountPerWinner": 50000,
+      "totalAmount": 5310300000
+    },
+    {
+      "rank": 5,
+      "winners": 1764071,
+      "amountPerWinner": 5000,
+      "totalAmount": 8820355000
+    }
+  ],
+  "totalSales": 77714000000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1004,
+  "drawDate": "2022-02-26",
+  "numbers": [
+    7,
+    15,
+    30,
+    37,
+    39,
+    44
+  ],
+  "bonus": 18,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2576251913,
+      "totalAmount": 25762519130
+    },
+    {
+      "rank": 2,
+      "winners": 68,
+      "amountPerWinner": 63143430,
+      "totalAmount": 4293753240
+    },
+    {
+      "rank": 3,
+      "winners": 2785,
+      "amountPerWinner": 1541743,
+      "totalAmount": 4293754255
+    },
+    {
+      "rank": 4,
+      "winners": 140047,
+      "amountPerWinner": 50000,
+      "totalAmount": 7002350000
+    },
+    {
+      "rank": 5,
+      "winners": 2340772,
+      "amountPerWinner": 5000,
+      "totalAmount": 11703860000
+    }
+  ],
+  "totalSales": 106112471000
+}

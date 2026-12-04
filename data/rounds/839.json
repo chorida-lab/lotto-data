@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 839,
+  "drawDate": "2018-12-29",
+  "numbers": [
+    3,
+    9,
+    11,
+    12,
+    13,
+    19
+  ],
+  "bonus": 35,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 13,
+      "amountPerWinner": 1359454904,
+      "totalAmount": 17672913752
+    },
+    {
+      "rank": 2,
+      "winners": 48,
+      "amountPerWinner": 61364284,
+      "totalAmount": 2945485632
+    },
+    {
+      "rank": 3,
+      "winners": 2664,
+      "amountPerWinner": 1105663,
+      "totalAmount": 2945486232
+    },
+    {
+      "rank": 4,
+      "winners": 126227,
+      "amountPerWinner": 50000,
+      "totalAmount": 6311350000
+    },
+    {
+      "rank": 5,
+      "winners": 1946924,
+      "amountPerWinner": 5000,
+      "totalAmount": 9734620000
+    }
+  ],
+  "totalSales": 79219710000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 494,
+  "drawDate": "2012-05-19",
+  "numbers": [
+    5,
+    7,
+    8,
+    15,
+    30,
+    43
+  ],
+  "bonus": 22,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 12,
+      "amountPerWinner": 1054588407,
+      "totalAmount": 12655060875
+    },
+    {
+      "rank": 2,
+      "winners": 40,
+      "amountPerWinner": 52729421,
+      "totalAmount": 2109176813
+    },
+    {
+      "rank": 3,
+      "winners": 1539,
+      "amountPerWinner": 1370486,
+      "totalAmount": 2109176813
+    },
+    {
+      "rank": 4,
+      "winners": 74174,
+      "amountPerWinner": 50000,
+      "totalAmount": 3708700000
+    },
+    {
+      "rank": 5,
+      "winners": 1215736,
+      "amountPerWinner": 5000,
+      "totalAmount": 6078680000
+    }
+  ],
+  "totalSales": 53321589000
+}

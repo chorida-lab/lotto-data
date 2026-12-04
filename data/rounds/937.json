@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 937,
+  "drawDate": "2020-11-14",
+  "numbers": [
+    2,
+    10,
+    13,
+    22,
+    29,
+    40
+  ],
+  "bonus": 26,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 2058420819,
+      "totalAmount": 22642629009
+    },
+    {
+      "rank": 2,
+      "winners": 57,
+      "amountPerWinner": 66206518,
+      "totalAmount": 3773771526
+    },
+    {
+      "rank": 3,
+      "winners": 2480,
+      "amountPerWinner": 1521683,
+      "totalAmount": 3773773840
+    },
+    {
+      "rank": 4,
+      "winners": 124141,
+      "amountPerWinner": 50000,
+      "totalAmount": 6207050000
+    },
+    {
+      "rank": 5,
+      "winners": 2092601,
+      "amountPerWinner": 5000,
+      "totalAmount": 10463005000
+    }
+  ],
+  "totalSales": 93720454000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 881,
+  "drawDate": "2019-10-19",
+  "numbers": [
+    4,
+    18,
+    20,
+    26,
+    27,
+    32
+  ],
+  "bonus": 9,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2503212282,
+      "totalAmount": 20025698256
+    },
+    {
+      "rank": 2,
+      "winners": 67,
+      "amountPerWinner": 49815170,
+      "totalAmount": 3337616390
+    },
+    {
+      "rank": 3,
+      "winners": 2189,
+      "amountPerWinner": 1524722,
+      "totalAmount": 3337616458
+    },
+    {
+      "rank": 4,
+      "winners": 116952,
+      "amountPerWinner": 50000,
+      "totalAmount": 5847600000
+    },
+    {
+      "rank": 5,
+      "winners": 1939849,
+      "amountPerWinner": 5000,
+      "totalAmount": 9699245000
+    }
+  ],
+  "totalSales": 84495552000
+}

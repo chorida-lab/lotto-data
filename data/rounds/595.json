@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 595,
+  "drawDate": "2014-04-26",
+  "numbers": [
+    8,
+    24,
+    28,
+    35,
+    38,
+    40
+  ],
+  "bonus": 5,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1744525219,
+      "totalAmount": 13956201752
+    },
+    {
+      "rank": 2,
+      "winners": 54,
+      "amountPerWinner": 43074697,
+      "totalAmount": 2326033638
+    },
+    {
+      "rank": 3,
+      "winners": 1501,
+      "amountPerWinner": 1549656,
+      "totalAmount": 2326033656
+    },
+    {
+      "rank": 4,
+      "winners": 77652,
+      "amountPerWinner": 50000,
+      "totalAmount": 3882600000
+    },
+    {
+      "rank": 5,
+      "winners": 1281555,
+      "amountPerWinner": 5000,
+      "totalAmount": 6407775000
+    }
+  ],
+  "totalSales": 57797288000
+}

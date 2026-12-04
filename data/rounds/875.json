@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 875,
+  "drawDate": "2019-09-07",
+  "numbers": [
+    19,
+    22,
+    30,
+    34,
+    39,
+    44
+  ],
+  "bonus": 36,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 14,
+      "amountPerWinner": 1415946724,
+      "totalAmount": 19823254136
+    },
+    {
+      "rank": 2,
+      "winners": 33,
+      "amountPerWinner": 100117446,
+      "totalAmount": 3303875718
+    },
+    {
+      "rank": 3,
+      "winners": 2278,
+      "amountPerWinner": 1450341,
+      "totalAmount": 3303876798
+    },
+    {
+      "rank": 4,
+      "winners": 105071,
+      "amountPerWinner": 50000,
+      "totalAmount": 5253550000
+    },
+    {
+      "rank": 5,
+      "winners": 1726617,
+      "amountPerWinner": 5000,
+      "totalAmount": 8633085000
+    }
+  ],
+  "totalSales": 80635281000
+}

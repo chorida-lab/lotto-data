@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 812,
+  "drawDate": "2018-06-23",
+  "numbers": [
+    1,
+    3,
+    12,
+    14,
+    16,
+    43
+  ],
+  "bonus": 10,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 2947954750,
+      "totalAmount": 17687728500
+    },
+    {
+      "rank": 2,
+      "winners": 68,
+      "amountPerWinner": 43352276,
+      "totalAmount": 2947954768
+    },
+    {
+      "rank": 3,
+      "winners": 1976,
+      "amountPerWinner": 1491880,
+      "totalAmount": 2947954880
+    },
+    {
+      "rank": 4,
+      "winners": 100498,
+      "amountPerWinner": 50000,
+      "totalAmount": 5024900000
+    },
+    {
+      "rank": 5,
+      "winners": 1693074,
+      "amountPerWinner": 5000,
+      "totalAmount": 8465370000
+    }
+  ],
+  "totalSales": 74147816000
+}

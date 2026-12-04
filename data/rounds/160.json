@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 160,
+  "drawDate": "2005-12-24",
+  "numbers": [
+    3,
+    7,
+    8,
+    34,
+    39,
+    41
+  ],
+  "bonus": 1,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 2,
+      "amountPerWinner": 5490805350,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 32,
+      "amountPerWinner": 57195890,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1079,
+      "amountPerWinner": 1696264,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 58680,
+      "amountPerWinner": 62382,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1022787,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 46833239000
+}

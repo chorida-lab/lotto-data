@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 98,
+  "drawDate": "2004-10-16",
+  "numbers": [
+    6,
+    9,
+    16,
+    23,
+    24,
+    32
+  ],
+  "bonus": 43,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3177972300,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 45,
+      "amountPerWinner": 47081072,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1880,
+      "amountPerWinner": 1126941,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 87818,
+      "amountPerWinner": 48251,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1385812,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 56231084000
+}

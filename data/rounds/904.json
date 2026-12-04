@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 904,
+  "drawDate": "2020-03-28",
+  "numbers": [
+    2,
+    6,
+    8,
+    26,
+    43,
+    45
+  ],
+  "bonus": 11,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2718077813,
+      "totalAmount": 21744622504
+    },
+    {
+      "rank": 2,
+      "winners": 92,
+      "amountPerWinner": 39392433,
+      "totalAmount": 3624103836
+    },
+    {
+      "rank": 3,
+      "winners": 2337,
+      "amountPerWinner": 1550751,
+      "totalAmount": 3624105087
+    },
+    {
+      "rank": 4,
+      "winners": 115626,
+      "amountPerWinner": 50000,
+      "totalAmount": 5781300000
+    },
+    {
+      "rank": 5,
+      "winners": 1938996,
+      "amountPerWinner": 5000,
+      "totalAmount": 9694980000
+    }
+  ],
+  "totalSales": 88938220000
+}

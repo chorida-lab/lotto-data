@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 884,
+  "drawDate": "2019-11-09",
+  "numbers": [
+    4,
+    14,
+    23,
+    28,
+    37,
+    45
+  ],
+  "bonus": 17,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 12,
+      "amountPerWinner": 1799077282,
+      "totalAmount": 21588927384
+    },
+    {
+      "rank": 2,
+      "winners": 74,
+      "amountPerWinner": 48623711,
+      "totalAmount": 3598154614
+    },
+    {
+      "rank": 3,
+      "winners": 2207,
+      "amountPerWinner": 1630338,
+      "totalAmount": 3598155966
+    },
+    {
+      "rank": 4,
+      "winners": 108076,
+      "amountPerWinner": 50000,
+      "totalAmount": 5403800000
+    },
+    {
+      "rank": 5,
+      "winners": 1817654,
+      "amountPerWinner": 5000,
+      "totalAmount": 9088270000
+    }
+  ],
+  "totalSales": 86554613000
+}

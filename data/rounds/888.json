@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 888,
+  "drawDate": "2019-12-07",
+  "numbers": [
+    3,
+    7,
+    12,
+    31,
+    34,
+    38
+  ],
+  "bonus": 32,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2370359204,
+      "totalAmount": 18962873632
+    },
+    {
+      "rank": 2,
+      "winners": 59,
+      "amountPerWinner": 53567440,
+      "totalAmount": 3160478960
+    },
+    {
+      "rank": 3,
+      "winners": 2453,
+      "amountPerWinner": 1288414,
+      "totalAmount": 3160479542
+    },
+    {
+      "rank": 4,
+      "winners": 123025,
+      "amountPerWinner": 50000,
+      "totalAmount": 6151250000
+    },
+    {
+      "rank": 5,
+      "winners": 1990715,
+      "amountPerWinner": 5000,
+      "totalAmount": 9953575000
+    }
+  ],
+  "totalSales": 82777313000
+}

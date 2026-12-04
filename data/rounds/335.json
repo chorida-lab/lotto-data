@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 335,
+  "drawDate": "2009-05-02",
+  "numbers": [
+    5,
+    9,
+    16,
+    23,
+    26,
+    45
+  ],
+  "bonus": 21,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 2037492480,
+      "totalAmount": 10187462400
+    },
+    {
+      "rank": 2,
+      "winners": 28,
+      "amountPerWinner": 60639658,
+      "totalAmount": 1697910400
+    },
+    {
+      "rank": 3,
+      "winners": 1222,
+      "amountPerWinner": 1389453,
+      "totalAmount": 1697910400
+    },
+    {
+      "rank": 4,
+      "winners": 60578,
+      "amountPerWinner": 56057,
+      "totalAmount": 3395820800
+    },
+    {
+      "rank": 5,
+      "winners": 1001927,
+      "amountPerWinner": 5000,
+      "totalAmount": 5009635000
+    }
+  ],
+  "totalSales": 43977478000
+}

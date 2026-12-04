@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 491,
+  "drawDate": "2012-04-28",
+  "numbers": [
+    8,
+    17,
+    35,
+    36,
+    39,
+    42
+  ],
+  "bonus": 4,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3304634438,
+      "totalAmount": 13218537750
+    },
+    {
+      "rank": 2,
+      "winners": 31,
+      "amountPerWinner": 71067408,
+      "totalAmount": 2203089625
+    },
+    {
+      "rank": 3,
+      "winners": 1360,
+      "amountPerWinner": 1619919,
+      "totalAmount": 2203089625
+    },
+    {
+      "rank": 4,
+      "winners": 68290,
+      "amountPerWinner": 50000,
+      "totalAmount": 3414500000
+    },
+    {
+      "rank": 5,
+      "winners": 1133544,
+      "amountPerWinner": 5000,
+      "totalAmount": 5667720000
+    }
+  ],
+  "totalSales": 53413874000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 738,
+  "drawDate": "2017-01-21",
+  "numbers": [
+    23,
+    27,
+    28,
+    38,
+    42,
+    43
+  ],
+  "bonus": 36,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 1634191091,
+      "totalAmount": 17976102001
+    },
+    {
+      "rank": 2,
+      "winners": 48,
+      "amountPerWinner": 62417021,
+      "totalAmount": 2996017008
+    },
+    {
+      "rank": 3,
+      "winners": 1640,
+      "amountPerWinner": 1826840,
+      "totalAmount": 2996017600
+    },
+    {
+      "rank": 4,
+      "winners": 88050,
+      "amountPerWinner": 50000,
+      "totalAmount": 4402500000
+    },
+    {
+      "rank": 5,
+      "winners": 1502685,
+      "amountPerWinner": 5000,
+      "totalAmount": 7513425000
+    }
+  ],
+  "totalSales": 71768122000
+}

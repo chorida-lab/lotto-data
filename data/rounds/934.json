@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 934,
+  "drawDate": "2020-10-24",
+  "numbers": [
+    1,
+    3,
+    30,
+    33,
+    36,
+    39
+  ],
+  "bonus": 12,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 5765772844,
+      "totalAmount": 23063091376
+    },
+    {
+      "rank": 2,
+      "winners": 66,
+      "amountPerWinner": 58240130,
+      "totalAmount": 3843848580
+    },
+    {
+      "rank": 3,
+      "winners": 2359,
+      "amountPerWinner": 1629440,
+      "totalAmount": 3843848960
+    },
+    {
+      "rank": 4,
+      "winners": 116726,
+      "amountPerWinner": 50000,
+      "totalAmount": 5836300000
+    },
+    {
+      "rank": 5,
+      "winners": 1985417,
+      "amountPerWinner": 5000,
+      "totalAmount": 9927085000
+    }
+  ],
+  "totalSales": 93028347000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 203,
+  "drawDate": "2006-10-21",
+  "numbers": [
+    1,
+    3,
+    11,
+    24,
+    30,
+    32
+  ],
+  "bonus": 7,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 2164564740,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 43,
+      "amountPerWinner": 41948930,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1328,
+      "amountPerWinner": 1358287,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 66916,
+      "amountPerWinner": 53913,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1095728,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 47033359000
+}

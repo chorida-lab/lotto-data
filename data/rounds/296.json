@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 296,
+  "drawDate": "2008-08-02",
+  "numbers": [
+    3,
+    8,
+    15,
+    27,
+    30,
+    45
+  ],
+  "bonus": 44,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 3066088275,
+      "totalAmount": 24528706200
+    },
+    {
+      "rank": 2,
+      "winners": 53,
+      "amountPerWinner": 46243415,
+      "totalAmount": 2450900950
+    },
+    {
+      "rank": 3,
+      "winners": 2066,
+      "amountPerWinner": 1186303,
+      "totalAmount": 2450900950
+    },
+    {
+      "rank": 4,
+      "winners": 89945,
+      "amountPerWinner": 54498,
+      "totalAmount": 4901801900
+    },
+    {
+      "rank": 5,
+      "winners": 1435988,
+      "amountPerWinner": 5000,
+      "totalAmount": 7179940000
+    }
+  ],
+  "totalSales": 63377899000
+}

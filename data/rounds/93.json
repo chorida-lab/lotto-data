@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 93,
+  "drawDate": "2004-09-11",
+  "numbers": [
+    6,
+    22,
+    24,
+    36,
+    38,
+    44
+  ],
+  "bonus": 19,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 2269178150,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 26,
+      "amountPerWinner": 87276083,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1462,
+      "amountPerWinner": 1552106,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 68597,
+      "amountPerWinner": 66160,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1185275,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 57236313000
+}

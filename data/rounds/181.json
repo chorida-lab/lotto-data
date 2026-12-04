@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 181,
+  "drawDate": "2006-05-20",
+  "numbers": [
+    14,
+    21,
+    23,
+    32,
+    40,
+    45
+  ],
+  "bonus": 44,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 1941763300,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 24,
+      "amountPerWinner": 80906805,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1233,
+      "amountPerWinner": 1574829,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 60637,
+      "amountPerWinner": 64046,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1028918,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 49124446000
+}

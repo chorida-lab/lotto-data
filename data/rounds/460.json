@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 460,
+  "drawDate": "2011-09-24",
+  "numbers": [
+    8,
+    11,
+    28,
+    30,
+    43,
+    45
+  ],
+  "bonus": 41,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3180895782,
+      "totalAmount": 12723583125
+    },
+    {
+      "rank": 2,
+      "winners": 30,
+      "amountPerWinner": 70686573,
+      "totalAmount": 2120597188
+    },
+    {
+      "rank": 3,
+      "winners": 1307,
+      "amountPerWinner": 1622493,
+      "totalAmount": 2120597188
+    },
+    {
+      "rank": 4,
+      "winners": 66799,
+      "amountPerWinner": 50000,
+      "totalAmount": 3339950000
+    },
+    {
+      "rank": 5,
+      "winners": 1130818,
+      "amountPerWinner": 5000,
+      "totalAmount": 5654090000
+    }
+  ],
+  "totalSales": 51917635000
+}

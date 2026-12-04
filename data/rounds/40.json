@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 40,
+  "drawDate": "2003-09-06",
+  "numbers": [
+    7,
+    13,
+    18,
+    19,
+    25,
+    26
+  ],
+  "bonus": 6,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 13,
+      "amountPerWinner": 1147652400,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 44,
+      "amountPerWinner": 56513100,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1055,
+      "amountPerWinner": 2356900,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 65081,
+      "amountPerWinner": 76400,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 798374,
+      "amountPerWinner": 10000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 65699086000
+}

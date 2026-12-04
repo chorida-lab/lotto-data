@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 547,
+  "drawDate": "2013-05-25",
+  "numbers": [
+    6,
+    7,
+    15,
+    22,
+    34,
+    39
+  ],
+  "bonus": 28,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 2838444450,
+      "totalAmount": 14192222250
+    },
+    {
+      "rank": 2,
+      "winners": 54,
+      "amountPerWinner": 43803156,
+      "totalAmount": 2365370375
+    },
+    {
+      "rank": 3,
+      "winners": 1548,
+      "amountPerWinner": 1528018,
+      "totalAmount": 2365370375
+    },
+    {
+      "rank": 4,
+      "winners": 75527,
+      "amountPerWinner": 50000,
+      "totalAmount": 3776350000
+    },
+    {
+      "rank": 5,
+      "winners": 1256984,
+      "amountPerWinner": 5000,
+      "totalAmount": 6284920000
+    }
+  ],
+  "totalSales": 57968466000
+}

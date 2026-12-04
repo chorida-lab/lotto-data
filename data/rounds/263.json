@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 263,
+  "drawDate": "2007-12-15",
+  "numbers": [
+    1,
+    27,
+    28,
+    32,
+    37,
+    40
+  ],
+  "bonus": 18,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 1551704900,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 27,
+      "amountPerWinner": 57470552,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 937,
+      "amountPerWinner": 1656036,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 50490,
+      "amountPerWinner": 61466,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 864303,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 39677128000
+}

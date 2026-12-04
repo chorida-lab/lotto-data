@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 519,
+  "drawDate": "2012-11-10",
+  "numbers": [
+    6,
+    8,
+    13,
+    16,
+    30,
+    43
+  ],
+  "bonus": 3,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 1950601393,
+      "totalAmount": 13654209750
+    },
+    {
+      "rank": 2,
+      "winners": 32,
+      "amountPerWinner": 71115676,
+      "totalAmount": 2275701625
+    },
+    {
+      "rank": 3,
+      "winners": 1357,
+      "amountPerWinner": 1677010,
+      "totalAmount": 2275701625
+    },
+    {
+      "rank": 4,
+      "winners": 71405,
+      "amountPerWinner": 50000,
+      "totalAmount": 3570250000
+    },
+    {
+      "rank": 5,
+      "winners": 1206248,
+      "amountPerWinner": 5000,
+      "totalAmount": 6031240000
+    }
+  ],
+  "totalSales": 55614206000
+}

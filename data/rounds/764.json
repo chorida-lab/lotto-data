@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 764,
+  "drawDate": "2017-07-22",
+  "numbers": [
+    7,
+    22,
+    24,
+    31,
+    34,
+    36
+  ],
+  "bonus": 15,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 2459975465,
+      "totalAmount": 17219828255
+    },
+    {
+      "rank": 2,
+      "winners": 44,
+      "amountPerWinner": 65226623,
+      "totalAmount": 2869971412
+    },
+    {
+      "rank": 3,
+      "winners": 1908,
+      "amountPerWinner": 1504178,
+      "totalAmount": 2869971624
+    },
+    {
+      "rank": 4,
+      "winners": 90896,
+      "amountPerWinner": 50000,
+      "totalAmount": 4544800000
+    },
+    {
+      "rank": 5,
+      "winners": 1530979,
+      "amountPerWinner": 5000,
+      "totalAmount": 7654895000
+    }
+  ],
+  "totalSales": 70318932000
+}

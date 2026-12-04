@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 960,
+  "drawDate": "2021-04-24",
+  "numbers": [
+    2,
+    18,
+    24,
+    30,
+    32,
+    45
+  ],
+  "bonus": 14,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2401133213,
+      "totalAmount": 24011332130
+    },
+    {
+      "rank": 2,
+      "winners": 56,
+      "amountPerWinner": 71462298,
+      "totalAmount": 4001888688
+    },
+    {
+      "rank": 3,
+      "winners": 2569,
+      "amountPerWinner": 1557762,
+      "totalAmount": 4001890578
+    },
+    {
+      "rank": 4,
+      "winners": 129546,
+      "amountPerWinner": 50000,
+      "totalAmount": 6477300000
+    },
+    {
+      "rank": 5,
+      "winners": 2180006,
+      "amountPerWinner": 5000,
+      "totalAmount": 10900030000
+    }
+  ],
+  "totalSales": 98784879000
+}

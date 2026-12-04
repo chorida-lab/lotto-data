@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 897,
+  "drawDate": "2020-02-08",
+  "numbers": [
+    6,
+    7,
+    12,
+    22,
+    26,
+    36
+  ],
+  "bonus": 29,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 13,
+      "amountPerWinner": 1619922520,
+      "totalAmount": 21058992760
+    },
+    {
+      "rank": 2,
+      "winners": 62,
+      "amountPerWinner": 56610196,
+      "totalAmount": 3509832152
+    },
+    {
+      "rank": 3,
+      "winners": 2398,
+      "amountPerWinner": 1463650,
+      "totalAmount": 3509832700
+    },
+    {
+      "rank": 4,
+      "winners": 121076,
+      "amountPerWinner": 50000,
+      "totalAmount": 6053800000
+    },
+    {
+      "rank": 5,
+      "winners": 1996656,
+      "amountPerWinner": 5000,
+      "totalAmount": 9983280000
+    }
+  ],
+  "totalSales": 88231474000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 848,
+  "drawDate": "2019-03-02",
+  "numbers": [
+    1,
+    2,
+    16,
+    22,
+    38,
+    39
+  ],
+  "bonus": 34,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 3011580858,
+      "totalAmount": 21081066006
+    },
+    {
+      "rank": 2,
+      "winners": 42,
+      "amountPerWinner": 83655024,
+      "totalAmount": 3513511008
+    },
+    {
+      "rank": 3,
+      "winners": 2109,
+      "amountPerWinner": 1665961,
+      "totalAmount": 3513511749
+    },
+    {
+      "rank": 4,
+      "winners": 103845,
+      "amountPerWinner": 50000,
+      "totalAmount": 5192250000
+    },
+    {
+      "rank": 5,
+      "winners": 1792259,
+      "amountPerWinner": 5000,
+      "totalAmount": 8961295000
+    }
+  ],
+  "totalSales": 84523266000
+}

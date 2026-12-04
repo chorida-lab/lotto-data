@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 285,
+  "drawDate": "2008-05-17",
+  "numbers": [
+    13,
+    33,
+    37,
+    40,
+    41,
+    45
+  ],
+  "bonus": 2,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 3,
+      "amountPerWinner": 3164370100,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 26,
+      "amountPerWinner": 60853272,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1017,
+      "amountPerWinner": 1555738,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 51283,
+      "amountPerWinner": 61705,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 872117,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 40364871000
+}

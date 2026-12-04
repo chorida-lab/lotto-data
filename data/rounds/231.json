@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 231,
+  "drawDate": "2007-05-05",
+  "numbers": [
+    5,
+    10,
+    19,
+    31,
+    44,
+    45
+  ],
+  "bonus": 27,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 1088365900,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 19,
+      "amountPerWinner": 85923624,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1267,
+      "amountPerWinner": 1288516,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 59311,
+      "amountPerWinner": 55051,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 970465,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 42355627000
+}

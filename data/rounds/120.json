@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 120,
+  "drawDate": "2005-03-19",
+  "numbers": [
+    4,
+    6,
+    10,
+    11,
+    32,
+    37
+  ],
+  "bonus": 30,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 3,
+      "amountPerWinner": 4364530300,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 31,
+      "amountPerWinner": 70395650,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1605,
+      "amountPerWinner": 1359667,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 80400,
+      "amountPerWinner": 54286,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1377368,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 57418983000
+}

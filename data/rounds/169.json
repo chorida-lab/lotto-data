@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 169,
+  "drawDate": "2006-02-25",
+  "numbers": [
+    16,
+    27,
+    35,
+    37,
+    43,
+    45
+  ],
+  "bonus": 19,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 2482888380,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 31,
+      "amountPerWinner": 66744312,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1171,
+      "amountPerWinner": 1766929,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 62705,
+      "amountPerWinner": 65994,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1069471,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 52076183000
+}

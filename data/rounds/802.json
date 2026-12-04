@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 802,
+  "drawDate": "2018-04-14",
+  "numbers": [
+    10,
+    11,
+    12,
+    18,
+    24,
+    42
+  ],
+  "bonus": 27,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 16,
+      "amountPerWinner": 1082947993,
+      "totalAmount": 17327167888
+    },
+    {
+      "rank": 2,
+      "winners": 67,
+      "amountPerWinner": 43102408,
+      "totalAmount": 2887861336
+    },
+    {
+      "rank": 3,
+      "winners": 2207,
+      "amountPerWinner": 1308501,
+      "totalAmount": 2887861707
+    },
+    {
+      "rank": 4,
+      "winners": 107980,
+      "amountPerWinner": 50000,
+      "totalAmount": 5399000000
+    },
+    {
+      "rank": 5,
+      "winners": 1814300,
+      "amountPerWinner": 5000,
+      "totalAmount": 9071500000
+    }
+  ],
+  "totalSales": 75146781000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 889,
+  "drawDate": "2019-12-14",
+  "numbers": [
+    3,
+    13,
+    29,
+    38,
+    39,
+    42
+  ],
+  "bonus": 26,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2108986950,
+      "totalAmount": 21089869500
+    },
+    {
+      "rank": 2,
+      "winners": 60,
+      "amountPerWinner": 58582971,
+      "totalAmount": 3514978260
+    },
+    {
+      "rank": 3,
+      "winners": 2338,
+      "amountPerWinner": 1503413,
+      "totalAmount": 3514979594
+    },
+    {
+      "rank": 4,
+      "winners": 114198,
+      "amountPerWinner": 50000,
+      "totalAmount": 5709900000
+    },
+    {
+      "rank": 5,
+      "winners": 1907477,
+      "amountPerWinner": 5000,
+      "totalAmount": 9537385000
+    }
+  ],
+  "totalSales": 86734222000
+}

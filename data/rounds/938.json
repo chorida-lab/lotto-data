@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 938,
+  "drawDate": "2020-11-21",
+  "numbers": [
+    4,
+    8,
+    10,
+    16,
+    31,
+    36
+  ],
+  "bonus": 9,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2249466563,
+      "totalAmount": 22494665630
+    },
+    {
+      "rank": 2,
+      "winners": 64,
+      "amountPerWinner": 58579859,
+      "totalAmount": 3749110976
+    },
+    {
+      "rank": 3,
+      "winners": 2531,
+      "amountPerWinner": 1481277,
+      "totalAmount": 3749112087
+    },
+    {
+      "rank": 4,
+      "winners": 124971,
+      "amountPerWinner": 50000,
+      "totalAmount": 6248550000
+    },
+    {
+      "rank": 5,
+      "winners": 2096955,
+      "amountPerWinner": 5000,
+      "totalAmount": 10484775000
+    }
+  ],
+  "totalSales": 93452425000
+}

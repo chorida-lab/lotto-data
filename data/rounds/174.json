@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 174,
+  "drawDate": "2006-04-01",
+  "numbers": [
+    13,
+    14,
+    18,
+    22,
+    35,
+    39
+  ],
+  "bonus": 16,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 1771103058,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 26,
+      "amountPerWinner": 79472574,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1325,
+      "amountPerWinner": 1559462,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 64999,
+      "amountPerWinner": 63580,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1101483,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 52340568000
+}

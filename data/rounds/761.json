@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 761,
+  "drawDate": "2017-07-01",
+  "numbers": [
+    4,
+    7,
+    11,
+    24,
+    42,
+    45
+  ],
+  "bonus": 30,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 2392730518,
+      "totalAmount": 16749113626
+    },
+    {
+      "rank": 2,
+      "winners": 52,
+      "amountPerWinner": 53683057,
+      "totalAmount": 2791518964
+    },
+    {
+      "rank": 3,
+      "winners": 2139,
+      "amountPerWinner": 1305058,
+      "totalAmount": 2791519062
+    },
+    {
+      "rank": 4,
+      "winners": 101503,
+      "amountPerWinner": 50000,
+      "totalAmount": 5075150000
+    },
+    {
+      "rank": 5,
+      "winners": 1660130,
+      "amountPerWinner": 5000,
+      "totalAmount": 8300650000
+    }
+  ],
+  "totalSales": 71415903000
+}

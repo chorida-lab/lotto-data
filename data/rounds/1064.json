@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1064,
+  "drawDate": "2023-04-22",
+  "numbers": [
+    3,
+    6,
+    9,
+    18,
+    22,
+    35
+  ],
+  "bonus": 14,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 19,
+      "amountPerWinner": 1348168106,
+      "totalAmount": 25615194014
+    },
+    {
+      "rank": 2,
+      "winners": 62,
+      "amountPerWinner": 68858049,
+      "totalAmount": 4269199038
+    },
+    {
+      "rank": 3,
+      "winners": 3296,
+      "amountPerWinner": 1295267,
+      "totalAmount": 4269200032
+    },
+    {
+      "rank": 4,
+      "winners": 158665,
+      "amountPerWinner": 50000,
+      "totalAmount": 7933250000
+    },
+    {
+      "rank": 5,
+      "winners": 2525390,
+      "amountPerWinner": 5000,
+      "totalAmount": 12626950000
+    }
+  ],
+  "totalSales": 109427584000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 16,
+  "drawDate": "2003-03-22",
+  "numbers": [
+    6,
+    7,
+    24,
+    37,
+    38,
+    40
+  ],
+  "bonus": 33,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 4377146100,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 12,
+      "amountPerWinner": 243174700,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 862,
+      "amountPerWinner": 3385200,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 47255,
+      "amountPerWinner": 123500,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 870770,
+      "amountPerWinner": 10000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 75777348000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 846,
+  "drawDate": "2019-02-16",
+  "numbers": [
+    5,
+    18,
+    30,
+    41,
+    43,
+    45
+  ],
+  "bonus": 13,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 13,
+      "amountPerWinner": 1596884395,
+      "totalAmount": 20759497135
+    },
+    {
+      "rank": 2,
+      "winners": 69,
+      "amountPerWinner": 50143713,
+      "totalAmount": 3459916197
+    },
+    {
+      "rank": 3,
+      "winners": 1997,
+      "amountPerWinner": 1732557,
+      "totalAmount": 3459916329
+    },
+    {
+      "rank": 4,
+      "winners": 106009,
+      "amountPerWinner": 50000,
+      "totalAmount": 5300450000
+    },
+    {
+      "rank": 5,
+      "winners": 1797728,
+      "amountPerWinner": 5000,
+      "totalAmount": 8988640000
+    }
+  ],
+  "totalSales": 83936839000
+}

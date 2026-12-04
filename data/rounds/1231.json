@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1231,
+  "drawDate": "2026-07-04",
+  "numbers": [
+    4,
+    13,
+    14,
+    18,
+    31,
+    38
+  ],
+  "bonus": 15,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 17,
+      "amountPerWinner": 1652990074,
+      "totalAmount": 28100831258
+    },
+    {
+      "rank": 2,
+      "winners": 92,
+      "amountPerWinner": 50907303,
+      "totalAmount": 4683471876
+    },
+    {
+      "rank": 3,
+      "winners": 3329,
+      "amountPerWinner": 1406871,
+      "totalAmount": 4683473559
+    },
+    {
+      "rank": 4,
+      "winners": 162821,
+      "amountPerWinner": 50000,
+      "totalAmount": 8141050000
+    },
+    {
+      "rank": 5,
+      "winners": 2686693,
+      "amountPerWinner": 5000,
+      "totalAmount": 13433465000
+    }
+  ],
+  "totalSales": 118084580000
+}

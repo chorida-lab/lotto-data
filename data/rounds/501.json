@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 501,
+  "drawDate": "2012-07-07",
+  "numbers": [
+    1,
+    4,
+    10,
+    17,
+    31,
+    42
+  ],
+  "bonus": 2,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3025200094,
+      "totalAmount": 12100800375
+    },
+    {
+      "rank": 2,
+      "winners": 61,
+      "amountPerWinner": 33062297,
+      "totalAmount": 2016800063
+    },
+    {
+      "rank": 3,
+      "winners": 1639,
+      "amountPerWinner": 1230507,
+      "totalAmount": 2016800063
+    },
+    {
+      "rank": 4,
+      "winners": 77235,
+      "amountPerWinner": 50000,
+      "totalAmount": 3861750000
+    },
+    {
+      "rank": 5,
+      "winners": 1272541,
+      "amountPerWinner": 5000,
+      "totalAmount": 6362705000
+    }
+  ],
+  "totalSales": 52717711000
+}

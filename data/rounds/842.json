@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 842,
+  "drawDate": "2019-01-19",
+  "numbers": [
+    14,
+    26,
+    32,
+    36,
+    39,
+    42
+  ],
+  "bonus": 38,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2035475025,
+      "totalAmount": 20354750250
+    },
+    {
+      "rank": 2,
+      "winners": 42,
+      "amountPerWinner": 80772819,
+      "totalAmount": 3392458398
+    },
+    {
+      "rank": 3,
+      "winners": 2039,
+      "amountPerWinner": 1663786,
+      "totalAmount": 3392459654
+    },
+    {
+      "rank": 4,
+      "winners": 103190,
+      "amountPerWinner": 50000,
+      "totalAmount": 5159500000
+    },
+    {
+      "rank": 5,
+      "winners": 1735911,
+      "amountPerWinner": 5000,
+      "totalAmount": 8679555000
+    }
+  ],
+  "totalSales": 81957444000
+}

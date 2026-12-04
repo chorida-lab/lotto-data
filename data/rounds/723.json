@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 723,
+  "drawDate": "2016-10-08",
+  "numbers": [
+    20,
+    30,
+    33,
+    35,
+    36,
+    44
+  ],
+  "bonus": 22,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2114365360,
+      "totalAmount": 16914922880
+    },
+    {
+      "rank": 2,
+      "winners": 40,
+      "amountPerWinner": 70478846,
+      "totalAmount": 2819153840
+    },
+    {
+      "rank": 3,
+      "winners": 1777,
+      "amountPerWinner": 1586469,
+      "totalAmount": 2819155413
+    },
+    {
+      "rank": 4,
+      "winners": 85141,
+      "amountPerWinner": 50000,
+      "totalAmount": 4257050000
+    },
+    {
+      "rank": 5,
+      "winners": 1412967,
+      "amountPerWinner": 5000,
+      "totalAmount": 7064835000
+    }
+  ],
+  "totalSales": 67750231000
+}

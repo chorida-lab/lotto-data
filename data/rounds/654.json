@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 654,
+  "drawDate": "2015-06-13",
+  "numbers": [
+    16,
+    21,
+    26,
+    31,
+    36,
+    43
+  ],
+  "bonus": 6,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1879301391,
+      "totalAmount": 15034411128
+    },
+    {
+      "rank": 2,
+      "winners": 69,
+      "amountPerWinner": 36315003,
+      "totalAmount": 2505735207
+    },
+    {
+      "rank": 3,
+      "winners": 1787,
+      "amountPerWinner": 1402203,
+      "totalAmount": 2505736761
+    },
+    {
+      "rank": 4,
+      "winners": 77788,
+      "amountPerWinner": 50000,
+      "totalAmount": 3889400000
+    },
+    {
+      "rank": 5,
+      "winners": 1282725,
+      "amountPerWinner": 5000,
+      "totalAmount": 6413625000
+    }
+  ],
+  "totalSales": 60697813000
+}

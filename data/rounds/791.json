@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 791,
+  "drawDate": "2018-01-27",
+  "numbers": [
+    2,
+    10,
+    12,
+    31,
+    33,
+    42
+  ],
+  "bonus": 32,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 14,
+      "amountPerWinner": 1253081893,
+      "totalAmount": 17543146502
+    },
+    {
+      "rank": 2,
+      "winners": 38,
+      "amountPerWinner": 76943625,
+      "totalAmount": 2923857750
+    },
+    {
+      "rank": 3,
+      "winners": 2410,
+      "amountPerWinner": 1213219,
+      "totalAmount": 2923857790
+    },
+    {
+      "rank": 4,
+      "winners": 102931,
+      "amountPerWinner": 50000,
+      "totalAmount": 5146550000
+    },
+    {
+      "rank": 5,
+      "winners": 1713102,
+      "amountPerWinner": 5000,
+      "totalAmount": 8565510000
+    }
+  ],
+  "totalSales": 74205844000
+}

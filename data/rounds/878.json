@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 878,
+  "drawDate": "2019-09-28",
+  "numbers": [
+    2,
+    6,
+    11,
+    16,
+    25,
+    31
+  ],
+  "bonus": 3,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 3207993500,
+      "totalAmount": 19247961000
+    },
+    {
+      "rank": 2,
+      "winners": 69,
+      "amountPerWinner": 46492660,
+      "totalAmount": 3207993540
+    },
+    {
+      "rank": 3,
+      "winners": 2971,
+      "amountPerWinner": 1079769,
+      "totalAmount": 3207993699
+    },
+    {
+      "rank": 4,
+      "winners": 129139,
+      "amountPerWinner": 50000,
+      "totalAmount": 6456950000
+    },
+    {
+      "rank": 5,
+      "winners": 1994188,
+      "amountPerWinner": 5000,
+      "totalAmount": 9970940000
+    }
+  ],
+  "totalSales": 84183676000
+}

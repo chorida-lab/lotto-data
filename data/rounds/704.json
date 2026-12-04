@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 704,
+  "drawDate": "2016-05-28",
+  "numbers": [
+    1,
+    4,
+    8,
+    23,
+    33,
+    42
+  ],
+  "bonus": 45,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3865190344,
+      "totalAmount": 15460761376
+    },
+    {
+      "rank": 2,
+      "winners": 47,
+      "amountPerWinner": 54825395,
+      "totalAmount": 2576793565
+    },
+    {
+      "rank": 3,
+      "winners": 1906,
+      "amountPerWinner": 1351938,
+      "totalAmount": 2576793828
+    },
+    {
+      "rank": 4,
+      "winners": 95021,
+      "amountPerWinner": 50000,
+      "totalAmount": 4751050000
+    },
+    {
+      "rank": 5,
+      "winners": 1519932,
+      "amountPerWinner": 5000,
+      "totalAmount": 7599660000
+    }
+  ],
+  "totalSales": 65930117000
+}

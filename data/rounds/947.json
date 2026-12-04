@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 947,
+  "drawDate": "2021-01-23",
+  "numbers": [
+    3,
+    8,
+    17,
+    20,
+    27,
+    35
+  ],
+  "bonus": 26,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 18,
+      "amountPerWinner": 1275855750,
+      "totalAmount": 22965403500
+    },
+    {
+      "rank": 2,
+      "winners": 58,
+      "amountPerWinner": 65992539,
+      "totalAmount": 3827567262
+    },
+    {
+      "rank": 3,
+      "winners": 3182,
+      "amountPerWinner": 1202881,
+      "totalAmount": 3827567342
+    },
+    {
+      "rank": 4,
+      "winners": 146908,
+      "amountPerWinner": 50000,
+      "totalAmount": 7345400000
+    },
+    {
+      "rank": 5,
+      "winners": 2351804,
+      "amountPerWinner": 5000,
+      "totalAmount": 11759020000
+    }
+  ],
+  "totalSales": 99449916000
+}

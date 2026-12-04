@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 644,
+  "drawDate": "2015-04-04",
+  "numbers": [
+    5,
+    13,
+    17,
+    23,
+    28,
+    36
+  ],
+  "bonus": 8,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1831451204,
+      "totalAmount": 14651609632
+    },
+    {
+      "rank": 2,
+      "winners": 49,
+      "amountPerWinner": 49835407,
+      "totalAmount": 2441934943
+    },
+    {
+      "rank": 3,
+      "winners": 1879,
+      "amountPerWinner": 1299593,
+      "totalAmount": 2441935247
+    },
+    {
+      "rank": 4,
+      "winners": 87582,
+      "amountPerWinner": 50000,
+      "totalAmount": 4379100000
+    },
+    {
+      "rank": 5,
+      "winners": 1401744,
+      "amountPerWinner": 5000,
+      "totalAmount": 7008720000
+    }
+  ],
+  "totalSales": 61846599000
+}

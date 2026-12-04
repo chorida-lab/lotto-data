@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 598,
+  "drawDate": "2014-05-17",
+  "numbers": [
+    4,
+    12,
+    24,
+    33,
+    38,
+    45
+  ],
+  "bonus": 22,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 16,
+      "amountPerWinner": 833998594,
+      "totalAmount": 13343977504
+    },
+    {
+      "rank": 2,
+      "winners": 50,
+      "amountPerWinner": 44479925,
+      "totalAmount": 2223996250
+    },
+    {
+      "rank": 3,
+      "winners": 2053,
+      "amountPerWinner": 1083291,
+      "totalAmount": 2223996423
+    },
+    {
+      "rank": 4,
+      "winners": 86005,
+      "amountPerWinner": 50000,
+      "totalAmount": 4300250000
+    },
+    {
+      "rank": 5,
+      "winners": 1333411,
+      "amountPerWinner": 5000,
+      "totalAmount": 6667055000
+    }
+  ],
+  "totalSales": 57518550000
+}

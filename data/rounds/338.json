@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 338,
+  "drawDate": "2009-05-23",
+  "numbers": [
+    2,
+    13,
+    34,
+    38,
+    42,
+    45
+  ],
+  "bonus": 16,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 3,
+      "amountPerWinner": 3383431000,
+      "totalAmount": 10150293000
+    },
+    {
+      "rank": 2,
+      "winners": 39,
+      "amountPerWinner": 43377321,
+      "totalAmount": 1691715500
+    },
+    {
+      "rank": 3,
+      "winners": 1123,
+      "amountPerWinner": 1506426,
+      "totalAmount": 1691715500
+    },
+    {
+      "rank": 4,
+      "winners": 54492,
+      "amountPerWinner": 62091,
+      "totalAmount": 3383431000
+    },
+    {
+      "rank": 5,
+      "winners": 930171,
+      "amountPerWinner": 5000,
+      "totalAmount": 4650855000
+    }
+  ],
+  "totalSales": 43136020000
+}

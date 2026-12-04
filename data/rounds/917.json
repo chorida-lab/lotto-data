@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 917,
+  "drawDate": "2020-06-27",
+  "numbers": [
+    1,
+    3,
+    23,
+    24,
+    27,
+    43
+  ],
+  "bonus": 34,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2144799638,
+      "totalAmount": 21447996380
+    },
+    {
+      "rank": 2,
+      "winners": 47,
+      "amountPerWinner": 76056725,
+      "totalAmount": 3574666075
+    },
+    {
+      "rank": 3,
+      "winners": 2260,
+      "amountPerWinner": 1581711,
+      "totalAmount": 3574666860
+    },
+    {
+      "rank": 4,
+      "winners": 117542,
+      "amountPerWinner": 50000,
+      "totalAmount": 5877100000
+    },
+    {
+      "rank": 5,
+      "winners": 2000201,
+      "amountPerWinner": 5000,
+      "totalAmount": 10001005000
+    }
+  ],
+  "totalSales": 88950867000
+}

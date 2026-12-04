@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 825,
+  "drawDate": "2018-09-22",
+  "numbers": [
+    8,
+    15,
+    21,
+    31,
+    33,
+    38
+  ],
+  "bonus": 42,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 12,
+      "amountPerWinner": 1658710563,
+      "totalAmount": 19904526756
+    },
+    {
+      "rank": 2,
+      "winners": 53,
+      "amountPerWinner": 62592852,
+      "totalAmount": 3317421156
+    },
+    {
+      "rank": 3,
+      "winners": 2249,
+      "amountPerWinner": 1475065,
+      "totalAmount": 3317421185
+    },
+    {
+      "rank": 4,
+      "winners": 113070,
+      "amountPerWinner": 50000,
+      "totalAmount": 5653500000
+    },
+    {
+      "rank": 5,
+      "winners": 1850484,
+      "amountPerWinner": 5000,
+      "totalAmount": 9252420000
+    }
+  ],
+  "totalSales": 82890578000
+}

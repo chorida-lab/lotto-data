@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 924,
+  "drawDate": "2020-08-15",
+  "numbers": [
+    3,
+    11,
+    34,
+    42,
+    43,
+    44
+  ],
+  "bonus": 13,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 2382430667,
+      "totalAmount": 21441876003
+    },
+    {
+      "rank": 2,
+      "winners": 69,
+      "amountPerWinner": 51791972,
+      "totalAmount": 3573646068
+    },
+    {
+      "rank": 3,
+      "winners": 2198,
+      "amountPerWinner": 1625863,
+      "totalAmount": 3573646874
+    },
+    {
+      "rank": 4,
+      "winners": 113214,
+      "amountPerWinner": 50000,
+      "totalAmount": 5660700000
+    },
+    {
+      "rank": 5,
+      "winners": 1920852,
+      "amountPerWinner": 5000,
+      "totalAmount": 9604260000
+    }
+  ],
+  "totalSales": 87708256000
+}

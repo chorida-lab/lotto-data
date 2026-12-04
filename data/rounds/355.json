@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 355,
+  "drawDate": "2009-09-19",
+  "numbers": [
+    5,
+    8,
+    29,
+    30,
+    35,
+    44
+  ],
+  "bonus": 38,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 2145424800,
+      "totalAmount": 10727124000
+    },
+    {
+      "rank": 2,
+      "winners": 24,
+      "amountPerWinner": 74493917,
+      "totalAmount": 1787854000
+    },
+    {
+      "rank": 3,
+      "winners": 1094,
+      "amountPerWinner": 1634236,
+      "totalAmount": 1787854000
+    },
+    {
+      "rank": 4,
+      "winners": 54130,
+      "amountPerWinner": 66058,
+      "totalAmount": 3575708000
+    },
+    {
+      "rank": 5,
+      "winners": 925997,
+      "amountPerWinner": 5000,
+      "totalAmount": 4629985000
+    }
+  ],
+  "totalSales": 45017050000
+}

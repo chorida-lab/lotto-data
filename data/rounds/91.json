@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 91,
+  "drawDate": "2004-08-28",
+  "numbers": [
+    1,
+    21,
+    24,
+    26,
+    29,
+    42
+  ],
+  "bonus": 27,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3582902400,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 32,
+      "amountPerWinner": 74643800,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1205,
+      "amountPerWinner": 1982242,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 64183,
+      "amountPerWinner": 74431,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1128902,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 59061052000
+}

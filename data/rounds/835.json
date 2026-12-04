@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 835,
+  "drawDate": "2018-12-01",
+  "numbers": [
+    9,
+    10,
+    13,
+    28,
+    38,
+    45
+  ],
+  "bonus": 35,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 15,
+      "amountPerWinner": 1233681125,
+      "totalAmount": 18505216875
+    },
+    {
+      "rank": 2,
+      "winners": 58,
+      "amountPerWinner": 53175911,
+      "totalAmount": 3084202838
+    },
+    {
+      "rank": 3,
+      "winners": 2306,
+      "amountPerWinner": 1337469,
+      "totalAmount": 3084203514
+    },
+    {
+      "rank": 4,
+      "winners": 106763,
+      "amountPerWinner": 50000,
+      "totalAmount": 5338150000
+    },
+    {
+      "rank": 5,
+      "winners": 1767089,
+      "amountPerWinner": 5000,
+      "totalAmount": 8835445000
+    }
+  ],
+  "totalSales": 77694435000
+}

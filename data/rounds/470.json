@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 470,
+  "drawDate": "2011-12-03",
+  "numbers": [
+    10,
+    16,
+    20,
+    39,
+    41,
+    42
+  ],
+  "bonus": 27,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 3,
+      "amountPerWinner": 4333330625,
+      "totalAmount": 12999991875
+    },
+    {
+      "rank": 2,
+      "winners": 27,
+      "amountPerWinner": 80246864,
+      "totalAmount": 2166665313
+    },
+    {
+      "rank": 3,
+      "winners": 1390,
+      "amountPerWinner": 1558753,
+      "totalAmount": 2166665313
+    },
+    {
+      "rank": 4,
+      "winners": 71706,
+      "amountPerWinner": 50000,
+      "totalAmount": 3585300000
+    },
+    {
+      "rank": 5,
+      "winners": 1207572,
+      "amountPerWinner": 5000,
+      "totalAmount": 6037860000
+    }
+  ],
+  "totalSales": 53912965000
+}

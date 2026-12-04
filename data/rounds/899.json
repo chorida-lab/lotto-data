@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 899,
+  "drawDate": "2020-02-22",
+  "numbers": [
+    8,
+    19,
+    20,
+    21,
+    33,
+    39
+  ],
+  "bonus": 37,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 3359356063,
+      "totalAmount": 20156136378
+    },
+    {
+      "rank": 2,
+      "winners": 53,
+      "amountPerWinner": 63384077,
+      "totalAmount": 3359356081
+    },
+    {
+      "rank": 3,
+      "winners": 2402,
+      "amountPerWinner": 1398567,
+      "totalAmount": 3359357934
+    },
+    {
+      "rank": 4,
+      "winners": 121900,
+      "amountPerWinner": 50000,
+      "totalAmount": 6095000000
+    },
+    {
+      "rank": 5,
+      "winners": 1993765,
+      "amountPerWinner": 5000,
+      "totalAmount": 9968825000
+    }
+  ],
+  "totalSales": 85877347000
+}

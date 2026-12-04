@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 844,
+  "drawDate": "2019-02-02",
+  "numbers": [
+    7,
+    8,
+    13,
+    15,
+    33,
+    45
+  ],
+  "bonus": 18,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 18,
+      "amountPerWinner": 1162963542,
+      "totalAmount": 20933343756
+    },
+    {
+      "rank": 2,
+      "winners": 73,
+      "amountPerWinner": 47793023,
+      "totalAmount": 3488890679
+    },
+    {
+      "rank": 3,
+      "winners": 2406,
+      "amountPerWinner": 1450080,
+      "totalAmount": 3488892480
+    },
+    {
+      "rank": 4,
+      "winners": 120078,
+      "amountPerWinner": 50000,
+      "totalAmount": 6003900000
+    },
+    {
+      "rank": 5,
+      "winners": 1997556,
+      "amountPerWinner": 5000,
+      "totalAmount": 9987780000
+    }
+  ],
+  "totalSales": 87805610000
+}

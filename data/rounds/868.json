@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 868,
+  "drawDate": "2019-07-20",
+  "numbers": [
+    12,
+    17,
+    28,
+    41,
+    43,
+    44
+  ],
+  "bonus": 25,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 3233804250,
+      "totalAmount": 19402825500
+    },
+    {
+      "rank": 2,
+      "winners": 61,
+      "amountPerWinner": 53013185,
+      "totalAmount": 3233804285
+    },
+    {
+      "rank": 3,
+      "winners": 2152,
+      "amountPerWinner": 1502698,
+      "totalAmount": 3233806096
+    },
+    {
+      "rank": 4,
+      "winners": 109133,
+      "amountPerWinner": 50000,
+      "totalAmount": 5456650000
+    },
+    {
+      "rank": 5,
+      "winners": 1789491,
+      "amountPerWinner": 5000,
+      "totalAmount": 8947455000
+    }
+  ],
+  "totalSales": 80549078000
+}

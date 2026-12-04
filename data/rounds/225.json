@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 225,
+  "drawDate": "2007-03-24",
+  "numbers": [
+    5,
+    11,
+    13,
+    19,
+    31,
+    36
+  ],
+  "bonus": 7,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 1777201800,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 41,
+      "amountPerWinner": 43346386,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1287,
+      "amountPerWinner": 1380888,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 65281,
+      "amountPerWinner": 54448,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1080798,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 46352016000
+}

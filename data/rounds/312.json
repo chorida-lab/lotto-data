@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 312,
+  "drawDate": "2008-11-22",
+  "numbers": [
+    2,
+    3,
+    5,
+    6,
+    12,
+    20
+  ],
+  "bonus": 25,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 15,
+      "amountPerWinner": 629017820,
+      "totalAmount": 9435267300
+    },
+    {
+      "rank": 2,
+      "winners": 58,
+      "amountPerWinner": 27112838,
+      "totalAmount": 1572544550
+    },
+    {
+      "rank": 3,
+      "winners": 2064,
+      "amountPerWinner": 761892,
+      "totalAmount": 1572544550
+    },
+    {
+      "rank": 4,
+      "winners": 91934,
+      "amountPerWinner": 34211,
+      "totalAmount": 3145089100
+    },
+    {
+      "rank": 5,
+      "winners": 1080450,
+      "amountPerWinner": 5000,
+      "totalAmount": 5402250000
+    }
+  ],
+  "totalSales": 42255391000
+}

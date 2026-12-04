@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 789,
+  "drawDate": "2018-01-13",
+  "numbers": [
+    2,
+    6,
+    7,
+    12,
+    19,
+    45
+  ],
+  "bonus": 38,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 15,
+      "amountPerWinner": 1140976825,
+      "totalAmount": 17114652375
+    },
+    {
+      "rank": 2,
+      "winners": 70,
+      "amountPerWinner": 40749173,
+      "totalAmount": 2852442110
+    },
+    {
+      "rank": 3,
+      "winners": 2437,
+      "amountPerWinner": 1170473,
+      "totalAmount": 2852442701
+    },
+    {
+      "rank": 4,
+      "winners": 118089,
+      "amountPerWinner": 50000,
+      "totalAmount": 5904450000
+    },
+    {
+      "rank": 5,
+      "winners": 1868863,
+      "amountPerWinner": 5000,
+      "totalAmount": 9344315000
+    }
+  ],
+  "totalSales": 76136603000
+}

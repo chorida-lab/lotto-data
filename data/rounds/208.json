@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 208,
+  "drawDate": "2006-11-25",
+  "numbers": [
+    14,
+    25,
+    31,
+    34,
+    40,
+    44
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 1760767400,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 34,
+      "amountPerWinner": 51787277,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1224,
+      "amountPerWinner": 1438536,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 64277,
+      "amountPerWinner": 54787,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1030103,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 45516378000
+}

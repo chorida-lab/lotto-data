@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 885,
+  "drawDate": "2019-11-16",
+  "numbers": [
+    1,
+    3,
+    24,
+    27,
+    39,
+    45
+  ],
+  "bonus": 31,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 13,
+      "amountPerWinner": 1543832568,
+      "totalAmount": 20069823384
+    },
+    {
+      "rank": 2,
+      "winners": 56,
+      "amountPerWinner": 59731618,
+      "totalAmount": 3344970608
+    },
+    {
+      "rank": 3,
+      "winners": 2279,
+      "amountPerWinner": 1467737,
+      "totalAmount": 3344972623
+    },
+    {
+      "rank": 4,
+      "winners": 111832,
+      "amountPerWinner": 50000,
+      "totalAmount": 5591600000
+    },
+    {
+      "rank": 5,
+      "winners": 1869359,
+      "amountPerWinner": 5000,
+      "totalAmount": 9346795000
+    }
+  ],
+  "totalSales": 83396319000
+}

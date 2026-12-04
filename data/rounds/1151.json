@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1151,
+  "drawDate": "2024-12-21",
+  "numbers": [
+    2,
+    3,
+    9,
+    15,
+    27,
+    29
+  ],
+  "bonus": 8,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 17,
+      "amountPerWinner": 1620503030,
+      "totalAmount": 27548551510
+    },
+    {
+      "rank": 2,
+      "winners": 102,
+      "amountPerWinner": 45013974,
+      "totalAmount": 4591425348
+    },
+    {
+      "rank": 3,
+      "winners": 3351,
+      "amountPerWinner": 1370166,
+      "totalAmount": 4591426266
+    },
+    {
+      "rank": 4,
+      "winners": 163055,
+      "amountPerWinner": 50000,
+      "totalAmount": 8152750000
+    },
+    {
+      "rank": 5,
+      "winners": 2635014,
+      "amountPerWinner": 5000,
+      "totalAmount": 13175070000
+    }
+  ],
+  "totalSales": 116118444000
+}

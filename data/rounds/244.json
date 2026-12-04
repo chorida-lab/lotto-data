@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 244,
+  "drawDate": "2007-08-04",
+  "numbers": [
+    13,
+    16,
+    25,
+    36,
+    37,
+    38
+  ],
+  "bonus": 19,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 1,
+      "amountPerWinner": 9121583100,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 25,
+      "amountPerWinner": 60810554,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1096,
+      "amountPerWinner": 1387103,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 54930,
+      "amountPerWinner": 55353,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 900577,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 39411047000
+}

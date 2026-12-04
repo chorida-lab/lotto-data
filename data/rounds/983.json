@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 983,
+  "drawDate": "2021-10-02",
+  "numbers": [
+    13,
+    23,
+    26,
+    31,
+    35,
+    43
+  ],
+  "bonus": 15,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 2503422225,
+      "totalAmount": 25034222250
+    },
+    {
+      "rank": 2,
+      "winners": 78,
+      "amountPerWinner": 53491928,
+      "totalAmount": 4172370384
+    },
+    {
+      "rank": 3,
+      "winners": 2640,
+      "amountPerWinner": 1580444,
+      "totalAmount": 4172372160
+    },
+    {
+      "rank": 4,
+      "winners": 131780,
+      "amountPerWinner": 50000,
+      "totalAmount": 6589000000
+    },
+    {
+      "rank": 5,
+      "winners": 2196308,
+      "amountPerWinner": 5000,
+      "totalAmount": 10981540000
+    }
+  ],
+  "totalSales": 101899006000
+}

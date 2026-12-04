@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 882,
+  "drawDate": "2019-10-26",
+  "numbers": [
+    18,
+    34,
+    39,
+    43,
+    44,
+    45
+  ],
+  "bonus": 23,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 4127270400,
+      "totalAmount": 20636352000
+    },
+    {
+      "rank": 2,
+      "winners": 44,
+      "amountPerWinner": 78168000,
+      "totalAmount": 3439392000
+    },
+    {
+      "rank": 3,
+      "winners": 2082,
+      "amountPerWinner": 1651966,
+      "totalAmount": 3439393212
+    },
+    {
+      "rank": 4,
+      "winners": 109226,
+      "amountPerWinner": 50000,
+      "totalAmount": 5461300000
+    },
+    {
+      "rank": 5,
+      "winners": 1839873,
+      "amountPerWinner": 5000,
+      "totalAmount": 9199365000
+    }
+  ],
+  "totalSales": 84351602000
+}

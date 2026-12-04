@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 293,
+  "drawDate": "2008-07-12",
+  "numbers": [
+    1,
+    9,
+    17,
+    21,
+    29,
+    33
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 1656764400,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 21,
+      "amountPerWinner": 78893543,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1154,
+      "amountPerWinner": 1435672,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 61059,
+      "amountPerWinner": 54268,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 926442,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 42399708000
+}

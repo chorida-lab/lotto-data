@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 680,
+  "drawDate": "2015-12-12",
+  "numbers": [
+    4,
+    10,
+    19,
+    29,
+    32,
+    42
+  ],
+  "bonus": 30,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 14,
+      "amountPerWinner": 1110570563,
+      "totalAmount": 15547987882
+    },
+    {
+      "rank": 2,
+      "winners": 44,
+      "amountPerWinner": 58893894,
+      "totalAmount": 2591331336
+    },
+    {
+      "rank": 3,
+      "winners": 1870,
+      "amountPerWinner": 1385739,
+      "totalAmount": 2591331930
+    },
+    {
+      "rank": 4,
+      "winners": 86441,
+      "amountPerWinner": 50000,
+      "totalAmount": 4322050000
+    },
+    {
+      "rank": 5,
+      "winners": 1413980,
+      "amountPerWinner": 5000,
+      "totalAmount": 7069900000
+    }
+  ],
+  "totalSales": 64245201000
+}

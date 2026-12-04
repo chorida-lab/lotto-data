@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 140,
+  "drawDate": "2005-08-06",
+  "numbers": [
+    3,
+    13,
+    17,
+    18,
+    19,
+    28
+  ],
+  "bonus": 8,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 2109462840,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 34,
+      "amountPerWinner": 51702521,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1310,
+      "amountPerWinner": 1341898,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 64372,
+      "amountPerWinner": 54617,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1082575,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 45983464000
+}

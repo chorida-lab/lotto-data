@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 112,
+  "drawDate": "2005-01-22",
+  "numbers": [
+    26,
+    29,
+    30,
+    33,
+    41,
+    42
+  ],
+  "bonus": 43,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 1567271167,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 32,
+      "amountPerWinner": 73465836,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1370,
+      "amountPerWinner": 1715991,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 70247,
+      "amountPerWinner": 66933,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1227387,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 59292005000
+}

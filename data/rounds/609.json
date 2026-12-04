@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 609,
+  "drawDate": "2014-08-02",
+  "numbers": [
+    4,
+    8,
+    27,
+    34,
+    39,
+    40
+  ],
+  "bonus": 13,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 2,
+      "amountPerWinner": 6339311438,
+      "totalAmount": 12678622876
+    },
+    {
+      "rank": 2,
+      "winners": 47,
+      "amountPerWinner": 44959656,
+      "totalAmount": 2113103832
+    },
+    {
+      "rank": 3,
+      "winners": 1621,
+      "amountPerWinner": 1303581,
+      "totalAmount": 2113104801
+    },
+    {
+      "rank": 4,
+      "winners": 80472,
+      "amountPerWinner": 50000,
+      "totalAmount": 4023600000
+    },
+    {
+      "rank": 5,
+      "winners": 1300134,
+      "amountPerWinner": 5000,
+      "totalAmount": 6500670000
+    }
+  ],
+  "totalSales": 54858201000
+}

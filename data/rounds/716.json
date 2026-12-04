@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 716,
+  "drawDate": "2016-08-20",
+  "numbers": [
+    2,
+    6,
+    13,
+    16,
+    29,
+    30
+  ],
+  "bonus": 21,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 12,
+      "amountPerWinner": 1358752157,
+      "totalAmount": 16305025884
+    },
+    {
+      "rank": 2,
+      "winners": 35,
+      "amountPerWinner": 77642981,
+      "totalAmount": 2717504335
+    },
+    {
+      "rank": 3,
+      "winners": 1743,
+      "amountPerWinner": 1559096,
+      "totalAmount": 2717504328
+    },
+    {
+      "rank": 4,
+      "winners": 88628,
+      "amountPerWinner": 50000,
+      "totalAmount": 4431400000
+    },
+    {
+      "rank": 5,
+      "winners": 1469730,
+      "amountPerWinner": 5000,
+      "totalAmount": 7348650000
+    }
+  ],
+  "totalSales": 67040169000
+}

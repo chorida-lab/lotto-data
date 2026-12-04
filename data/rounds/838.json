@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 838,
+  "drawDate": "2018-12-22",
+  "numbers": [
+    9,
+    14,
+    17,
+    33,
+    36,
+    38
+  ],
+  "bonus": 20,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 3813733050,
+      "totalAmount": 19068665250
+    },
+    {
+      "rank": 2,
+      "winners": 68,
+      "amountPerWinner": 46736925,
+      "totalAmount": 3178110900
+    },
+    {
+      "rank": 3,
+      "winners": 2220,
+      "amountPerWinner": 1431582,
+      "totalAmount": 3178112040
+    },
+    {
+      "rank": 4,
+      "winners": 107897,
+      "amountPerWinner": 50000,
+      "totalAmount": 5394850000
+    },
+    {
+      "rank": 5,
+      "winners": 1777501,
+      "amountPerWinner": 5000,
+      "totalAmount": 8887505000
+    }
+  ],
+  "totalSales": 79414484000
+}

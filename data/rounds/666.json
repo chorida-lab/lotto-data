@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 666,
+  "drawDate": "2015-09-05",
+  "numbers": [
+    2,
+    4,
+    6,
+    11,
+    17,
+    28
+  ],
+  "bonus": 16,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 2396901063,
+      "totalAmount": 14381406378
+    },
+    {
+      "rank": 2,
+      "winners": 47,
+      "amountPerWinner": 50997895,
+      "totalAmount": 2396901065
+    },
+    {
+      "rank": 3,
+      "winners": 1947,
+      "amountPerWinner": 1231074,
+      "totalAmount": 2396901078
+    },
+    {
+      "rank": 4,
+      "winners": 93631,
+      "amountPerWinner": 50000,
+      "totalAmount": 4681550000
+    },
+    {
+      "rank": 5,
+      "winners": 1493940,
+      "amountPerWinner": 5000,
+      "totalAmount": 7469700000
+    }
+  ],
+  "totalSales": 62652917000
+}

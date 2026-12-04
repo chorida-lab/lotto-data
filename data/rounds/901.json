@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 901,
+  "drawDate": "2020-03-07",
+  "numbers": [
+    5,
+    18,
+    20,
+    23,
+    30,
+    34
+  ],
+  "bonus": 21,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 2267974667,
+      "totalAmount": 20411772003
+    },
+    {
+      "rank": 2,
+      "winners": 67,
+      "amountPerWinner": 50775553,
+      "totalAmount": 3401962051
+    },
+    {
+      "rank": 3,
+      "winners": 2308,
+      "amountPerWinner": 1473987,
+      "totalAmount": 3401961996
+    },
+    {
+      "rank": 4,
+      "winners": 114451,
+      "amountPerWinner": 50000,
+      "totalAmount": 5722550000
+    },
+    {
+      "rank": 5,
+      "winners": 1890747,
+      "amountPerWinner": 5000,
+      "totalAmount": 9453735000
+    }
+  ],
+  "totalSales": 84783962000
+}

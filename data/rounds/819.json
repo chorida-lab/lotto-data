@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 819,
+  "drawDate": "2018-08-11",
+  "numbers": [
+    16,
+    25,
+    33,
+    38,
+    40,
+    45
+  ],
+  "bonus": 15,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 2594534840,
+      "totalAmount": 18161743880
+    },
+    {
+      "rank": 2,
+      "winners": 49,
+      "amountPerWinner": 61774640,
+      "totalAmount": 3026957360
+    },
+    {
+      "rank": 3,
+      "winners": 1981,
+      "amountPerWinner": 1527995,
+      "totalAmount": 3026958095
+    },
+    {
+      "rank": 4,
+      "winners": 97667,
+      "amountPerWinner": 50000,
+      "totalAmount": 4883350000
+    },
+    {
+      "rank": 5,
+      "winners": 1638089,
+      "amountPerWinner": 5000,
+      "totalAmount": 8190445000
+    }
+  ],
+  "totalSales": 74578907000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1073,
+  "drawDate": "2023-06-24",
+  "numbers": [
+    6,
+    18,
+    28,
+    30,
+    32,
+    38
+  ],
+  "bonus": 15,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 2345227603,
+      "totalAmount": 25797503633
+    },
+    {
+      "rank": 2,
+      "winners": 62,
+      "amountPerWinner": 69348129,
+      "totalAmount": 4299583998
+    },
+    {
+      "rank": 3,
+      "winners": 2994,
+      "amountPerWinner": 1436067,
+      "totalAmount": 4299584598
+    },
+    {
+      "rank": 4,
+      "winners": 146834,
+      "amountPerWinner": 50000,
+      "totalAmount": 7341700000
+    },
+    {
+      "rank": 5,
+      "winners": 2387538,
+      "amountPerWinner": 5000,
+      "totalAmount": 11937690000
+    }
+  ],
+  "totalSales": 107352123000
+}

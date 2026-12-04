@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 328,
+  "drawDate": "2009-03-14",
+  "numbers": [
+    1,
+    6,
+    9,
+    16,
+    17,
+    28
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 1819795900,
+      "totalAmount": 10918775400
+    },
+    {
+      "rank": 2,
+      "winners": 30,
+      "amountPerWinner": 60659864,
+      "totalAmount": 1819795900
+    },
+    {
+      "rank": 3,
+      "winners": 1380,
+      "amountPerWinner": 1318693,
+      "totalAmount": 1819795900
+    },
+    {
+      "rank": 4,
+      "winners": 66590,
+      "amountPerWinner": 54657,
+      "totalAmount": 3639591800
+    },
+    {
+      "rank": 5,
+      "winners": 1092107,
+      "amountPerWinner": 5000,
+      "totalAmount": 5460535000
+    }
+  ],
+  "totalSales": 47316988000
+}

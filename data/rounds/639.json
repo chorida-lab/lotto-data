@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 639,
+  "drawDate": "2015-02-28",
+  "numbers": [
+    6,
+    15,
+    22,
+    23,
+    25,
+    32
+  ],
+  "bonus": 40,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 4061185219,
+      "totalAmount": 16244740876
+    },
+    {
+      "rank": 2,
+      "winners": 45,
+      "amountPerWinner": 60165707,
+      "totalAmount": 2707456815
+    },
+    {
+      "rank": 3,
+      "winners": 1628,
+      "amountPerWinner": 1663058,
+      "totalAmount": 2707458424
+    },
+    {
+      "rank": 4,
+      "winners": 84861,
+      "amountPerWinner": 50000,
+      "totalAmount": 4243050000
+    },
+    {
+      "rank": 5,
+      "winners": 1439719,
+      "amountPerWinner": 5000,
+      "totalAmount": 7198595000
+    }
+  ],
+  "totalSales": 66202599000
+}

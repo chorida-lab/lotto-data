@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 466,
+  "drawDate": "2011-11-05",
+  "numbers": [
+    4,
+    10,
+    13,
+    23,
+    32,
+    44
+  ],
+  "bonus": 20,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 1530313459,
+      "totalAmount": 13772821125
+    },
+    {
+      "rank": 2,
+      "winners": 55,
+      "amountPerWinner": 41735822,
+      "totalAmount": 2295470188
+    },
+    {
+      "rank": 3,
+      "winners": 1746,
+      "amountPerWinner": 1314703,
+      "totalAmount": 2295470188
+    },
+    {
+      "rank": 4,
+      "winners": 83132,
+      "amountPerWinner": 50000,
+      "totalAmount": 4156600000
+    },
+    {
+      "rank": 5,
+      "winners": 1327403,
+      "amountPerWinner": 5000,
+      "totalAmount": 6637015000
+    }
+  ],
+  "totalSales": 58314753000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1043,
+  "drawDate": "2022-11-26",
+  "numbers": [
+    3,
+    5,
+    12,
+    22,
+    26,
+    31
+  ],
+  "bonus": 19,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 17,
+      "amountPerWinner": 1468646956,
+      "totalAmount": 24966998252
+    },
+    {
+      "rank": 2,
+      "winners": 86,
+      "amountPerWinner": 48385656,
+      "totalAmount": 4161166416
+    },
+    {
+      "rank": 3,
+      "winners": 3156,
+      "amountPerWinner": 1318494,
+      "totalAmount": 4161167064
+    },
+    {
+      "rank": 4,
+      "winners": 155087,
+      "amountPerWinner": 50000,
+      "totalAmount": 7754350000
+    },
+    {
+      "rank": 5,
+      "winners": 2495858,
+      "amountPerWinner": 5000,
+      "totalAmount": 12479290000
+    }
+  ],
+  "totalSales": 107045942000
+}

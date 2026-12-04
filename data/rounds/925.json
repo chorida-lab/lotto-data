@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 925,
+  "drawDate": "2020-08-22",
+  "numbers": [
+    13,
+    24,
+    32,
+    34,
+    39,
+    42
+  ],
+  "bonus": 4,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 12,
+      "amountPerWinner": 1771080532,
+      "totalAmount": 21252966384
+    },
+    {
+      "rank": 2,
+      "winners": 68,
+      "amountPerWinner": 52090604,
+      "totalAmount": 3542161072
+    },
+    {
+      "rank": 3,
+      "winners": 2335,
+      "amountPerWinner": 1516986,
+      "totalAmount": 3542162310
+    },
+    {
+      "rank": 4,
+      "winners": 117863,
+      "amountPerWinner": 50000,
+      "totalAmount": 5893150000
+    },
+    {
+      "rank": 5,
+      "winners": 1944019,
+      "amountPerWinner": 5000,
+      "totalAmount": 9720095000
+    }
+  ],
+  "totalSales": 87901067000
+}

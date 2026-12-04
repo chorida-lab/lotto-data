@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 831,
+  "drawDate": "2018-11-03",
+  "numbers": [
+    3,
+    10,
+    16,
+    19,
+    31,
+    39
+  ],
+  "bonus": 9,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 16,
+      "amountPerWinner": 1110702258,
+      "totalAmount": 17771236128
+    },
+    {
+      "rank": 2,
+      "winners": 61,
+      "amountPerWinner": 48555290,
+      "totalAmount": 2961872690
+    },
+    {
+      "rank": 3,
+      "winners": 2660,
+      "amountPerWinner": 1113486,
+      "totalAmount": 2961872760
+    },
+    {
+      "rank": 4,
+      "winners": 117332,
+      "amountPerWinner": 50000,
+      "totalAmount": 5866600000
+    },
+    {
+      "rank": 5,
+      "winners": 1849959,
+      "amountPerWinner": 5000,
+      "totalAmount": 9249795000
+    }
+  ],
+  "totalSales": 77622753000
+}

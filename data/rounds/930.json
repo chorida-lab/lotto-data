@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 930,
+  "drawDate": "2020-09-26",
+  "numbers": [
+    8,
+    21,
+    25,
+    38,
+    39,
+    44
+  ],
+  "bonus": 28,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2832418829,
+      "totalAmount": 22659350632
+    },
+    {
+      "rank": 2,
+      "winners": 55,
+      "amountPerWinner": 68664699,
+      "totalAmount": 3776558445
+    },
+    {
+      "rank": 3,
+      "winners": 2776,
+      "amountPerWinner": 1360432,
+      "totalAmount": 3776559232
+    },
+    {
+      "rank": 4,
+      "winners": 128480,
+      "amountPerWinner": 50000,
+      "totalAmount": 6424000000
+    },
+    {
+      "rank": 5,
+      "winners": 2124548,
+      "amountPerWinner": 5000,
+      "totalAmount": 10622740000
+    }
+  ],
+  "totalSales": 94518415000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 497,
+  "drawDate": "2012-06-09",
+  "numbers": [
+    19,
+    20,
+    23,
+    24,
+    43,
+    44
+  ],
+  "bonus": 13,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 2222817813,
+      "totalAmount": 13336906875
+    },
+    {
+      "rank": 2,
+      "winners": 30,
+      "amountPerWinner": 74093928,
+      "totalAmount": 2222817813
+    },
+    {
+      "rank": 3,
+      "winners": 1148,
+      "amountPerWinner": 1936253,
+      "totalAmount": 2222817813
+    },
+    {
+      "rank": 4,
+      "winners": 61101,
+      "amountPerWinner": 50000,
+      "totalAmount": 3055050000
+    },
+    {
+      "rank": 5,
+      "winners": 1073640,
+      "amountPerWinner": 5000,
+      "totalAmount": 5368200000
+    }
+  ],
+  "totalSales": 52411585000
+}

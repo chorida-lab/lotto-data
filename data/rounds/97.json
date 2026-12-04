@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 97,
+  "drawDate": "2004-10-09",
+  "numbers": [
+    6,
+    7,
+    14,
+    15,
+    20,
+    36
+  ],
+  "bonus": 3,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 1496214000,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 46,
+      "amountPerWinner": 48789587,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1543,
+      "amountPerWinner": 1454518,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 77227,
+      "amountPerWinner": 58123,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1282678,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 57713200000
+}

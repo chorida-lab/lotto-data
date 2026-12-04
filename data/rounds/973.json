@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 973,
+  "drawDate": "2021-07-24",
+  "numbers": [
+    22,
+    26,
+    31,
+    37,
+    41,
+    42
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2912742750,
+      "totalAmount": 23301942000
+    },
+    {
+      "rank": 2,
+      "winners": 42,
+      "amountPerWinner": 92468024,
+      "totalAmount": 3883657008
+    },
+    {
+      "rank": 3,
+      "winners": 2257,
+      "amountPerWinner": 1720717,
+      "totalAmount": 3883658269
+    },
+    {
+      "rank": 4,
+      "winners": 117757,
+      "amountPerWinner": 50000,
+      "totalAmount": 5887850000
+    },
+    {
+      "rank": 5,
+      "winners": 2003966,
+      "amountPerWinner": 5000,
+      "totalAmount": 10019830000
+    }
+  ],
+  "totalSales": 93953872000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 720,
+  "drawDate": "2016-09-17",
+  "numbers": [
+    1,
+    12,
+    29,
+    34,
+    36,
+    37
+  ],
+  "bonus": 41,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 14,
+      "amountPerWinner": 1233770358,
+      "totalAmount": 17272785012
+    },
+    {
+      "rank": 2,
+      "winners": 37,
+      "amountPerWinner": 77805338,
+      "totalAmount": 2878797506
+    },
+    {
+      "rank": 3,
+      "winners": 1778,
+      "amountPerWinner": 1619122,
+      "totalAmount": 2878798916
+    },
+    {
+      "rank": 4,
+      "winners": 88260,
+      "amountPerWinner": 50000,
+      "totalAmount": 4413000000
+    },
+    {
+      "rank": 5,
+      "winners": 1505233,
+      "amountPerWinner": 5000,
+      "totalAmount": 7526165000
+    }
+  ],
+  "totalSales": 69939090000
+}

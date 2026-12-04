@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 130,
+  "drawDate": "2005-05-28",
+  "numbers": [
+    7,
+    19,
+    24,
+    27,
+    42,
+    45
+  ],
+  "bonus": 31,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3036496650,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 30,
+      "amountPerWinner": 67477704,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1273,
+      "amountPerWinner": 1590206,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 63587,
+      "amountPerWinner": 63672,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1087239,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 51359012000
+}

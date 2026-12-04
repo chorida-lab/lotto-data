@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 876,
+  "drawDate": "2019-09-14",
+  "numbers": [
+    5,
+    16,
+    21,
+    26,
+    34,
+    42
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 19,
+      "amountPerWinner": 1090657856,
+      "totalAmount": 20722499264
+    },
+    {
+      "rank": 2,
+      "winners": 59,
+      "amountPerWinner": 58538134,
+      "totalAmount": 3453749906
+    },
+    {
+      "rank": 3,
+      "winners": 2427,
+      "amountPerWinner": 1423054,
+      "totalAmount": 3453752058
+    },
+    {
+      "rank": 4,
+      "winners": 112619,
+      "amountPerWinner": 50000,
+      "totalAmount": 5630950000
+    },
+    {
+      "rank": 5,
+      "winners": 1856647,
+      "amountPerWinner": 5000,
+      "totalAmount": 9283235000
+    }
+  ],
+  "totalSales": 85088368000
+}

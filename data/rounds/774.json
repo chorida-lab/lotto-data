@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 774,
+  "drawDate": "2017-09-30",
+  "numbers": [
+    12,
+    15,
+    18,
+    28,
+    34,
+    42
+  ],
+  "bonus": 9,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 1709721512,
+      "totalAmount": 18806936632
+    },
+    {
+      "rank": 2,
+      "winners": 60,
+      "amountPerWinner": 52241491,
+      "totalAmount": 3134489460
+    },
+    {
+      "rank": 3,
+      "winners": 1956,
+      "amountPerWinner": 1602500,
+      "totalAmount": 3134490000
+    },
+    {
+      "rank": 4,
+      "winners": 101524,
+      "amountPerWinner": 50000,
+      "totalAmount": 5076200000
+    },
+    {
+      "rank": 5,
+      "winners": 1704279,
+      "amountPerWinner": 5000,
+      "totalAmount": 8521395000
+    }
+  ],
+  "totalSales": 77347021000
+}

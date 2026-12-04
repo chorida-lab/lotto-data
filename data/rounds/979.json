@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 979,
+  "drawDate": "2021-09-04",
+  "numbers": [
+    7,
+    11,
+    16,
+    21,
+    27,
+    33
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 14,
+      "amountPerWinner": 1606400518,
+      "totalAmount": 22489607252
+    },
+    {
+      "rank": 2,
+      "winners": 79,
+      "amountPerWinner": 47446429,
+      "totalAmount": 3748267891
+    },
+    {
+      "rank": 3,
+      "winners": 3414,
+      "amountPerWinner": 1097911,
+      "totalAmount": 3748268154
+    },
+    {
+      "rank": 4,
+      "winners": 154980,
+      "amountPerWinner": 50000,
+      "totalAmount": 7749000000
+    },
+    {
+      "rank": 5,
+      "winners": 2403760,
+      "amountPerWinner": 5000,
+      "totalAmount": 12018800000
+    }
+  ],
+  "totalSales": 99507886000
+}

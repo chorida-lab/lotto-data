@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 371,
+  "drawDate": "2010-01-09",
+  "numbers": [
+    7,
+    9,
+    15,
+    26,
+    27,
+    42
+  ],
+  "bonus": 18,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 7,
+      "amountPerWinner": 1524130543,
+      "totalAmount": 10668913800
+    },
+    {
+      "rank": 2,
+      "winners": 29,
+      "amountPerWinner": 61315597,
+      "totalAmount": 1778152300
+    },
+    {
+      "rank": 3,
+      "winners": 1201,
+      "amountPerWinner": 1480560,
+      "totalAmount": 1778152300
+    },
+    {
+      "rank": 4,
+      "winners": 62102,
+      "amountPerWinner": 57266,
+      "totalAmount": 3556304600
+    },
+    {
+      "rank": 5,
+      "winners": 1028012,
+      "amountPerWinner": 5000,
+      "totalAmount": 5140060000
+    }
+  ],
+  "totalSales": 45843166000
+}

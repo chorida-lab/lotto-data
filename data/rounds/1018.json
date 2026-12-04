@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1018,
+  "drawDate": "2022-06-04",
+  "numbers": [
+    3,
+    19,
+    21,
+    25,
+    37,
+    45
+  ],
+  "bonus": 35,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 2,
+      "amountPerWinner": 12361744688,
+      "totalAmount": 24723489376
+    },
+    {
+      "rank": 2,
+      "winners": 62,
+      "amountPerWinner": 66460993,
+      "totalAmount": 4120581566
+    },
+    {
+      "rank": 3,
+      "winners": 2693,
+      "amountPerWinner": 1530109,
+      "totalAmount": 4120583537
+    },
+    {
+      "rank": 4,
+      "winners": 130602,
+      "amountPerWinner": 50000,
+      "totalAmount": 6530100000
+    },
+    {
+      "rank": 5,
+      "winners": 2216230,
+      "amountPerWinner": 5000,
+      "totalAmount": 11081150000
+    }
+  ],
+  "totalSales": 101151805000
+}

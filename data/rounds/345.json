@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 345,
+  "drawDate": "2009-07-11",
+  "numbers": [
+    15,
+    20,
+    23,
+    29,
+    39,
+    42
+  ],
+  "bonus": 2,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 2,
+      "amountPerWinner": 5203577550,
+      "totalAmount": 10407155100
+    },
+    {
+      "rank": 2,
+      "winners": 38,
+      "amountPerWinner": 45645418,
+      "totalAmount": 1734525850
+    },
+    {
+      "rank": 3,
+      "winners": 1028,
+      "amountPerWinner": 1687282,
+      "totalAmount": 1734525850
+    },
+    {
+      "rank": 4,
+      "winners": 50722,
+      "amountPerWinner": 68394,
+      "totalAmount": 3469051700
+    },
+    {
+      "rank": 5,
+      "winners": 884042,
+      "amountPerWinner": 5000,
+      "totalAmount": 4420210000
+    }
+  ],
+  "totalSales": 43530937000
+}

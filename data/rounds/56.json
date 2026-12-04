@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 56,
+  "drawDate": "2003-12-27",
+  "numbers": [
+    10,
+    14,
+    30,
+    31,
+    33,
+    37
+  ],
+  "bonus": 19,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3777570900,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 29,
+      "amountPerWinner": 86840700,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1359,
+      "amountPerWinner": 1853100,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 41156,
+      "amountPerWinner": 122300,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 744566,
+      "amountPerWinner": 10000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 65258932000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1000,
+  "drawDate": "2022-01-29",
+  "numbers": [
+    2,
+    8,
+    19,
+    22,
+    32,
+    42
+  ],
+  "bonus": 39,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 22,
+      "amountPerWinner": 1246819620,
+      "totalAmount": 27430031640
+    },
+    {
+      "rank": 2,
+      "winners": 109,
+      "amountPerWinner": 41941945,
+      "totalAmount": 4571672005
+    },
+    {
+      "rank": 3,
+      "winners": 4018,
+      "amountPerWinner": 1137798,
+      "totalAmount": 4571672364
+    },
+    {
+      "rank": 4,
+      "winners": 180052,
+      "amountPerWinner": 50000,
+      "totalAmount": 9002600000
+    },
+    {
+      "rank": 5,
+      "winners": 2747686,
+      "amountPerWinner": 5000,
+      "totalAmount": 13738430000
+    }
+  ],
+  "totalSales": 118628811000
+}

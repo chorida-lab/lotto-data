@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 12,
+  "drawDate": "2003-02-22",
+  "numbers": [
+    2,
+    11,
+    21,
+    25,
+    39,
+    45
+  ],
+  "bonus": 44,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 12,
+      "amountPerWinner": 1348845700,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 27,
+      "amountPerWinner": 99914400,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1903,
+      "amountPerWinner": 1417500,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 76845,
+      "amountPerWinner": 70200,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1115084,
+      "amountPerWinner": 10000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 76255508000
+}

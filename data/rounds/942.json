@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 942,
+  "drawDate": "2020-12-19",
+  "numbers": [
+    10,
+    12,
+    18,
+    35,
+    42,
+    43
+  ],
+  "bonus": 39,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 3761680313,
+      "totalAmount": 22570081878
+    },
+    {
+      "rank": 2,
+      "winners": 52,
+      "amountPerWinner": 72340007,
+      "totalAmount": 3761680364
+    },
+    {
+      "rank": 3,
+      "winners": 2473,
+      "amountPerWinner": 1521101,
+      "totalAmount": 3761682773
+    },
+    {
+      "rank": 4,
+      "winners": 120907,
+      "amountPerWinner": 50000,
+      "totalAmount": 6045350000
+    },
+    {
+      "rank": 5,
+      "winners": 2045438,
+      "amountPerWinner": 5000,
+      "totalAmount": 10227190000
+    }
+  ],
+  "totalSales": 92731965000
+}

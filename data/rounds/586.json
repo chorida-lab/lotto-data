@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 586,
+  "drawDate": "2014-02-22",
+  "numbers": [
+    2,
+    7,
+    12,
+    15,
+    21,
+    34
+  ],
+  "bonus": 5,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1778354344,
+      "totalAmount": 14226834752
+    },
+    {
+      "rank": 2,
+      "winners": 46,
+      "amountPerWinner": 51546503,
+      "totalAmount": 2371139138
+    },
+    {
+      "rank": 3,
+      "winners": 1570,
+      "amountPerWinner": 1510280,
+      "totalAmount": 2371139600
+    },
+    {
+      "rank": 4,
+      "winners": 80965,
+      "amountPerWinner": 50000,
+      "totalAmount": 4048250000
+    },
+    {
+      "rank": 5,
+      "winners": 1346737,
+      "amountPerWinner": 5000,
+      "totalAmount": 6733685000
+    }
+  ],
+  "totalSales": 59502096000
+}

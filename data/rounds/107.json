@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 107,
+  "drawDate": "2004-12-18",
+  "numbers": [
+    1,
+    4,
+    5,
+    6,
+    9,
+    31
+  ],
+  "bonus": 17,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 2,
+      "amountPerWinner": 6679927800,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 35,
+      "amountPerWinner": 63618360,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 2181,
+      "amountPerWinner": 1020928,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 91651,
+      "amountPerWinner": 48590,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1301235,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 57545202000
+}

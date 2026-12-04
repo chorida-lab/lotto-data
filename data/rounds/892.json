@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 892,
+  "drawDate": "2020-01-04",
+  "numbers": [
+    4,
+    9,
+    17,
+    18,
+    26,
+    42
+  ],
+  "bonus": 36,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 17,
+      "amountPerWinner": 1282017464,
+      "totalAmount": 21794296888
+    },
+    {
+      "rank": 2,
+      "winners": 78,
+      "amountPerWinner": 46569011,
+      "totalAmount": 3632382858
+    },
+    {
+      "rank": 3,
+      "winners": 2709,
+      "amountPerWinner": 1340858,
+      "totalAmount": 3632384322
+    },
+    {
+      "rank": 4,
+      "winners": 134155,
+      "amountPerWinner": 50000,
+      "totalAmount": 6707750000
+    },
+    {
+      "rank": 5,
+      "winners": 2155749,
+      "amountPerWinner": 5000,
+      "totalAmount": 10778745000
+    }
+  ],
+  "totalSales": 93091115000
+}

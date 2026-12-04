@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1084,
+  "drawDate": "2023-09-09",
+  "numbers": [
+    8,
+    12,
+    13,
+    29,
+    33,
+    42
+  ],
+  "bonus": 5,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 15,
+      "amountPerWinner": 1738764600,
+      "totalAmount": 26081469000
+    },
+    {
+      "rank": 2,
+      "winners": 107,
+      "amountPerWinner": 40625342,
+      "totalAmount": 4346911594
+    },
+    {
+      "rank": 3,
+      "winners": 3003,
+      "amountPerWinner": 1447523,
+      "totalAmount": 4346911569
+    },
+    {
+      "rank": 4,
+      "winners": 151391,
+      "amountPerWinner": 50000,
+      "totalAmount": 7569550000
+    },
+    {
+      "rank": 5,
+      "winners": 2512924,
+      "amountPerWinner": 5000,
+      "totalAmount": 12564620000
+    }
+  ],
+  "totalSales": 109818924000
+}

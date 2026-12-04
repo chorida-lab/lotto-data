@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 606,
+  "drawDate": "2014-07-12",
+  "numbers": [
+    1,
+    5,
+    6,
+    14,
+    20,
+    39
+  ],
+  "bonus": 22,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 1311566850,
+      "totalAmount": 13115668500
+    },
+    {
+      "rank": 2,
+      "winners": 44,
+      "amountPerWinner": 49680563,
+      "totalAmount": 2185944772
+    },
+    {
+      "rank": 3,
+      "winners": 1542,
+      "amountPerWinner": 1417604,
+      "totalAmount": 2185945368
+    },
+    {
+      "rank": 4,
+      "winners": 82879,
+      "amountPerWinner": 50000,
+      "totalAmount": 4143950000
+    },
+    {
+      "rank": 5,
+      "winners": 1366588,
+      "amountPerWinner": 5000,
+      "totalAmount": 6832940000
+    }
+  ],
+  "totalSales": 56928896000
+}

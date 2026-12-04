@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 695,
+  "drawDate": "2016-03-26",
+  "numbers": [
+    4,
+    18,
+    26,
+    33,
+    34,
+    38
+  ],
+  "bonus": 14,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 1450214830,
+      "totalAmount": 15952363130
+    },
+    {
+      "rank": 2,
+      "winners": 66,
+      "amountPerWinner": 40283746,
+      "totalAmount": 2658727236
+    },
+    {
+      "rank": 3,
+      "winners": 1979,
+      "amountPerWinner": 1343471,
+      "totalAmount": 2658729109
+    },
+    {
+      "rank": 4,
+      "winners": 95436,
+      "amountPerWinner": 50000,
+      "totalAmount": 4771800000
+    },
+    {
+      "rank": 5,
+      "winners": 1558885,
+      "amountPerWinner": 5000,
+      "totalAmount": 7794425000
+    }
+  ],
+  "totalSales": 67672085000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 915,
+  "drawDate": "2020-06-13",
+  "numbers": [
+    2,
+    6,
+    11,
+    13,
+    22,
+    37
+  ],
+  "bonus": 14,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 3518640500,
+      "totalAmount": 21111843000
+    },
+    {
+      "rank": 2,
+      "winners": 63,
+      "amountPerWinner": 55851437,
+      "totalAmount": 3518640531
+    },
+    {
+      "rank": 3,
+      "winners": 2436,
+      "amountPerWinner": 1444434,
+      "totalAmount": 3518641224
+    },
+    {
+      "rank": 4,
+      "winners": 119025,
+      "amountPerWinner": 50000,
+      "totalAmount": 5951250000
+    },
+    {
+      "rank": 5,
+      "winners": 1966167,
+      "amountPerWinner": 5000,
+      "totalAmount": 9830835000
+    }
+  ],
+  "totalSales": 87862418000
+}

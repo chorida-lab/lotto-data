@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1170,
+  "drawDate": "2025-05-03",
+  "numbers": [
+    3,
+    13,
+    28,
+    34,
+    38,
+    42
+  ],
+  "bonus": 25,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 20,
+      "amountPerWinner": 1386550969,
+      "totalAmount": 27731019380
+    },
+    {
+      "rank": 2,
+      "winners": 103,
+      "amountPerWinner": 44872200,
+      "totalAmount": 4621836600
+    },
+    {
+      "rank": 3,
+      "winners": 5668,
+      "amountPerWinner": 815427,
+      "totalAmount": 4621840236
+    },
+    {
+      "rank": 4,
+      "winners": 163866,
+      "amountPerWinner": 50000,
+      "totalAmount": 8193300000
+    },
+    {
+      "rank": 5,
+      "winners": 2637401,
+      "amountPerWinner": 5000,
+      "totalAmount": 13187005000
+    }
+  ],
+  "totalSales": 116709995000
+}

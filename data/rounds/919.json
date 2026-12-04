@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 919,
+  "drawDate": "2020-07-11",
+  "numbers": [
+    9,
+    14,
+    17,
+    18,
+    42,
+    44
+  ],
+  "bonus": 35,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 5,
+      "amountPerWinner": 4305150450,
+      "totalAmount": 21525752250
+    },
+    {
+      "rank": 2,
+      "winners": 56,
+      "amountPerWinner": 64064739,
+      "totalAmount": 3587625384
+    },
+    {
+      "rank": 3,
+      "winners": 2541,
+      "amountPerWinner": 1411896,
+      "totalAmount": 3587627736
+    },
+    {
+      "rank": 4,
+      "winners": 122864,
+      "amountPerWinner": 50000,
+      "totalAmount": 6143200000
+    },
+    {
+      "rank": 5,
+      "winners": 2052965,
+      "amountPerWinner": 5000,
+      "totalAmount": 10264825000
+    }
+  ],
+  "totalSales": 90218056000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 702,
+  "drawDate": "2016-05-14",
+  "numbers": [
+    3,
+    13,
+    16,
+    24,
+    26,
+    29
+  ],
+  "bonus": 9,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 1465091387,
+      "totalAmount": 16116005257
+    },
+    {
+      "rank": 2,
+      "winners": 46,
+      "amountPerWinner": 58391324,
+      "totalAmount": 2686000904
+    },
+    {
+      "rank": 3,
+      "winners": 1819,
+      "amountPerWinner": 1476636,
+      "totalAmount": 2686000884
+    },
+    {
+      "rank": 4,
+      "winners": 88043,
+      "amountPerWinner": 50000,
+      "totalAmount": 4402150000
+    },
+    {
+      "rank": 5,
+      "winners": 1443954,
+      "amountPerWinner": 5000,
+      "totalAmount": 7219770000
+    }
+  ],
+  "totalSales": 66219854000
+}

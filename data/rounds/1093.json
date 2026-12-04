@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1093,
+  "drawDate": "2023-11-11",
+  "numbers": [
+    10,
+    17,
+    22,
+    30,
+    35,
+    43
+  ],
+  "bonus": 44,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 13,
+      "amountPerWinner": 1967040750,
+      "totalAmount": 25571529750
+    },
+    {
+      "rank": 2,
+      "winners": 65,
+      "amountPerWinner": 65568025,
+      "totalAmount": 4261921625
+    },
+    {
+      "rank": 3,
+      "winners": 2928,
+      "amountPerWinner": 1455575,
+      "totalAmount": 4261923600
+    },
+    {
+      "rank": 4,
+      "winners": 141232,
+      "amountPerWinner": 50000,
+      "totalAmount": 7061600000
+    },
+    {
+      "rank": 5,
+      "winners": 2327509,
+      "amountPerWinner": 5000,
+      "totalAmount": 11637545000
+    }
+  ],
+  "totalSales": 105589036000
+}

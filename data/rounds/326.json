@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 326,
+  "drawDate": "2009-02-28",
+  "numbers": [
+    16,
+    23,
+    25,
+    33,
+    36,
+    39
+  ],
+  "bonus": 40,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 1832134550,
+      "totalAmount": 10992807300
+    },
+    {
+      "rank": 2,
+      "winners": 31,
+      "amountPerWinner": 59101115,
+      "totalAmount": 1832134550
+    },
+    {
+      "rank": 3,
+      "winners": 1335,
+      "amountPerWinner": 1372386,
+      "totalAmount": 1832134550
+    },
+    {
+      "rank": 4,
+      "winners": 64087,
+      "amountPerWinner": 57177,
+      "totalAmount": 3664269100
+    },
+    {
+      "rank": 5,
+      "winners": 1058186,
+      "amountPerWinner": 5000,
+      "totalAmount": 5290930000
+    }
+  ],
+  "totalSales": 47224551000
+}

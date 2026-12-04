@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 480,
+  "drawDate": "2012-02-11",
+  "numbers": [
+    3,
+    5,
+    10,
+    17,
+    30,
+    31
+  ],
+  "bonus": 16,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 2996742282,
+      "totalAmount": 11986969125
+    },
+    {
+      "rank": 2,
+      "winners": 50,
+      "amountPerWinner": 39956564,
+      "totalAmount": 1997828188
+    },
+    {
+      "rank": 3,
+      "winners": 1983,
+      "amountPerWinner": 1007478,
+      "totalAmount": 1997828188
+    },
+    {
+      "rank": 4,
+      "winners": 96288,
+      "amountPerWinner": 50000,
+      "totalAmount": 4814400000
+    },
+    {
+      "rank": 5,
+      "winners": 1382163,
+      "amountPerWinner": 5000,
+      "totalAmount": 6910815000
+    }
+  ],
+  "totalSales": 55415681000
+}

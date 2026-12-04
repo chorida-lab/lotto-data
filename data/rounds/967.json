@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 967,
+  "drawDate": "2021-06-12",
+  "numbers": [
+    1,
+    6,
+    13,
+    37,
+    38,
+    40
+  ],
+  "bonus": 9,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 5809776094,
+      "totalAmount": 23239104376
+    },
+    {
+      "rank": 2,
+      "winners": 69,
+      "amountPerWinner": 56133103,
+      "totalAmount": 3873184107
+    },
+    {
+      "rank": 3,
+      "winners": 2475,
+      "amountPerWinner": 1564923,
+      "totalAmount": 3873184425
+    },
+    {
+      "rank": 4,
+      "winners": 121200,
+      "amountPerWinner": 50000,
+      "totalAmount": 6060000000
+    },
+    {
+      "rank": 5,
+      "winners": 2042462,
+      "amountPerWinner": 5000,
+      "totalAmount": 10212310000
+    }
+  ],
+  "totalSales": 94515565000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 913,
+  "drawDate": "2020-05-30",
+  "numbers": [
+    6,
+    14,
+    16,
+    21,
+    27,
+    37
+  ],
+  "bonus": 40,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 16,
+      "amountPerWinner": 1338755602,
+      "totalAmount": 21420089632
+    },
+    {
+      "rank": 2,
+      "winners": 66,
+      "amountPerWinner": 54091136,
+      "totalAmount": 3570014976
+    },
+    {
+      "rank": 3,
+      "winners": 2467,
+      "amountPerWinner": 1447108,
+      "totalAmount": 3570015436
+    },
+    {
+      "rank": 4,
+      "winners": 122530,
+      "amountPerWinner": 50000,
+      "totalAmount": 6126500000
+    },
+    {
+      "rank": 5,
+      "winners": 1996371,
+      "amountPerWinner": 5000,
+      "totalAmount": 9981855000
+    }
+  ],
+  "totalSales": 89336949000
+}

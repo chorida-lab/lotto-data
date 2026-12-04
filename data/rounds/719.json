@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 719,
+  "drawDate": "2016-09-10",
+  "numbers": [
+    4,
+    8,
+    13,
+    19,
+    20,
+    43
+  ],
+  "bonus": 26,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 1879581334,
+      "totalAmount": 16916232006
+    },
+    {
+      "rank": 2,
+      "winners": 58,
+      "amountPerWinner": 48609863,
+      "totalAmount": 2819372054
+    },
+    {
+      "rank": 3,
+      "winners": 2020,
+      "amountPerWinner": 1395729,
+      "totalAmount": 2819372580
+    },
+    {
+      "rank": 4,
+      "winners": 99906,
+      "amountPerWinner": 50000,
+      "totalAmount": 4995300000
+    },
+    {
+      "rank": 5,
+      "winners": 1627784,
+      "amountPerWinner": 5000,
+      "totalAmount": 8138920000
+    }
+  ],
+  "totalSales": 71378392000
+}

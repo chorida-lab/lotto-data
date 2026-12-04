@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 860,
+  "drawDate": "2019-05-25",
+  "numbers": [
+    4,
+    8,
+    18,
+    25,
+    27,
+    32
+  ],
+  "bonus": 42,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 1879899825,
+      "totalAmount": 18798998250
+    },
+    {
+      "rank": 2,
+      "winners": 62,
+      "amountPerWinner": 50534942,
+      "totalAmount": 3133166404
+    },
+    {
+      "rank": 3,
+      "winners": 2339,
+      "amountPerWinner": 1339533,
+      "totalAmount": 3133167687
+    },
+    {
+      "rank": 4,
+      "winners": 128867,
+      "amountPerWinner": 50000,
+      "totalAmount": 6443350000
+    },
+    {
+      "rank": 5,
+      "winners": 1882931,
+      "amountPerWinner": 5000,
+      "totalAmount": 9414655000
+    }
+  ],
+  "totalSales": 81846672000
+}

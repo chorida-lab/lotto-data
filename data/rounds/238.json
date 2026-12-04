@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 238,
+  "drawDate": "2007-06-23",
+  "numbers": [
+    2,
+    4,
+    15,
+    28,
+    31,
+    34
+  ],
+  "bonus": 35,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 1121660567,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 29,
+      "amountPerWinner": 58016926,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1066,
+      "amountPerWinner": 1578322,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 54591,
+      "amountPerWinner": 61640,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 930266,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 42952477000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 706,
+  "drawDate": "2016-06-11",
+  "numbers": [
+    3,
+    4,
+    6,
+    10,
+    28,
+    30
+  ],
+  "bonus": 37,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3831746063,
+      "totalAmount": 15326984252
+    },
+    {
+      "rank": 2,
+      "winners": 51,
+      "amountPerWinner": 50088184,
+      "totalAmount": 2554497384
+    },
+    {
+      "rank": 3,
+      "winners": 2108,
+      "amountPerWinner": 1211811,
+      "totalAmount": 2554497588
+    },
+    {
+      "rank": 4,
+      "winners": 95376,
+      "amountPerWinner": 50000,
+      "totalAmount": 4768800000
+    },
+    {
+      "rank": 5,
+      "winners": 1531393,
+      "amountPerWinner": 5000,
+      "totalAmount": 7656965000
+    }
+  ],
+  "totalSales": 65723488000
+}

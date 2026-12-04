@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 975,
+  "drawDate": "2021-08-07",
+  "numbers": [
+    7,
+    8,
+    9,
+    17,
+    22,
+    24
+  ],
+  "bonus": 5,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 2440410375,
+      "totalAmount": 21963693375
+    },
+    {
+      "rank": 2,
+      "winners": 61,
+      "amountPerWinner": 60010092,
+      "totalAmount": 3660615612
+    },
+    {
+      "rank": 3,
+      "winners": 2828,
+      "amountPerWinner": 1294419,
+      "totalAmount": 3660616932
+    },
+    {
+      "rank": 4,
+      "winners": 135604,
+      "amountPerWinner": 50000,
+      "totalAmount": 6780200000
+    },
+    {
+      "rank": 5,
+      "winners": 2212347,
+      "amountPerWinner": 5000,
+      "totalAmount": 11061735000
+    }
+  ],
+  "totalSales": 94253719000
+}

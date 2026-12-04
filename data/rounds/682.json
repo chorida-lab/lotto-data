@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 682,
+  "drawDate": "2015-12-26",
+  "numbers": [
+    17,
+    23,
+    27,
+    35,
+    38,
+    43
+  ],
+  "bonus": 2,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 4063713563,
+      "totalAmount": 16254854252
+    },
+    {
+      "rank": 2,
+      "winners": 56,
+      "amountPerWinner": 48377543,
+      "totalAmount": 2709142408
+    },
+    {
+      "rank": 3,
+      "winners": 1851,
+      "amountPerWinner": 1463611,
+      "totalAmount": 2709143961
+    },
+    {
+      "rank": 4,
+      "winners": 87618,
+      "amountPerWinner": 50000,
+      "totalAmount": 4380900000
+    },
+    {
+      "rank": 5,
+      "winners": 1464978,
+      "amountPerWinner": 5000,
+      "totalAmount": 7324890000
+    }
+  ],
+  "totalSales": 66757858000
+}

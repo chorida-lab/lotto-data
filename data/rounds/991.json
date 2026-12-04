@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 991,
+  "drawDate": "2021-11-27",
+  "numbers": [
+    13,
+    18,
+    25,
+    31,
+    33,
+    44
+  ],
+  "bonus": 38,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 2904166032,
+      "totalAmount": 23233328256
+    },
+    {
+      "rank": 2,
+      "winners": 110,
+      "amountPerWinner": 35202013,
+      "totalAmount": 3872221430
+    },
+    {
+      "rank": 3,
+      "winners": 2969,
+      "amountPerWinner": 1304218,
+      "totalAmount": 3872223242
+    },
+    {
+      "rank": 4,
+      "winners": 138068,
+      "amountPerWinner": 50000,
+      "totalAmount": 6903400000
+    },
+    {
+      "rank": 5,
+      "winners": 2226394,
+      "amountPerWinner": 5000,
+      "totalAmount": 11131970000
+    }
+  ],
+  "totalSales": 98026282000
+}

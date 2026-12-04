@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 662,
+  "drawDate": "2015-08-08",
+  "numbers": [
+    5,
+    6,
+    9,
+    11,
+    15,
+    37
+  ],
+  "bonus": 26,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1689733688,
+      "totalAmount": 13517869504
+    },
+    {
+      "rank": 2,
+      "winners": 43,
+      "amountPerWinner": 52394844,
+      "totalAmount": 2252978292
+    },
+    {
+      "rank": 3,
+      "winners": 1787,
+      "amountPerWinner": 1260761,
+      "totalAmount": 2252979907
+    },
+    {
+      "rank": 4,
+      "winners": 88493,
+      "amountPerWinner": 50000,
+      "totalAmount": 4424650000
+    },
+    {
+      "rank": 5,
+      "winners": 1426759,
+      "amountPerWinner": 5000,
+      "totalAmount": 7133795000
+    }
+  ],
+  "totalSales": 59164542000
+}

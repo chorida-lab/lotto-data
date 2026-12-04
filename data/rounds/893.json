@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 893,
+  "drawDate": "2020-01-11",
+  "numbers": [
+    1,
+    15,
+    17,
+    23,
+    25,
+    41
+  ],
+  "bonus": 10,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 2377433625,
+      "totalAmount": 21396902625
+    },
+    {
+      "rank": 2,
+      "winners": 58,
+      "amountPerWinner": 61485353,
+      "totalAmount": 3566150474
+    },
+    {
+      "rank": 3,
+      "winners": 2113,
+      "amountPerWinner": 1687720,
+      "totalAmount": 3566152360
+    },
+    {
+      "rank": 4,
+      "winners": 116062,
+      "amountPerWinner": 50000,
+      "totalAmount": 5803100000
+    },
+    {
+      "rank": 5,
+      "winners": 1899696,
+      "amountPerWinner": 5000,
+      "totalAmount": 9498480000
+    }
+  ],
+  "totalSales": 87661567000
+}

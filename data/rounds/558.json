@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 558,
+  "drawDate": "2013-08-10",
+  "numbers": [
+    12,
+    15,
+    19,
+    26,
+    40,
+    43
+  ],
+  "bonus": 29,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 1315913663,
+      "totalAmount": 13159136625
+    },
+    {
+      "rank": 2,
+      "winners": 51,
+      "amountPerWinner": 43003715,
+      "totalAmount": 2193189438
+    },
+    {
+      "rank": 3,
+      "winners": 1408,
+      "amountPerWinner": 1557663,
+      "totalAmount": 2193189438
+    },
+    {
+      "rank": 4,
+      "winners": 77834,
+      "amountPerWinner": 50000,
+      "totalAmount": 3891700000
+    },
+    {
+      "rank": 5,
+      "winners": 1206457,
+      "amountPerWinner": 5000,
+      "totalAmount": 6032285000
+    }
+  ],
+  "totalSales": 54939001000
+}

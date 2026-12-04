@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 195,
+  "drawDate": "2006-08-26",
+  "numbers": [
+    7,
+    10,
+    19,
+    22,
+    35,
+    40
+  ],
+  "bonus": 31,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 918992591,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 66,
+      "amountPerWinner": 25527572,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1691,
+      "amountPerWinner": 996346,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 70324,
+      "amountPerWinner": 47916,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1067833,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 44374725000
+}

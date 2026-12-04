@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 850,
+  "drawDate": "2019-03-16",
+  "numbers": [
+    16,
+    20,
+    24,
+    28,
+    36,
+    39
+  ],
+  "bonus": 5,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 6,
+      "amountPerWinner": 3377587875,
+      "totalAmount": 20265527250
+    },
+    {
+      "rank": 2,
+      "winners": 55,
+      "amountPerWinner": 61410689,
+      "totalAmount": 3377587895
+    },
+    {
+      "rank": 3,
+      "winners": 2023,
+      "amountPerWinner": 1669594,
+      "totalAmount": 3377588662
+    },
+    {
+      "rank": 4,
+      "winners": 101591,
+      "amountPerWinner": 50000,
+      "totalAmount": 5079550000
+    },
+    {
+      "rank": 5,
+      "winners": 1727367,
+      "amountPerWinner": 5000,
+      "totalAmount": 8636835000
+    }
+  ],
+  "totalSales": 81474176000
+}

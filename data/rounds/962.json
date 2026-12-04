@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 962,
+  "drawDate": "2021-05-08",
+  "numbers": [
+    1,
+    18,
+    28,
+    31,
+    34,
+    43
+  ],
+  "bonus": 40,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 12,
+      "amountPerWinner": 1940906094,
+      "totalAmount": 23290873128
+    },
+    {
+      "rank": 2,
+      "winners": 73,
+      "amountPerWinner": 53175510,
+      "totalAmount": 3881812230
+    },
+    {
+      "rank": 3,
+      "winners": 2581,
+      "amountPerWinner": 1503996,
+      "totalAmount": 3881813676
+    },
+    {
+      "rank": 4,
+      "winners": 126528,
+      "amountPerWinner": 50000,
+      "totalAmount": 6326400000
+    },
+    {
+      "rank": 5,
+      "winners": 2119457,
+      "amountPerWinner": 5000,
+      "totalAmount": 10597285000
+    }
+  ],
+  "totalSales": 95956365000
+}

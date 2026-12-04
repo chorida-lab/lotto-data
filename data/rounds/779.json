@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 779,
+  "drawDate": "2017-11-04",
+  "numbers": [
+    6,
+    12,
+    19,
+    24,
+    34,
+    41
+  ],
+  "bonus": 4,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 1527709296,
+      "totalAmount": 16804802256
+    },
+    {
+      "rank": 2,
+      "winners": 66,
+      "amountPerWinner": 42436370,
+      "totalAmount": 2800800420
+    },
+    {
+      "rank": 3,
+      "winners": 2503,
+      "amountPerWinner": 1118978,
+      "totalAmount": 2800801934
+    },
+    {
+      "rank": 4,
+      "winners": 114464,
+      "amountPerWinner": 50000,
+      "totalAmount": 5723200000
+    },
+    {
+      "rank": 5,
+      "winners": 1751447,
+      "amountPerWinner": 5000,
+      "totalAmount": 8757235000
+    }
+  ],
+  "totalSales": 73773676000
+}

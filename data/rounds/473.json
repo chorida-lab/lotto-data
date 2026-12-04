@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 473,
+  "drawDate": "2011-12-24",
+  "numbers": [
+    8,
+    13,
+    20,
+    22,
+    23,
+    36
+  ],
+  "bonus": 34,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 3250418063,
+      "totalAmount": 13001672250
+    },
+    {
+      "rank": 2,
+      "winners": 36,
+      "amountPerWinner": 60192928,
+      "totalAmount": 2166945375
+    },
+    {
+      "rank": 3,
+      "winners": 1313,
+      "amountPerWinner": 1650378,
+      "totalAmount": 2166945375
+    },
+    {
+      "rank": 4,
+      "winners": 67064,
+      "amountPerWinner": 50000,
+      "totalAmount": 3353200000
+    },
+    {
+      "rank": 5,
+      "winners": 1148971,
+      "amountPerWinner": 5000,
+      "totalAmount": 5744855000
+    }
+  ],
+  "totalSales": 52867236000
+}

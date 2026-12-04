@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 906,
+  "drawDate": "2020-04-11",
+  "numbers": [
+    2,
+    5,
+    14,
+    28,
+    31,
+    32
+  ],
+  "bonus": 20,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 9,
+      "amountPerWinner": 2472607250,
+      "totalAmount": 22253465250
+    },
+    {
+      "rank": 2,
+      "winners": 63,
+      "amountPerWinner": 58871602,
+      "totalAmount": 3708910926
+    },
+    {
+      "rank": 3,
+      "winners": 2369,
+      "amountPerWinner": 1565602,
+      "totalAmount": 3708911138
+    },
+    {
+      "rank": 4,
+      "winners": 117171,
+      "amountPerWinner": 50000,
+      "totalAmount": 5858550000
+    },
+    {
+      "rank": 5,
+      "winners": 1988860,
+      "amountPerWinner": 5000,
+      "totalAmount": 9944300000
+    }
+  ],
+  "totalSales": 90948274000
+}

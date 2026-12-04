@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 955,
+  "drawDate": "2021-03-20",
+  "numbers": [
+    4,
+    9,
+    23,
+    26,
+    29,
+    33
+  ],
+  "bonus": 8,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 12,
+      "amountPerWinner": 2023170188,
+      "totalAmount": 24278042256
+    },
+    {
+      "rank": 2,
+      "winners": 71,
+      "amountPerWinner": 56990710,
+      "totalAmount": 4046340410
+    },
+    {
+      "rank": 3,
+      "winners": 2650,
+      "amountPerWinner": 1526921,
+      "totalAmount": 4046340650
+    },
+    {
+      "rank": 4,
+      "winners": 130744,
+      "amountPerWinner": 50000,
+      "totalAmount": 6537200000
+    },
+    {
+      "rank": 5,
+      "winners": 2196889,
+      "amountPerWinner": 5000,
+      "totalAmount": 10984445000
+    }
+  ],
+  "totalSales": 99784736000
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 541,
+  "drawDate": "2013-04-13",
+  "numbers": [
+    8,
+    13,
+    26,
+    28,
+    32,
+    34
+  ],
+  "bonus": 43,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 1269327171,
+      "totalAmount": 13962598875
+    },
+    {
+      "rank": 2,
+      "winners": 40,
+      "amountPerWinner": 58177496,
+      "totalAmount": 2327099813
+    },
+    {
+      "rank": 3,
+      "winners": 1444,
+      "amountPerWinner": 1611565,
+      "totalAmount": 2327099813
+    },
+    {
+      "rank": 4,
+      "winners": 73911,
+      "amountPerWinner": 50000,
+      "totalAmount": 3695550000
+    },
+    {
+      "rank": 5,
+      "winners": 1246235,
+      "amountPerWinner": 5000,
+      "totalAmount": 6231175000
+    }
+  ],
+  "totalSales": 57087047000
+}

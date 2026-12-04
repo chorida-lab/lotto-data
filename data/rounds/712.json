@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 712,
+  "drawDate": "2016-07-23",
+  "numbers": [
+    17,
+    20,
+    30,
+    31,
+    33,
+    45
+  ],
+  "bonus": 19,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 4034485125,
+      "totalAmount": 16137940500
+    },
+    {
+      "rank": 2,
+      "winners": 47,
+      "amountPerWinner": 57226740,
+      "totalAmount": 2689656780
+    },
+    {
+      "rank": 3,
+      "winners": 1727,
+      "amountPerWinner": 1557416,
+      "totalAmount": 2689657432
+    },
+    {
+      "rank": 4,
+      "winners": 86066,
+      "amountPerWinner": 50000,
+      "totalAmount": 4303300000
+    },
+    {
+      "rank": 5,
+      "winners": 1449521,
+      "amountPerWinner": 5000,
+      "totalAmount": 7247605000
+    }
+  ],
+  "totalSales": 66136318000
+}

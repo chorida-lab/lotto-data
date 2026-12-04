@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 568,
+  "drawDate": "2013-10-19",
+  "numbers": [
+    1,
+    3,
+    17,
+    20,
+    31,
+    44
+  ],
+  "bonus": 40,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 10,
+      "amountPerWinner": 1305167550,
+      "totalAmount": 13051675500
+    },
+    {
+      "rank": 2,
+      "winners": 50,
+      "amountPerWinner": 43505585,
+      "totalAmount": 2175279250
+    },
+    {
+      "rank": 3,
+      "winners": 1845,
+      "amountPerWinner": 1179014,
+      "totalAmount": 2175279250
+    },
+    {
+      "rank": 4,
+      "winners": 87784,
+      "amountPerWinner": 50000,
+      "totalAmount": 4389200000
+    },
+    {
+      "rank": 5,
+      "winners": 1409876,
+      "amountPerWinner": 5000,
+      "totalAmount": 7049380000
+    }
+  ],
+  "totalSales": 57681628000
+}

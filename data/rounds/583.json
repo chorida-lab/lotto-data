@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 583,
+  "drawDate": "2014-02-01",
+  "numbers": [
+    8,
+    17,
+    27,
+    33,
+    40,
+    44
+  ],
+  "bonus": 24,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 1341848353,
+      "totalAmount": 14760331883
+    },
+    {
+      "rank": 2,
+      "winners": 51,
+      "amountPerWinner": 48236379,
+      "totalAmount": 2460055329
+    },
+    {
+      "rank": 3,
+      "winners": 1826,
+      "amountPerWinner": 1347238,
+      "totalAmount": 2460056588
+    },
+    {
+      "rank": 4,
+      "winners": 88583,
+      "amountPerWinner": 50000,
+      "totalAmount": 4429150000
+    },
+    {
+      "rank": 5,
+      "winners": 1445611,
+      "amountPerWinner": 5000,
+      "totalAmount": 7228055000
+    }
+  ],
+  "totalSales": 62675295000
+}

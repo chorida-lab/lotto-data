@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 795,
+  "drawDate": "2018-02-24",
+  "numbers": [
+    3,
+    10,
+    13,
+    26,
+    34,
+    38
+  ],
+  "bonus": 36,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 11,
+      "amountPerWinner": 1714977000,
+      "totalAmount": 18864747000
+    },
+    {
+      "rank": 2,
+      "winners": 62,
+      "amountPerWinner": 50711686,
+      "totalAmount": 3144124532
+    },
+    {
+      "rank": 3,
+      "winners": 2423,
+      "amountPerWinner": 1297617,
+      "totalAmount": 3144125991
+    },
+    {
+      "rank": 4,
+      "winners": 111043,
+      "amountPerWinner": 50000,
+      "totalAmount": 5552150000
+    },
+    {
+      "rank": 5,
+      "winners": 1825105,
+      "amountPerWinner": 5000,
+      "totalAmount": 9125525000
+    }
+  ],
+  "totalSales": 79661342000
+}

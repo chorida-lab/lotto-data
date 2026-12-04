@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 968,
+  "drawDate": "2021-06-19",
+  "numbers": [
+    2,
+    5,
+    12,
+    14,
+    24,
+    39
+  ],
+  "bonus": 33,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 13,
+      "amountPerWinner": 1667729683,
+      "totalAmount": 21680485879
+    },
+    {
+      "rank": 2,
+      "winners": 97,
+      "amountPerWinner": 37251694,
+      "totalAmount": 3613414318
+    },
+    {
+      "rank": 3,
+      "winners": 3116,
+      "amountPerWinner": 1159633,
+      "totalAmount": 3613416428
+    },
+    {
+      "rank": 4,
+      "winners": 148150,
+      "amountPerWinner": 50000,
+      "totalAmount": 7407500000
+    },
+    {
+      "rank": 5,
+      "winners": 2329460,
+      "amountPerWinner": 5000,
+      "totalAmount": 11647300000
+    }
+  ],
+  "totalSales": 95924229000
+}

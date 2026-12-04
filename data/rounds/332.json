@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 332,
+  "drawDate": "2009-04-11",
+  "numbers": [
+    16,
+    17,
+    34,
+    36,
+    42,
+    45
+  ],
+  "bonus": 3,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 8,
+      "amountPerWinner": 1359448388,
+      "totalAmount": 10875587100
+    },
+    {
+      "rank": 2,
+      "winners": 37,
+      "amountPerWinner": 48989132,
+      "totalAmount": 1812597850
+    },
+    {
+      "rank": 3,
+      "winners": 1098,
+      "amountPerWinner": 1650818,
+      "totalAmount": 1812597850
+    },
+    {
+      "rank": 4,
+      "winners": 59833,
+      "amountPerWinner": 60589,
+      "totalAmount": 3625195700
+    },
+    {
+      "rank": 5,
+      "winners": 979060,
+      "amountPerWinner": 5000,
+      "totalAmount": 4895300000
+    }
+  ],
+  "totalSales": 46042557000
+}

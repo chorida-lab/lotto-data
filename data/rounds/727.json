@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 727,
+  "drawDate": "2016-11-05",
+  "numbers": [
+    7,
+    8,
+    10,
+    19,
+    21,
+    31
+  ],
+  "bonus": 20,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 14,
+      "amountPerWinner": 1115107742,
+      "totalAmount": 15611508388
+    },
+    {
+      "rank": 2,
+      "winners": 87,
+      "amountPerWinner": 29907105,
+      "totalAmount": 2601918135
+    },
+    {
+      "rank": 3,
+      "winners": 2064,
+      "amountPerWinner": 1260620,
+      "totalAmount": 2601919680
+    },
+    {
+      "rank": 4,
+      "winners": 99271,
+      "amountPerWinner": 50000,
+      "totalAmount": 4963550000
+    },
+    {
+      "rank": 5,
+      "winners": 1600135,
+      "amountPerWinner": 5000,
+      "totalAmount": 8000675000
+    }
+  ],
+  "totalSales": 67559139000
+}

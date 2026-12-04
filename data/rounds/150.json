@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 150,
+  "drawDate": "2005-10-15",
+  "numbers": [
+    2,
+    18,
+    25,
+    28,
+    37,
+    39
+  ],
+  "bonus": 16,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 4,
+      "amountPerWinner": 2831645850,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 46,
+      "amountPerWinner": 41038346,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 1279,
+      "amountPerWinner": 1475969,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 65200,
+      "amountPerWinner": 57907,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 1100850,
+      "amountPerWinner": 5000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 48763778000
+}
