@@ -47,7 +47,7 @@ def expected_latest_round(now=None):
     return n
 
 
-def http_get_json(url, retries, timeout):
+def http_get_json(url, retries, timeout, backoff):
     last_err = None
     for attempt in range(1, retries + 1):
         try:
@@ -72,7 +72,8 @@ def http_get_json(url, retries, timeout):
             last_err = e
             print(f"  ! {url} 시도 {attempt}/{retries} 실패: {e}", file=sys.stderr)
             if attempt < retries:
-                time.sleep(2 ** attempt)
+                # 짧은 시간에 요청이 많으면 서버가 응답을 끊으므로 길게 쉰다 (30, 60, 120초...)
+                time.sleep(backoff * 2 ** (attempt - 1))
     raise RuntimeError(f"{retries}회 시도 모두 실패: {last_err}")
 
 
@@ -127,9 +128,10 @@ def main():
     ap.add_argument("--out", default="data", help="출력 폴더 (기본: data)")
     ap.add_argument("--from-round", type=int, default=1, help="처음 채울 때 시작 회차 (기본: 1)")
     ap.add_argument("--to-round", type=int, default=0, help="마지막 회차 (기본: 날짜로 추정)")
-    ap.add_argument("--max-per-run", type=int, default=2000, help="한 번에 가져올 최대 회차 수")
-    ap.add_argument("--delay", type=float, default=0.5, help="요청 사이 대기 초")
+    ap.add_argument("--max-per-run", type=int, default=150, help="한 번에 가져올 최대 회차 수")
+    ap.add_argument("--delay", type=float, default=3, help="요청 사이 대기 초")
     ap.add_argument("--retries", type=int, default=4)
+    ap.add_argument("--backoff", type=float, default=30, help="재시도 첫 대기 초 (이후 두 배씩)")
     ap.add_argument("--timeout", type=float, default=15)
     args = ap.parse_args()
 
@@ -146,17 +148,18 @@ def main():
             print(f"  ! {p} 읽기 실패, 다시 받습니다: {e}", file=sys.stderr)
 
     target = args.to_round or expected_latest_round()
-    missing = [n for n in range(args.from_round, target + 1) if n not in have][: args.max_per_run]
+    # 최신 회차부터 거꾸로 받는다. 처음 채우는 중에도 latest.json 이 바로 최신 회차를 가리키게 하기 위해서.
+    missing = sorted((n for n in range(args.from_round, target + 1) if n not in have), reverse=True)[: args.max_per_run]
     print(f"저장된 회차 {len(have)}개, 목표 {target}회, 가져올 회차 {len(missing)}개")
 
     added, error = [], None
     for i, n in enumerate(missing):
         try:
-            raw = http_get_json(API_URL.format(round=n), args.retries, args.timeout)
+            raw = http_get_json(API_URL.format(round=n), args.retries, args.timeout, args.backoff)
             rec = normalize(raw, n)
         except NotYetDrawn:
-            print(f"  - {n}회: 아직 결과 없음, 여기서 멈춥니다")
-            break
+            print(f"  - {n}회: 아직 결과 없음, 건너뜁니다")
+            continue
         except Exception as e:
             error = e
             print(f"  x {n}회 실패: {e}", file=sys.stderr)
@@ -185,10 +188,13 @@ def main():
             "rounds": [{k: v for k, v in have[n].items() if k != "schemaVersion"} for n in sorted(have)],
         }, compact=True)
 
-    print(f"추가 {len(added)}개" + (f" ({added[0]}~{added[-1]}회)" if added else ""))
+    remaining = len([n for n in range(args.from_round, target + 1) if n not in have])
+    print(f"추가 {len(added)}개" + (f" ({min(added)}~{max(added)}회)" if added else "") + f", 남은 회차 {remaining}개")
     if error:
         print(f"오류로 중단: {error}", file=sys.stderr)
-        return 1
+        # 이번에 조금이라도 받았다면 다음 실행에서 이어서 받으면 되므로 실패로 보지 않는다.
+        # 하나도 못 받았으면 실패로 표시해 메일 알림이 가게 한다.
+        return 0 if added else 1
     return 0
 
 

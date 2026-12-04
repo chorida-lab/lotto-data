@@ -6,6 +6,8 @@ on:
     - cron: "30 12 * * 6"   # 토 21:30 KST
     - cron: "0 15 * * 6"    # 토 24:00 KST (재시도)
     - cron: "0 0 * * 0"     # 일 09:00 KST (재시도)
+    # 매시 17분: 빠진 회차가 있으면 조금씩(최대 150개) 이어서 받음. 다 받았으면 바로 끝남.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       from_round:
@@ -30,9 +32,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -46,10 +48,12 @@ jobs:
         run: python scripts/fetch_lotto.py --out data --from-round "${{ github.event.inputs.from_round || '1' }}"
 
       - name: 변경 사항 커밋
+        id: commit
         run: |
           git add data
           if git diff --cached --quiet; then
             echo "새 회차 없음"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -57,16 +61,21 @@ jobs:
           LATEST=$(python -c "import json;print(json.load(open('data/latest.json'))['latestRound'])")
           git commit -m "로또 결과 업데이트: ${LATEST}회까지"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # 새 회차가 있거나 수동 실행일 때만 Pages 배포
+      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/configure-pages@v6
+      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v5
         with:
           path: data
-      - id: deploy
-        uses: actions/deploy-pages@v4
+      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        id: deploy
+        uses: actions/deploy-pages@v5
 
       - name: 가져오기 실패 알림
         if: steps.fetch.outcome == 'failure'
         run: |
-          echo "::error::결과를 가져오는 중 오류가 있었습니다. 받은 회차까지는 저장하고 배포했습니다. 로그를 확인하세요."
+          echo "::error::결과를 하나도 가져오지 못했습니다. 엔드포인트가 바뀌었거나 막혔을 수 있으니 로그를 확인하세요."
           exit 1
