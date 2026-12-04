@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1251,
+  "drawDate": "2026-11-21",
+  "numbers": [
+    14,
+    18,
+    19,
+    29,
+    40,
+    45
+  ],
+  "bonus": 1,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 14,
+      "amountPerWinner": 2068843286,
+      "totalAmount": 28963806004
+    },
+    {
+      "rank": 2,
+      "winners": 96,
+      "amountPerWinner": 50284386,
+      "totalAmount": 4827301056
+    },
+    {
+      "rank": 3,
+      "winners": 2851,
+      "amountPerWinner": 1693196,
+      "totalAmount": 4827301796
+    },
+    {
+      "rank": 4,
+      "winners": 146963,
+      "amountPerWinner": 50000,
+      "totalAmount": 7348150000
+    },
+    {
+      "rank": 5,
+      "winners": 2505977,
+      "amountPerWinner": 5000,
+      "totalAmount": 12529885000
+    }
+  ],
+  "totalSales": 116992886000
+}

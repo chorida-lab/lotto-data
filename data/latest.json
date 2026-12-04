@@ -1,51 +1,51 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T21:29:34+09:00",
-  "latestRound": 6,
+  "updatedAt": "2026-12-04T21:44:02+09:00",
+  "latestRound": 1252,
   "result": {
-    "round": 6,
-    "drawDate": "2003-01-11",
+    "round": 1252,
+    "drawDate": "2026-11-28",
     "numbers": [
-      14,
-      15,
-      26,
-      27,
-      40,
-      42
+      9,
+      19,
+      23,
+      28,
+      33,
+      44
     ],
-    "bonus": 34,
+    "bonus": 43,
     "prizes": [
       {
         "rank": 1,
-        "winners": 1,
-        "amountPerWinner": 6574451700,
-        "totalAmount": 0
+        "winners": 16,
+        "amountPerWinner": 1759099758,
+        "totalAmount": 28145596128
       },
       {
         "rank": 2,
-        "winners": 3,
-        "amountPerWinner": 196297600,
-        "totalAmount": 0
+        "winners": 84,
+        "amountPerWinner": 55844437,
+        "totalAmount": 4690932708
       },
       {
         "rank": 3,
-        "winners": 138,
-        "amountPerWinner": 4267300,
-        "totalAmount": 0
+        "winners": 3704,
+        "amountPerWinner": 1266451,
+        "totalAmount": 4690934504
       },
       {
         "rank": 4,
-        "winners": 13445,
-        "amountPerWinner": 87600,
-        "totalAmount": 0
+        "winners": 166907,
+        "amountPerWinner": 50000,
+        "totalAmount": 8345350000
       },
       {
         "rank": 5,
-        "winners": 176375,
-        "amountPerWinner": 10000,
-        "totalAmount": 0
+        "winners": 2692452,
+        "amountPerWinner": 5000,
+        "totalAmount": 13462260000
       }
     ],
-    "totalSales": 15305356000
+    "totalSales": 118670143000
   }
 }
