@@ -45,6 +45,7 @@ jobs:
           # 엔드포인트를 바꾸려면 Settings > Secrets and variables > Actions > Variables에
           # LOTTO_API_URL 을 추가하세요 (회차 자리에 {round}).
           LOTTO_API_URL: ${{ vars.LOTTO_API_URL || 'https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd={round}' }}
+          LOTTO_API_ALL_URL: ${{ vars.LOTTO_API_ALL_URL }}
         run: python scripts/fetch_lotto.py --out data --from-round "${{ github.event.inputs.from_round || '1' }}"
 
       - name: 변경 사항 커밋

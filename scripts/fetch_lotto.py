@@ -26,6 +26,10 @@ USER_AGENT = os.environ.get(
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
 )
+# 회차 자리에 숫자가 아닌 값(all)을 넣으면 전체 회차 목록이 한 번에 온다 (2026-12 확인).
+# 처음 채울 때 회차별 요청을 수백 번 보내면 서버가 막기 때문에 이것을 먼저 쓴다.
+API_ALL_URL = os.environ.get("LOTTO_API_ALL_URL") or API_URL.format(round="all")
+BULK_THRESHOLD = 5  # 빠진 회차가 이보다 많으면 전체 목록을 먼저 시도
 SCHEMA_VERSION = 1
 KST = dt.timezone(dt.timedelta(hours=9))
 FIRST_DRAW = dt.date(2002, 12, 7)  # 1회 추첨일 (토요일)
@@ -77,12 +81,19 @@ def http_get_json(url, retries, timeout, backoff):
     raise RuntimeError(f"{retries}회 시도 모두 실패: {last_err}")
 
 
+def items_of(raw):
+    return ((raw or {}).get("data") or {}).get("list") or []
+
+
 def normalize(raw, round_no):
     """동행복권 응답을 앱이 읽는 형식으로 바꿉니다. 형식이 이상하면 ValueError."""
-    items = ((raw or {}).get("data") or {}).get("list") or []
-    item = next((x for x in items if int(x.get("ltEpsd", -1)) == round_no), None)
+    item = next((x for x in items_of(raw) if int(x.get("ltEpsd", -1)) == round_no), None)
     if item is None:
         raise NotYetDrawn(round_no)
+    return normalize_item(item, round_no)
+
+
+def normalize_item(item, round_no):
 
     numbers = sorted(int(item[f"tm{i}WnNo"]) for i in range(1, 7))
     bonus = int(item["bnsWnNo"])
@@ -153,6 +164,32 @@ def main():
     print(f"저장된 회차 {len(have)}개, 목표 {target}회, 가져올 회차 {len(missing)}개")
 
     added, error = [], None
+
+    def save(n, rec):
+        write_json(rounds_dir / f"{n}.json", {"schemaVersion": SCHEMA_VERSION, **rec})
+        have[n] = rec
+        added.append(n)
+
+    all_missing = [n for n in range(args.from_round, target + 1) if n not in have]
+    if len(all_missing) > BULK_THRESHOLD:
+        print(f"빠진 회차가 {len(all_missing)}개라 전체 목록을 한 번에 받습니다: {API_ALL_URL}")
+        try:
+            raw = http_get_json(API_ALL_URL, args.retries, max(args.timeout, 60), args.backoff)
+            bad = 0
+            for item in items_of(raw):
+                try:
+                    n = int(item["ltEpsd"])
+                    if n in have or n < args.from_round:
+                        continue
+                    save(n, normalize_item(item, n))
+                except Exception as e:
+                    bad += 1
+                    print(f"  ! 전체 목록의 항목 하나를 건너뜀: {e}", file=sys.stderr)
+            print(f"  전체 목록에서 {len(added)}개 추가, 이상한 항목 {bad}개")
+        except Exception as e:
+            print(f"  ! 전체 목록 받기 실패, 회차별로 받습니다: {e}", file=sys.stderr)
+        missing = sorted((n for n in all_missing if n not in have), reverse=True)[: args.max_per_run]
+
     for i, n in enumerate(missing):
         try:
             raw = http_get_json(API_URL.format(round=n), args.retries, args.timeout, args.backoff)
@@ -164,9 +201,7 @@ def main():
             error = e
             print(f"  x {n}회 실패: {e}", file=sys.stderr)
             break
-        write_json(rounds_dir / f"{n}.json", {"schemaVersion": SCHEMA_VERSION, **rec})
-        have[n] = rec
-        added.append(n)
+        save(n, rec)
         print(f"  + {n}회 {rec['drawDate']} {rec['numbers']} + {rec['bonus']}")
         if i < len(missing) - 1:
             time.sleep(args.delay)
