@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 2,
+  "drawDate": "2002-12-14",
+  "numbers": [
+    9,
+    13,
+    21,
+    25,
+    32,
+    42
+  ],
+  "bonus": 2,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 1,
+      "amountPerWinner": 2002006800,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 2,
+      "amountPerWinner": 94866800,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 103,
+      "amountPerWinner": 1842000,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 3763,
+      "amountPerWinner": 100800,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 55480,
+      "amountPerWinner": 10000,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 4904274000
+}
