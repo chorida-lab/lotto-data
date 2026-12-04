@@ -28,9 +28,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 60
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      deploy: ${{ steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' }}
     steps:
       - uses: actions/checkout@v7
 
@@ -64,19 +63,28 @@ jobs:
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      # 새 회차가 있거나 수동 실행일 때만 Pages 배포
+      # 새 회차가 있거나 수동 실행일 때만 Pages 배포용 파일을 올림
       - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         uses: actions/configure-pages@v5
       - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         uses: actions/upload-pages-artifact@v3
         with:
           path: data
-      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
-        id: deploy
-        uses: actions/deploy-pages@v4
 
       - name: 가져오기 실패 알림
         if: steps.fetch.outcome == 'failure'
         run: |
           echo "::error::결과를 하나도 가져오지 못했습니다. 엔드포인트가 바뀌었거나 막혔을 수 있으니 로그를 확인하세요."
           exit 1
+
+  # 배포는 별도 작업으로 (GitHub 기본 예제와 같은 구조. 같은 작업 안에서는 방금 올린 파일을 못 찾는 경우가 있음)
+  deploy:
+    needs: update
+    if: always() && needs.update.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
