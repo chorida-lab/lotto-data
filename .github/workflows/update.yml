@@ -1,0 +1,72 @@
+name: 로또 결과 업데이트
+
+on:
+  schedule:
+    # 토요일 추첨(20:35 KST 무렵) 이후. GitHub cron은 UTC 기준입니다.
+    - cron: "30 12 * * 6"   # 토 21:30 KST
+    - cron: "0 15 * * 6"    # 토 24:00 KST (재시도)
+    - cron: "0 0 * * 0"     # 일 09:00 KST (재시도)
+  workflow_dispatch:
+    inputs:
+      from_round:
+        description: "처음 채울 때 시작 회차"
+        required: false
+        default: "1"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: lotto-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 결과 가져오기
+        id: fetch
+        continue-on-error: true
+        env:
+          # 엔드포인트를 바꾸려면 Settings > Secrets and variables > Actions > Variables에
+          # LOTTO_API_URL 을 추가하세요 (회차 자리에 {round}).
+          LOTTO_API_URL: ${{ vars.LOTTO_API_URL || 'https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd={round}' }}
+        run: python scripts/fetch_lotto.py --out data --from-round "${{ github.event.inputs.from_round || '1' }}"
+
+      - name: 변경 사항 커밋
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "새 회차 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          LATEST=$(python -c "import json;print(json.load(open('data/latest.json'))['latestRound'])")
+          git commit -m "로또 결과 업데이트: ${LATEST}회까지"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: data
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: 가져오기 실패 알림
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::결과를 가져오는 중 오류가 있었습니다. 받은 회차까지는 저장하고 배포했습니다. 로그를 확인하세요."
+          exit 1

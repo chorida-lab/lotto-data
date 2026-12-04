@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chorida-lab.github.io/lotto-data/schema.json",
+  "title": "로또 6/45 결과 피드 (schemaVersion 1)",
+  "description": "latest.json, all.json, rounds/{회차}.json 의 형식",
+  "$defs": {
+    "prize": {
+      "type": "object",
+      "required": ["rank", "winners", "amountPerWinner", "totalAmount"],
+      "properties": {
+        "rank": { "type": "integer", "minimum": 1, "maximum": 5, "description": "등수" },
+        "winners": { "type": "integer", "minimum": 0, "description": "당첨 게임 수" },
+        "amountPerWinner": { "type": "integer", "minimum": 0, "description": "1게임당 당첨금(원)" },
+        "totalAmount": { "type": "integer", "minimum": 0, "description": "등수별 총 당첨금(원)" }
+      }
+    },
+    "round": {
+      "type": "object",
+      "required": ["round", "drawDate", "numbers", "bonus", "prizes", "totalSales"],
+      "properties": {
+        "round": { "type": "integer", "minimum": 1, "description": "회차" },
+        "drawDate": { "type": "string", "format": "date", "description": "추첨일 (YYYY-MM-DD, KST)" },
+        "numbers": {
+          "type": "array", "minItems": 6, "maxItems": 6, "uniqueItems": true,
+          "items": { "type": "integer", "minimum": 1, "maximum": 45 },
+          "description": "당첨번호 6개, 오름차순"
+        },
+        "bonus": { "type": "integer", "minimum": 1, "maximum": 45, "description": "보너스 번호" },
+        "prizes": { "type": "array", "minItems": 5, "maxItems": 5, "items": { "$ref": "#/$defs/prize" } },
+        "totalSales": { "type": "integer", "minimum": 0, "description": "회차 총 판매금액(원)" }
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "title": "rounds/{회차}.json",
+      "allOf": [
+        { "$ref": "#/$defs/round" },
+        { "required": ["schemaVersion"], "properties": { "schemaVersion": { "const": 1 } } }
+      ]
+    },
+    {
+      "title": "latest.json",
+      "type": "object",
+      "required": ["schemaVersion", "updatedAt", "latestRound", "result"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "latestRound": { "type": "integer" },
+        "result": { "$ref": "#/$defs/round" }
+      }
+    },
+    {
+      "title": "all.json",
+      "type": "object",
+      "required": ["schemaVersion", "updatedAt", "latestRound", "rounds"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "latestRound": { "type": "integer" },
+        "rounds": { "type": "array", "items": { "$ref": "#/$defs/round" }, "description": "회차 오름차순" }
+      }
+    }
+  ]
+}
