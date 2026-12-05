@@ -144,11 +144,18 @@ def main():
     ap.add_argument("--retries", type=int, default=4)
     ap.add_argument("--backoff", type=float, default=30, help="재시도 첫 대기 초 (이후 두 배씩)")
     ap.add_argument("--timeout", type=float, default=15)
-    ap.add_argument("--retry-at", default="30,60,120,180,240,300",
-                    help="최신 회차를 못 받으면 시작 후 이 초마다 다시 시도 (쉼표로 구분, 빈 값이면 끔)")
+    ap.add_argument("--attempt-times", default="",
+                    help="최신 회차를 이 한국 시각들에 시도 (예: 21:36,21:37,21:50). "
+                         "이미 지난 시각은 건너뛰고 바로 한 번 시도. 빈 값이면 바로 한 번만 시도")
     args = ap.parse_args()
-    retry_at = [float(x) for x in args.retry_at.split(",") if x.strip()]
-    started = time.monotonic()
+    attempt_times = []
+    now_kst = dt.datetime.now(KST)
+    for t in (x.strip() for x in args.attempt_times.split(",")):
+        if t:
+            parts = [int(v) for v in t.split(":")] + [0]
+            h, m, sec = parts[0], parts[1], parts[2]
+            day = now_kst.date() + dt.timedelta(days=h // 24)
+            attempt_times.append(dt.datetime.combine(day, dt.time(h % 24, m, sec), KST))
 
     out = Path(args.out)
     rounds_dir = out / "rounds"
@@ -194,24 +201,28 @@ def main():
             print(f"  ! 전체 목록 받기 실패, 회차별로 받습니다: {e}", file=sys.stderr)
         missing = sorted((n for n in all_missing if n not in have), reverse=True)[: args.max_per_run]
 
-    # 최신 회차는 정해진 시각에 빠르게 다시 시도한다 (기본: 30초, 1·2·3·4·5분 뒤).
-    if retry_at and missing and missing[0] == target:
+    # 최신 회차는 정해진 한국 시각들에 시도한다 (예: 토 21:36 ~ 21:50).
+    if attempt_times and missing and missing[0] == target:
         missing = missing[1:]
         last_err = None
-        for k, off in enumerate([0.0] + retry_at):
-            wait = started + off - time.monotonic()
-            if wait > 0:
-                time.sleep(wait)
+        future = [t for t in attempt_times if t > now_kst]
+        plan = ([None] if len(future) < len(attempt_times) else []) + future  # None = 지금 바로
+        print("시도 예정: " + ", ".join("지금" if t is None else t.strftime("%H:%M:%S") for t in plan))
+        for k, when in enumerate(plan):
+            if when is not None:
+                wait = (when - dt.datetime.now(KST)).total_seconds()
+                if wait > 0:
+                    time.sleep(wait)
             try:
                 raw = http_get_json(API_URL.format(round=target), 1, args.timeout, 0)
                 rec = normalize(raw, target)
             except NotYetDrawn:
                 last_err = None
-                print(f"  - {target}회: 아직 결과 없음 (시도 {k + 1}/{len(retry_at) + 1})")
+                print(f"  - {target}회: 아직 결과 없음 (시도 {k + 1}/{len(plan)})")
                 continue
             except Exception as e:
                 last_err = e
-                print(f"  ! {target}회 시도 {k + 1}/{len(retry_at) + 1} 실패: {e}", file=sys.stderr)
+                print(f"  ! {target}회 시도 {k + 1}/{len(plan)} 실패: {e}", file=sys.stderr)
                 continue
             save(target, rec)
             print(f"  + {target}회 {rec['drawDate']} {rec['numbers']} + {rec['bonus']}")
