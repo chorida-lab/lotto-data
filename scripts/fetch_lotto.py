@@ -33,7 +33,7 @@ BULK_THRESHOLD = 5  # 빠진 회차가 이보다 많으면 전체 목록을 먼�
 SCHEMA_VERSION = 1
 KST = dt.timezone(dt.timedelta(hours=9))
 FIRST_DRAW = dt.date(2002, 12, 7)  # 1회 추첨일 (토요일)
-DRAW_RESULT_HOUR_KST = 21  # 토요일 이 시각 이후면 이번 주 회차가 나왔다고 봄
+DRAW_RESULT_HOUR_KST = 20  # 토요일 이 시각 이후면 이번 주 회차를 받으러 감 (발표는 20:35 무렵)
 
 
 class NotYetDrawn(Exception):
@@ -144,6 +144,8 @@ def main():
     ap.add_argument("--retries", type=int, default=4)
     ap.add_argument("--backoff", type=float, default=30, help="재시도 첫 대기 초 (이후 두 배씩)")
     ap.add_argument("--timeout", type=float, default=15)
+    ap.add_argument("--fail-if-missing", action="store_true",
+                    help="끝났을 때 최신 회차를 못 받았으면 (아직 발표 전이어도) 실패로 끝냄")
     ap.add_argument("--attempt-times", default="",
                     help="최신 회차를 이 한국 시각들에 시도 (예: 21:36,21:37,21:50). "
                          "이미 지난 시각은 건너뛰고 바로 한 번 시도. 빈 값이면 바로 한 번만 시도")
@@ -272,7 +274,11 @@ def main():
         print(f"오류로 중단: {error}", file=sys.stderr)
         # 이번에 조금이라도 받았다면 다음 실행에서 이어서 받으면 되므로 실패로 보지 않는다.
         # 하나도 못 받았으면 실패로 표시해 메일 알림이 가게 한다.
-        return 0 if added else 1
+        if not args.fail_if_missing:
+            return 0 if added else 1
+    if args.fail_if_missing and target not in have:
+        print(f"{target}회를 받지 못했습니다.", file=sys.stderr)
+        return 1
     return 0
 
 

@@ -3,13 +3,13 @@ name: 로또 결과 업데이트
 on:
   schedule:
     # GitHub cron은 UTC 기준입니다 (KST - 9시간).
-    # 토요일: 21:30 KST에 시작해 21:36~21:50 사이 정해진 시각에 시도합니다.
-    # (당첨 발표는 21:35 무렵. GitHub 예약 실행이 몇 분 늦게 시작해도 맞출 수 있게 미리 시작)
-    - cron: "30 12 * * 6"
-    # 그 외 요일: 21:30 KST에 한 번만. 못 받은 회차가 있을 때만 요청합니다.
+    # 토요일: 20:30 KST에 시작해 20:35~22:00 사이 정해진 시각에 시도합니다 (당첨 발표 20:35 무렵).
+    #   GitHub 예약 실행이 몇 분 늦게 시작해도 맞출 수 있게 미리 시작. 22:00까지 못 받으면 메일 1통.
+    - cron: "30 11 * * 6"
+    # 토요일 23:00, 24:00 KST 추가 시도 (실패해도 메일 없음)
+    - cron: "0 14,15 * * 6"
+    # 그 외 요일: 21:30 KST에 한 번만. 못 받은 회차가 있을 때만 요청하고, 못 받으면 메일 1통.
     - cron: "30 12 * * 0-5"
-    # 토요일 22:00, 23:00, 24:00 KST 재시도
-    - cron: "0 13,14,15 * * 6"
   workflow_dispatch:
     inputs:
       from_round:
@@ -29,7 +29,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     outputs:
       deploy: ${{ steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' }}
     steps:
@@ -47,13 +47,18 @@ jobs:
           # LOTTO_API_URL 을 추가하세요 (회차 자리에 {round}).
           LOTTO_API_URL: ${{ vars.LOTTO_API_URL || 'https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd={round}' }}
           LOTTO_API_ALL_URL: ${{ vars.LOTTO_API_ALL_URL }}
-          # 토 21:30 실행만 정해진 시각들에 시도. 나머지 예약 실행은 한 번만, 수동 실행은 바로 시도.
           SCHEDULE: ${{ github.event.schedule }}
         run: |
-          TIMES=""; RETRIES=4
-          if [ "$SCHEDULE" = "30 12 * * 6" ]; then TIMES="21:36,21:37,21:38,21:39,21:40,21:45,21:50"; fi
-          if [ -n "$SCHEDULE" ]; then RETRIES=1; fi
-          python scripts/fetch_lotto.py --out data --from-round "${{ github.event.inputs.from_round || '1' }}" --attempt-times "$TIMES" --retries "$RETRIES"
+          TIMES=""; RETRIES=4; EXTRA=""
+          case "$SCHEDULE" in
+            "30 11 * * 6")   # 토 20:30 시작
+              TIMES="20:35,20:36,20:37,20:38,20:39,20:40,20:45,20:50,21:00,22:00"; RETRIES=1; EXTRA="--fail-if-missing" ;;
+            "0 14,15 * * 6") # 토 23:00, 24:00
+              RETRIES=1 ;;
+            "30 12 * * 0-5") # 그 외 요일 21:30
+              RETRIES=1; EXTRA="--fail-if-missing" ;;
+          esac
+          python scripts/fetch_lotto.py --out data --from-round "${{ github.event.inputs.from_round || '1' }}" --attempt-times "$TIMES" --retries "$RETRIES" $EXTRA
 
       - name: 변경 사항 커밋
         id: commit
@@ -79,10 +84,17 @@ jobs:
         with:
           path: data
 
+      # 실패로 끝나면 GitHub가 메일을 보냄. 토 23:00, 24:00 실행은 메일을 보내지 않도록 경고만 남김.
       - name: 가져오기 실패 알림
         if: steps.fetch.outcome == 'failure'
+        env:
+          SCHEDULE: ${{ github.event.schedule }}
         run: |
-          echo "::error::결과를 하나도 가져오지 못했습니다. 엔드포인트가 바뀌었거나 막혔을 수 있으니 로그를 확인하세요."
+          if [ "$SCHEDULE" = "0 14,15 * * 6" ]; then
+            echo "::warning::이번 시도에서도 결과를 받지 못했습니다."
+            exit 0
+          fi
+          echo "::error::최신 회차 결과를 받지 못했습니다. 동행복권 발표가 늦어졌거나, 주소가 바뀌었거나 막혔을 수 있으니 로그를 확인하세요."
           exit 1
 
   # 배포는 별도 작업으로 (GitHub 기본 예제와 같은 구조. 같은 작업 안에서는 방금 올린 파일을 못 찾는 경우가 있음)
