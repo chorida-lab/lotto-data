@@ -3,9 +3,11 @@ name: 로또 결과 업데이트
 on:
   schedule:
     # GitHub cron은 UTC 기준입니다 (KST - 9시간).
-    # 매일 21:30 KST에 시작해, 받을 회차가 있으면 21:36~21:50 사이 정해진 시각에 시도합니다.
+    # 토요일: 21:30 KST에 시작해 21:36~21:50 사이 정해진 시각에 시도합니다.
     # (당첨 발표는 21:35 무렵. GitHub 예약 실행이 몇 분 늦게 시작해도 맞출 수 있게 미리 시작)
-    - cron: "30 12 * * *"
+    - cron: "30 12 * * 6"
+    # 그 외 요일: 21:30 KST에 한 번만. 못 받은 회차가 있을 때만 요청합니다.
+    - cron: "30 12 * * 0-5"
     # 토요일 22:00, 23:00, 24:00 KST 재시도
     - cron: "0 13,14,15 * * 6"
   workflow_dispatch:
@@ -45,12 +47,12 @@ jobs:
           # LOTTO_API_URL 을 추가하세요 (회차 자리에 {round}).
           LOTTO_API_URL: ${{ vars.LOTTO_API_URL || 'https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd={round}' }}
           LOTTO_API_ALL_URL: ${{ vars.LOTTO_API_ALL_URL }}
-          # 21:30 시작 실행만 정해진 시각들에 시도. 토 22/23/24시 실행은 한 번만, 수동 실행은 바로 시도.
+          # 토 21:30 실행만 정해진 시각들에 시도. 나머지 예약 실행은 한 번만, 수동 실행은 바로 시도.
           SCHEDULE: ${{ github.event.schedule }}
         run: |
           TIMES=""; RETRIES=4
-          if [ "$SCHEDULE" = "30 12 * * *" ]; then TIMES="21:36,21:37,21:38,21:39,21:40,21:45,21:50"; RETRIES=1; fi
-          if [ "$SCHEDULE" = "0 13,14,15 * * 6" ]; then RETRIES=1; fi
+          if [ "$SCHEDULE" = "30 12 * * 6" ]; then TIMES="21:36,21:37,21:38,21:39,21:40,21:45,21:50"; fi
+          if [ -n "$SCHEDULE" ]; then RETRIES=1; fi
           python scripts/fetch_lotto.py --out data --from-round "${{ github.event.inputs.from_round || '1' }}" --attempt-times "$TIMES" --retries "$RETRIES"
 
       - name: 변경 사항 커밋
