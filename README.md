@@ -66,6 +66,7 @@
   - Actions 탭에서 **Run workflow** 로 언제든 수동 실행할 수 있습니다.
 - 스크립트: `scripts/fetch_lotto.py` (파이썬 표준 라이브러리만 사용)
   - 없는 회차만 가져오고, 실패하면 재시도합니다.
+  - 당첨 번호만 나오고 당첨자 수·당첨금이 모두 0인 회차(집계 전)는 저장해 두고, 다음 실행에서 다시 받아 덮어씁니다. 토요일에는 집계가 끝날 때까지 정해진 시각마다 다시 시도하고, 끝까지 집계 전이면 받지 못한 것으로 보고 메일을 보냅니다.
   - 중간에 막혀도 받은 회차까지는 저장·배포하고 다음 실행에서 이어 받습니다.
 
 ## 엔드포인트가 바뀌었을 때
@@ -81,4 +82,37 @@
 ```bash
 python3 scripts/fetch_lotto.py --out data            # 빠진 회차 모두
 python3 scripts/fetch_lotto.py --out data --from-round 1100   # 1100회부터만
+```
+
+## 연금복권720+ 피드
+
+로또 피드와 같은 방식으로 `data/pension720/` 에 둡니다.
+
+| 파일 | 주소 |
+|---|---|
+| 최신 회차 | `https://chorida-lab.github.io/lotto-data/pension720/latest.json` |
+| 회차별 | `https://chorida-lab.github.io/lotto-data/pension720/rounds/344.json` |
+| 전체 | `https://chorida-lab.github.io/lotto-data/pension720/all.json` |
+| 형식 | `https://chorida-lab.github.io/lotto-data/pension720/schema.json` |
+
+```json
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-03T19:20:11+09:00",
+  "latestRound": 344,
+  "result": { "round": 344, "drawDate": "2026-12-03", "firstGroup": 3, "firstNumber": "418257", "bonusNumber": "377410" }
+}
+```
+
+- 번호는 앞자리 0을 지키도록 문자열입니다. 당첨금은 등위마다 고정이라 담지 않습니다.
+- `latest.json`, `all.json`, `rounds/{회차}.json` 의 관계와 `updatedAt` 규칙은 로또와 같습니다.
+- 워크플로우: `.github/workflows/pension720.yml`
+  - 목요일: 19:10에 시작해 19:20, 19:30, 19:40, 20:00, 20:30, 21:00, 22:00에 시도하고, 받으면 멈춥니다. 22:00까지 못 받으면 메일 1통.
+  - 그 외 요일: 21:40에 한 번. 동행복권이 전체 회차 목록을 한 번에 주므로, 빠진 회차와 정정된 회차를 모두 반영합니다.
+  - 로또 워크플로우와 같은 동시 실행 그룹이라 둘이 겹치지 않습니다.
+- 스크립트: `scripts/fetch_pension720.py` (표준 라이브러리만 사용). 주소는 `PENSION_API_URL` 변수로 바꿀 수 있습니다.
+- 처음 한 번: Actions 탭 → **연금복권 결과 업데이트** → **Run workflow** 로 전체 회차를 받습니다.
+
+```bash
+python3 scripts/fetch_pension720.py --out data/pension720
 ```
