@@ -1,0 +1,92 @@
+name: 연금복권 결과 업데이트
+
+on:
+  schedule:
+    # GitHub cron은 UTC 기준입니다 (KST - 9시간).
+    # 목요일: 19:10 KST에 시작해 정해진 시각마다 시도합니다 (추첨 19:05 무렵). 22:00까지 못 받으면 메일 1통.
+    - cron: "10 10 * * 4"
+    # 그 외 요일: 21:40 KST에 한 번. 목록 전체를 받아 빠진 회차와 정정된 회차를 반영합니다.
+    - cron: "40 12 * * 0-3,5,6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# 로또 워크플로우와 같은 그룹: 커밋과 Pages 배포가 서로 겹쳐 오래된 파일로 덮어쓰지 않게 한 번에 하나씩 실행합니다.
+concurrency:
+  group: lotto-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    outputs:
+      deploy: ${{ steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: 결과 가져오기
+        id: fetch
+        continue-on-error: true
+        env:
+          # 엔드포인트를 바꾸려면 Settings > Secrets and variables > Actions > Variables에
+          # PENSION_API_URL 을 추가하세요.
+          PENSION_API_URL: ${{ vars.PENSION_API_URL || 'https://www.dhlottery.co.kr/pt720/selectPstPt720WnList.do' }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          TIMES=""; EXTRA=""
+          case "$SCHEDULE" in
+            "10 10 * * 4")        # 목 19:10 시작
+              TIMES="19:20,19:30,19:40,20:00,20:30,21:00,22:00"; EXTRA="--fail-if-missing" ;;
+            "40 12 * * 0-3,5,6")  # 그 외 요일 21:40
+              EXTRA="--fail-if-missing" ;;
+          esac
+          python scripts/fetch_pension720.py --out data/pension720 --attempt-times "$TIMES" $EXTRA
+
+      - name: 변경 사항 커밋
+        id: commit
+        run: |
+          git add data/pension720
+          if git diff --cached --quiet; then
+            echo "새 회차 없음"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          LATEST=$(python -c "import json;print(json.load(open('data/pension720/latest.json'))['latestRound'])")
+          git commit -m "연금복권 결과 업데이트: ${LATEST}회까지"
+          git pull --rebase
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/configure-pages@v5
+      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: data
+
+      - name: 가져오기 실패 알림
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::연금복권 최신 회차 결과를 받지 못했습니다. 발표가 늦어졌거나, 주소가 바뀌었거나 막혔을 수 있으니 로그를 확인하세요."
+          exit 1
+
+  deploy:
+    needs: update
+    if: always() && needs.update.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

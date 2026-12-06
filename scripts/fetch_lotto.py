@@ -40,6 +40,16 @@ class NotYetDrawn(Exception):
     """응답은 정상인데 해당 회차 데이터가 아직 없음."""
 
 
+def is_pending(rec):
+    """당첨 번호는 나왔지만 당첨자 수와 당첨금이 아직 집계되지 않은 회차인지.
+
+    추첨 직후에는 번호만 있고 등수별 값이 모두 0으로 온다. 이런 회차는 저장은 하되
+    다음 실행에서 다시 받아 덮어쓴다. 실제로 모든 등수 당첨자가 0명인 회차는 없다.
+    """
+    return all(int(p.get("winners") or 0) == 0 and int(p.get("amountPerWinner") or 0) == 0
+               for p in rec.get("prizes") or [])
+
+
 def expected_latest_round(now=None):
     """오늘 날짜 기준으로 결과가 나왔어야 할 최신 회차(추정치)."""
     now = now or dt.datetime.now(KST)
@@ -171,19 +181,34 @@ def main():
         except Exception as e:  # 깨진 파일은 다시 받음
             print(f"  ! {p} 읽기 실패, 다시 받습니다: {e}", file=sys.stderr)
 
+    # 집계 전에 저장된 회차는 다시 받을 대상에 넣는다.
+    pending = {n for n, d in have.items() if is_pending(d)}
+    if pending:
+        print(f"집계 전 회차 {len(pending)}개를 다시 받습니다: {sorted(pending)}")
+
+    def need(n):
+        return n not in have or n in pending
+
     target = args.to_round or expected_latest_round()
     # 최신 회차부터 거꾸로 받는다. 처음 채우는 중에도 latest.json 이 바로 최신 회차를 가리키게 하기 위해서.
-    missing = sorted((n for n in range(args.from_round, target + 1) if n not in have), reverse=True)[: args.max_per_run]
+    missing = sorted((n for n in range(args.from_round, target + 1) if need(n)), reverse=True)[: args.max_per_run]
     print(f"저장된 회차 {len(have)}개, 목표 {target}회, 가져올 회차 {len(missing)}개")
 
     added, error = [], None
 
     def save(n, rec):
+        old = have.get(n)
+        if old is not None and {k: v for k, v in old.items() if k != "schemaVersion"} == rec:
+            return  # 바뀐 것 없음 (집계 전 그대로 등)
         write_json(rounds_dir / f"{n}.json", {"schemaVersion": SCHEMA_VERSION, **rec})
         have[n] = rec
         added.append(n)
+        if is_pending(rec):
+            pending.add(n)
+        else:
+            pending.discard(n)
 
-    all_missing = [n for n in range(args.from_round, target + 1) if n not in have]
+    all_missing = [n for n in range(args.from_round, target + 1) if need(n)]
     if len(all_missing) > BULK_THRESHOLD:
         print(f"빠진 회차가 {len(all_missing)}개라 전체 목록을 한 번에 받습니다: {API_ALL_URL}")
         try:
@@ -192,7 +217,7 @@ def main():
             for item in items_of(raw):
                 try:
                     n = int(item["ltEpsd"])
-                    if n in have or n < args.from_round:
+                    if not need(n) or n < args.from_round:
                         continue
                     save(n, normalize_item(item, n))
                 except Exception as e:
@@ -201,7 +226,7 @@ def main():
             print(f"  전체 목록에서 {len(added)}개 추가, 이상한 항목 {bad}개")
         except Exception as e:
             print(f"  ! 전체 목록 받기 실패, 회차별로 받습니다: {e}", file=sys.stderr)
-        missing = sorted((n for n in all_missing if n not in have), reverse=True)[: args.max_per_run]
+        missing = sorted((n for n in all_missing if need(n)), reverse=True)[: args.max_per_run]
 
     # 최신 회차는 정해진 한국 시각들에 시도한다 (예: 토 21:36 ~ 21:50).
     if attempt_times and missing and missing[0] == target:
@@ -227,8 +252,12 @@ def main():
                 print(f"  ! {target}회 시도 {k + 1}/{len(plan)} 실패: {e}", file=sys.stderr)
                 continue
             save(target, rec)
-            print(f"  + {target}회 {rec['drawDate']} {rec['numbers']} + {rec['bonus']}")
             last_err = None
+            if is_pending(rec):
+                # 번호는 저장해 두고, 당첨금 집계가 끝날 때까지 다음 시각에 다시 시도한다.
+                print(f"  ~ {target}회 번호만 나옴, 당첨금 집계 전 (시도 {k + 1}/{len(plan)})")
+                continue
+            print(f"  + {target}회 {rec['drawDate']} {rec['numbers']} + {rec['bonus']}")
             break
         if last_err:
             error = last_err
@@ -247,7 +276,8 @@ def main():
             print(f"  x {n}회 실패: {e}", file=sys.stderr)
             break
         save(n, rec)
-        print(f"  + {n}회 {rec['drawDate']} {rec['numbers']} + {rec['bonus']}")
+        print(f"  {'~' if is_pending(rec) else '+'} {n}회 {rec['drawDate']} {rec['numbers']} + {rec['bonus']}"
+              + (" (당첨금 집계 전)" if is_pending(rec) else ""))
         if i < len(missing) - 1:
             time.sleep(args.delay)
 
@@ -268,7 +298,7 @@ def main():
             "rounds": [{k: v for k, v in have[n].items() if k != "schemaVersion"} for n in sorted(have)],
         }, compact=True)
 
-    remaining = len([n for n in range(args.from_round, target + 1) if n not in have])
+    remaining = len([n for n in range(args.from_round, target + 1) if need(n)])
     print(f"추가 {len(added)}개" + (f" ({min(added)}~{max(added)}회)" if added else "") + f", 남은 회차 {remaining}개")
     if error:
         print(f"오류로 중단: {error}", file=sys.stderr)
@@ -276,8 +306,8 @@ def main():
         # 하나도 못 받았으면 실패로 표시해 메일 알림이 가게 한다.
         if not args.fail_if_missing:
             return 0 if added else 1
-    if args.fail_if_missing and target not in have:
-        print(f"{target}회를 받지 못했습니다.", file=sys.stderr)
+    if args.fail_if_missing and need(target):
+        print(f"{target}회를 받지 못했습니다" + (" (당첨금 집계 전)." if target in have else "."), file=sys.stderr)
         return 1
     return 0
 

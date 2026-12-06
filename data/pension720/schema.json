@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chorida-lab.github.io/lotto-data/pension720/schema.json",
+  "title": "연금복권720+ 결과 피드 (schemaVersion 1)",
+  "description": "pension720/latest.json, pension720/all.json, pension720/rounds/{회차}.json 의 형식. 당첨금은 등위마다 고정이라 담지 않는다.",
+  "$defs": {
+    "sixDigits": { "type": "string", "pattern": "^[0-9]{6}$" },
+    "round": {
+      "type": "object",
+      "required": ["round", "drawDate", "firstGroup", "firstNumber", "bonusNumber"],
+      "properties": {
+        "round": { "type": "integer", "minimum": 1, "description": "회차" },
+        "drawDate": { "type": "string", "format": "date", "description": "추첨일 (YYYY-MM-DD, KST)" },
+        "firstGroup": { "type": "integer", "minimum": 1, "maximum": 5, "description": "1등 조" },
+        "firstNumber": { "$ref": "#/$defs/sixDigits", "description": "1등 번호 6자리 (앞자리 0 유지)" },
+        "bonusNumber": { "$ref": "#/$defs/sixDigits", "description": "보너스 번호 6자리 (조 없음)" }
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "title": "pension720/rounds/{회차}.json",
+      "allOf": [
+        { "$ref": "#/$defs/round" },
+        { "required": ["schemaVersion"], "properties": { "schemaVersion": { "const": 1 } } }
+      ]
+    },
+    {
+      "title": "pension720/latest.json",
+      "type": "object",
+      "required": ["schemaVersion", "updatedAt", "latestRound", "result"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "latestRound": { "type": "integer" },
+        "result": { "$ref": "#/$defs/round" }
+      }
+    },
+    {
+      "title": "pension720/all.json",
+      "type": "object",
+      "required": ["schemaVersion", "updatedAt", "latestRound", "rounds"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "latestRound": { "type": "integer" },
+        "rounds": { "type": "array", "items": { "$ref": "#/$defs/round" }, "description": "회차 오름차순" }
+      }
+    }
+  ]
+}
