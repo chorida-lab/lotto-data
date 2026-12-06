@@ -14,34 +14,34 @@
   "prizes": [
     {
       "rank": 1,
-      "winners": 0,
-      "amountPerWinner": 0,
-      "totalAmount": 0
+      "winners": 16,
+      "amountPerWinner": 1681434985,
+      "totalAmount": 26902959760
     },
     {
       "rank": 2,
-      "winners": 0,
-      "amountPerWinner": 0,
-      "totalAmount": 0
+      "winners": 89,
+      "amountPerWinner": 50380075,
+      "totalAmount": 4483826675
     },
     {
       "rank": 3,
-      "winners": 0,
-      "amountPerWinner": 0,
-      "totalAmount": 0
+      "winners": 3799,
+      "amountPerWinner": 1180265,
+      "totalAmount": 4483826735
     },
     {
       "rank": 4,
-      "winners": 0,
-      "amountPerWinner": 0,
-      "totalAmount": 0
+      "winners": 167446,
+      "amountPerWinner": 50000,
+      "totalAmount": 8372300000
     },
     {
       "rank": 5,
-      "winners": 0,
-      "amountPerWinner": 0,
-      "totalAmount": 0
+      "winners": 2664568,
+      "amountPerWinner": 5000,
+      "totalAmount": 13322840000
     }
   ],
-  "totalSales": 0
+  "totalSales": 115131506000
 }
