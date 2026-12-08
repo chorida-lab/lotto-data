@@ -40,6 +40,32 @@ class NotYetDrawn(Exception):
     """응답은 정상인데 해당 회차 데이터가 아직 없음."""
 
 
+def parse_attempt_times(text, now_kst):
+    """'HH:MM', 'HH:MM:SS', 'HH:MM-HH:MM/초'(그 사이를 초 간격으로)를 쉼표로 이은 값을
+    오늘(KST) 시각 목록으로 바꾼다. 24시 이상은 다음 날."""
+    def at(t):
+        parts = [int(v) for v in t.split(":")] + [0]
+        h, m, sec = parts[0], parts[1], parts[2]
+        day = now_kst.date() + dt.timedelta(days=h // 24)
+        return dt.datetime.combine(day, dt.time(h % 24, m, sec), KST)
+
+    times = []
+    for item in (x.strip() for x in text.split(",")):
+        if not item:
+            continue
+        if "-" in item:
+            span, _, step = item.partition("/")
+            start, end = (at(v.strip()) for v in span.split("-"))
+            step = dt.timedelta(seconds=int(step or 60))
+            t = start
+            while t <= end:
+                times.append(t)
+                t += step
+        else:
+            times.append(at(item))
+    return sorted(set(times))
+
+
 def is_pending(rec):
     """당첨 번호는 나왔지만 당첨자 수와 당첨금이 아직 집계되지 않은 회차인지.
 
@@ -157,17 +183,14 @@ def main():
     ap.add_argument("--fail-if-missing", action="store_true",
                     help="끝났을 때 최신 회차를 못 받았으면 (아직 발표 전이어도) 실패로 끝냄")
     ap.add_argument("--attempt-times", default="",
-                    help="최신 회차를 이 한국 시각들에 시도 (예: 21:36,21:37,21:50). "
+                    help="최신 회차를 이 한국 시각들에 시도 (예: 21:36,21:37:30 또는 20:34-21:00/15). "
                          "이미 지난 시각은 건너뛰고 바로 한 번 시도. 빈 값이면 바로 한 번만 시도")
+    ap.add_argument("--stop-when-numbers", action="store_true",
+                    help="최신 회차 번호가 나오면 당첨금 집계를 기다리지 않고 멈춤 "
+                         "(--fail-if-missing은 번호가 없을 때만 실패)")
     args = ap.parse_args()
-    attempt_times = []
     now_kst = dt.datetime.now(KST)
-    for t in (x.strip() for x in args.attempt_times.split(",")):
-        if t:
-            parts = [int(v) for v in t.split(":")] + [0]
-            h, m, sec = parts[0], parts[1], parts[2]
-            day = now_kst.date() + dt.timedelta(days=h // 24)
-            attempt_times.append(dt.datetime.combine(day, dt.time(h % 24, m, sec), KST))
+    attempt_times = parse_attempt_times(args.attempt_times, now_kst)
 
     out = Path(args.out)
     rounds_dir = out / "rounds"
@@ -253,6 +276,9 @@ def main():
                 continue
             save(target, rec)
             last_err = None
+            if is_pending(rec) and args.stop_when_numbers:
+                print(f"  ~ {target}회 번호만 나옴, 여기서 멈춤 (집계는 다음 작업에서 확인)")
+                break
             if is_pending(rec):
                 # 번호는 저장해 두고, 당첨금 집계가 끝날 때까지 다음 시각에 다시 시도한다.
                 print(f"  ~ {target}회 번호만 나옴, 당첨금 집계 전 (시도 {k + 1}/{len(plan)})")
@@ -306,7 +332,7 @@ def main():
         # 하나도 못 받았으면 실패로 표시해 메일 알림이 가게 한다.
         if not args.fail_if_missing:
             return 0 if added else 1
-    if args.fail_if_missing and need(target):
+    if args.fail_if_missing and (target not in have if args.stop_when_numbers else need(target)):
         print(f"{target}회를 받지 못했습니다" + (" (당첨금 집계 전)." if target in have else "."), file=sys.stderr)
         return 1
     return 0

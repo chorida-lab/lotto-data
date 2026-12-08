@@ -9,6 +9,17 @@ on:
     # 그 외 요일: 21:40 KST에 한 번. 목록 전체를 받아 빠진 회차와 정정된 회차를 반영합니다.
     - cron: "40 12 * * 0-3,5,6"
   workflow_dispatch:
+    inputs:
+      # 나의 복권 함수가 목 19:00에 넘기는 값(B안). 비우면 예전처럼 한 번만 시도.
+      attempt_times:
+        description: "최신 회차를 확인할 한국 시각들 (예: 19:04-19:30/15,19:31-22:00/60)"
+        required: false
+        default: ""
+      fail_if_missing:
+        description: "끝까지 못 받으면 실패로 끝내기(메일)"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -26,6 +37,7 @@ jobs:
     timeout-minutes: 240
     outputs:
       deploy: ${{ steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' }}
+      latest: ${{ steps.commit.outputs.latest }}
     steps:
       - uses: actions/checkout@v7
 
@@ -41,8 +53,14 @@ jobs:
           # PENSION_API_URL 을 추가하세요.
           PENSION_API_URL: ${{ vars.PENSION_API_URL || 'https://www.dhlottery.co.kr/pt720/selectPstPt720WnList.do' }}
           SCHEDULE: ${{ github.event.schedule }}
+          INPUT_TIMES: ${{ github.event.inputs.attempt_times }}
+          INPUT_FAIL: ${{ github.event.inputs.fail_if_missing }}
         run: |
           TIMES=""; EXTRA=""
+          if [ -n "$INPUT_TIMES" ]; then
+            TIMES="$INPUT_TIMES"
+            [ "$INPUT_FAIL" = "true" ] && EXTRA="--fail-if-missing"
+          fi
           case "$SCHEDULE" in
             "0 10 * * 4")         # 목 19:00 시작
               TIMES="19:05,19:06,19:07,19:08,19:09,19:10,19:20,19:30,20:00,21:00,22:00"; EXTRA="--fail-if-missing" ;;
@@ -67,6 +85,7 @@ jobs:
           git pull --rebase
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "latest=$LATEST" >> "$GITHUB_OUTPUT"
 
       - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         uses: actions/configure-pages@v5
@@ -91,3 +110,21 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # 1.10 알림 작업
+  notify:
+    needs: [update, deploy]
+    if: always() && needs.deploy.result == 'success' && needs.update.outputs.latest != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 결과 알림 요청
+        env:
+          NOTIFY_URL: ${{ secrets.NOTIFY_URL }}
+          NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
+          ROUND: ${{ needs.update.outputs.latest }}
+        run: |
+          curl -fsS --max-time 20 --retry 2 -X POST "$NOTIFY_URL" \
+            -H "Authorization: Bearer $NOTIFY_SECRET" \
+            -H "Content-Type: application/json" \
+            -d "{\"type\":\"pension\",\"round\":$ROUND}"
