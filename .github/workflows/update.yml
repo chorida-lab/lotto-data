@@ -16,6 +16,16 @@ on:
         description: "처음 채울 때 시작 회차"
         required: false
         default: "1"
+      # 나의 복권 함수가 토 20:30에 넘기는 값(B안). 비우면 예전처럼 바로 한 번만 시도.
+      attempt_times:
+        description: "최신 회차를 확인할 한국 시각들 (예: 20:34-21:00/15,21:01-23:30/60)"
+        required: false
+        default: ""
+      fail_if_missing:
+        description: "끝까지 못 받으면 실패로 끝내기(메일)"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -32,6 +42,8 @@ jobs:
     timeout-minutes: 120
     outputs:
       deploy: ${{ steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' }}
+      latest: ${{ steps.commit.outputs.latest }}
+      pending: ${{ steps.commit.outputs.pending }}
     steps:
       - uses: actions/checkout@v7
 
@@ -48,8 +60,15 @@ jobs:
           LOTTO_API_URL: ${{ vars.LOTTO_API_URL || 'https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd={round}' }}
           LOTTO_API_ALL_URL: ${{ vars.LOTTO_API_ALL_URL }}
           SCHEDULE: ${{ github.event.schedule }}
+          INPUT_TIMES: ${{ github.event.inputs.attempt_times }}
+          INPUT_FAIL: ${{ github.event.inputs.fail_if_missing }}
         run: |
           TIMES=""; RETRIES=4; EXTRA=""
+          if [ -n "$INPUT_TIMES" ]; then
+            # 함수가 시작시킨 실행: 번호가 나오면 바로 멈추고 알림까지 간다. 집계는 tally 작업이 이어서.
+            TIMES="$INPUT_TIMES"; RETRIES=1; EXTRA="--stop-when-numbers"
+            [ "$INPUT_FAIL" = "true" ] && EXTRA="$EXTRA --fail-if-missing"
+          fi
           case "$SCHEDULE" in
             "30 11 * * 6")   # 토 20:30 시작
               TIMES="20:35,20:36,20:37,20:38,20:39,20:40,20:45,20:50,21:00,22:00"; RETRIES=1; EXTRA="--fail-if-missing" ;;
@@ -63,6 +82,9 @@ jobs:
       - name: 변경 사항 커밋
         id: commit
         run: |
+          # 최신 회차가 번호만 있고 집계 전인지(tally 작업이 이어받을지)
+          PENDING=$(python -c "import json,sys;sys.path.insert(0,'scripts');from fetch_lotto import is_pending;print(str(is_pending(json.load(open('data/latest.json'))['result'])).lower())" 2>/dev/null || echo false)
+          echo "pending=$PENDING" >> "$GITHUB_OUTPUT"
           git add data
           if git diff --cached --quiet; then
             echo "새 회차 없음"
@@ -75,6 +97,7 @@ jobs:
           git commit -m "로또 결과 업데이트: ${LATEST}회까지"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "latest=$LATEST" >> "$GITHUB_OUTPUT"
 
       # 새 회차가 있거나 수동 실행일 때만 Pages 배포용 파일을 올림
       - if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
@@ -102,3 +125,88 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # 1.10 알림 작업: 배포가 끝나면 나의 복권 함수 ②에 푸시를 요청한다(같은 회차 중복은 함수가 막음).
+  notify:
+    needs: [update, deploy]
+    if: always() && needs.deploy.result == 'success' && needs.update.outputs.latest != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 결과 알림 요청
+        env:
+          NOTIFY_URL: ${{ secrets.NOTIFY_URL }}
+          NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
+          ROUND: ${{ needs.update.outputs.latest }}
+        run: |
+          curl -fsS --max-time 20 --retry 2 -X POST "$NOTIFY_URL" \
+            -H "Authorization: Bearer $NOTIFY_SECRET" \
+            -H "Content-Type: application/json" \
+            -d "{\"type\":\"lotto\",\"round\":$ROUND}"
+
+  # B안: 함수가 시작시킨 실행에서 번호만 받고 멈췄으면, 알림 뒤에 당첨금 집계가 끝날 때까지
+  # 같은 attempt_times의 남은 시각으로 확인해 다시 저장·배포한다(알림 없음).
+  tally:
+    needs: [update, notify]
+    if: always() && needs.update.outputs.pending == 'true' && github.event.inputs.attempt_times != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}   # update 작업이 방금 올린 커밋까지 받는다
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: 당첨금 집계 기다리기
+        env:
+          LOTTO_API_URL: ${{ vars.LOTTO_API_URL || 'https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd={round}' }}
+          LOTTO_API_ALL_URL: ${{ vars.LOTTO_API_ALL_URL }}
+          INPUT_TIMES: ${{ github.event.inputs.attempt_times }}
+          INPUT_FAIL: ${{ github.event.inputs.fail_if_missing }}
+        run: |
+          EXTRA=""
+          [ "$INPUT_FAIL" = "true" ] && EXTRA="--fail-if-missing"
+          python scripts/fetch_lotto.py --out data --attempt-times "$INPUT_TIMES" --retries 1 $EXTRA
+
+      - name: 변경 사항 커밋
+        id: commit
+        if: always()
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          LATEST=$(python -c "import json;print(json.load(open('data/latest.json'))['latestRound'])")
+          git commit -m "로또 당첨금 집계 반영: ${LATEST}회"
+          git pull --rebase
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - if: always() && steps.commit.outputs.changed == 'true'
+        uses: actions/configure-pages@v5
+      - if: always() && steps.commit.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: data
+          name: github-pages-tally   # 같은 실행의 첫 배포 파일과 이름이 겹치지 않게
+
+  deploy_tally:
+    needs: tally
+    if: always() && needs.tally.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-tally

@@ -185,6 +185,32 @@ def write_feed(out, have, changed):
         }, compact=True)
 
 
+def parse_attempt_times(text, now_kst):
+    """'HH:MM', 'HH:MM:SS', 'HH:MM-HH:MM/초'(그 사이를 초 간격으로)를 쉼표로 이은 값을
+    오늘(KST) 시각 목록으로 바꾼다. 24시 이상은 다음 날."""
+    def at(t):
+        parts = [int(v) for v in t.split(":")] + [0]
+        h, m, sec = parts[0], parts[1], parts[2]
+        day = now_kst.date() + dt.timedelta(days=h // 24)
+        return dt.datetime.combine(day, dt.time(h % 24, m, sec), KST)
+
+    times = []
+    for item in (x.strip() for x in text.split(",")):
+        if not item:
+            continue
+        if "-" in item:
+            span, _, step = item.partition("/")
+            start, end = (at(v.strip()) for v in span.split("-"))
+            step = dt.timedelta(seconds=int(step or 60))
+            t = start
+            while t <= end:
+                times.append(t)
+                t += step
+        else:
+            times.append(at(item))
+    return sorted(set(times))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out", default="data/pension720", help="출력 폴더 (기본: data/pension720)")
@@ -194,7 +220,7 @@ def main():
     ap.add_argument("--fail-if-missing", action="store_true",
                     help="끝났을 때 최신 회차를 못 받았으면 실패로 끝냄")
     ap.add_argument("--attempt-times", default="",
-                    help="최신 회차가 없으면 이 한국 시각들에 다시 시도 (예: 19:20,19:40). "
+                    help="최신 회차가 없으면 이 한국 시각들에 다시 시도 (예: 19:20,19:40:30 또는 19:04-19:30/15). "
                          "이미 지난 시각은 건너뜀. 빈 값이면 한 번만 시도")
     args = ap.parse_args()
 
@@ -205,13 +231,7 @@ def main():
     print(f"저장된 회차 {len(have)}개, 목표 {target}회")
 
     now_kst = dt.datetime.now(KST)
-    times = []
-    for t in (x.strip() for x in args.attempt_times.split(",")):
-        if t:
-            h, m = (int(v) for v in t.split(":")[:2])
-            when = dt.datetime.combine(now_kst.date(), dt.time(h, m), KST)
-            if when > now_kst:
-                times.append(when)
+    times = [t for t in parse_attempt_times(args.attempt_times, now_kst) if t > now_kst]
 
     plan = [None] + times  # None = 지금 바로
     changed, error = [], None
