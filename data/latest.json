@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T20:44:44+09:00",
+  "updatedAt": "2026-12-12T20:49:00+09:00",
   "latestRound": 1254,
   "result": {
     "round": 1254,
@@ -17,35 +17,35 @@
     "prizes": [
       {
         "rank": 1,
-        "winners": 0,
-        "amountPerWinner": 0,
-        "totalAmount": 0
+        "winners": 20,
+        "amountPerWinner": 1465062394,
+        "totalAmount": 29301247880
       },
       {
         "rank": 2,
-        "winners": 0,
-        "amountPerWinner": 0,
-        "totalAmount": 0
+        "winners": 74,
+        "amountPerWinner": 65993802,
+        "totalAmount": 4883541348
       },
       {
         "rank": 3,
-        "winners": 0,
-        "amountPerWinner": 0,
-        "totalAmount": 0
+        "winners": 3058,
+        "amountPerWinner": 1596973,
+        "totalAmount": 4883543434
       },
       {
         "rank": 4,
-        "winners": 0,
-        "amountPerWinner": 0,
-        "totalAmount": 0
+        "winners": 148633,
+        "amountPerWinner": 50000,
+        "totalAmount": 7431650000
       },
       {
         "rank": 5,
-        "winners": 0,
-        "amountPerWinner": 0,
-        "totalAmount": 0
+        "winners": 2515062,
+        "amountPerWinner": 5000,
+        "totalAmount": 12575310000
       }
     ],
-    "totalSales": 0
+    "totalSales": 118150581000
   }
 }
