@@ -1,51 +1,51 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:48:58+09:00",
-  "latestRound": 1253,
+  "updatedAt": "2026-12-12T20:44:44+09:00",
+  "latestRound": 1254,
   "result": {
-    "round": 1253,
-    "drawDate": "2026-12-05",
+    "round": 1254,
+    "drawDate": "2026-12-12",
     "numbers": [
-      6,
-      12,
-      16,
-      20,
-      32,
-      41
+      24,
+      33,
+      36,
+      39,
+      41,
+      43
     ],
-    "bonus": 18,
+    "bonus": 23,
     "prizes": [
       {
         "rank": 1,
-        "winners": 16,
-        "amountPerWinner": 1681434985,
-        "totalAmount": 26902959760
+        "winners": 0,
+        "amountPerWinner": 0,
+        "totalAmount": 0
       },
       {
         "rank": 2,
-        "winners": 89,
-        "amountPerWinner": 50380075,
-        "totalAmount": 4483826675
+        "winners": 0,
+        "amountPerWinner": 0,
+        "totalAmount": 0
       },
       {
         "rank": 3,
-        "winners": 3799,
-        "amountPerWinner": 1180265,
-        "totalAmount": 4483826735
+        "winners": 0,
+        "amountPerWinner": 0,
+        "totalAmount": 0
       },
       {
         "rank": 4,
-        "winners": 167446,
-        "amountPerWinner": 50000,
-        "totalAmount": 8372300000
+        "winners": 0,
+        "amountPerWinner": 0,
+        "totalAmount": 0
       },
       {
         "rank": 5,
-        "winners": 2664568,
-        "amountPerWinner": 5000,
-        "totalAmount": 13322840000
+        "winners": 0,
+        "amountPerWinner": 0,
+        "totalAmount": 0
       }
     ],
-    "totalSales": 115131506000
+    "totalSales": 0
   }
 }
