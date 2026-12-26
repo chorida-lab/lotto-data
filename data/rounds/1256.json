@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "round": 1256,
+  "drawDate": "2026-12-26",
+  "numbers": [
+    9,
+    10,
+    15,
+    21,
+    23,
+    40
+  ],
+  "bonus": 28,
+  "prizes": [
+    {
+      "rank": 1,
+      "winners": 0,
+      "amountPerWinner": 0,
+      "totalAmount": 0
+    },
+    {
+      "rank": 2,
+      "winners": 0,
+      "amountPerWinner": 0,
+      "totalAmount": 0
+    },
+    {
+      "rank": 3,
+      "winners": 0,
+      "amountPerWinner": 0,
+      "totalAmount": 0
+    },
+    {
+      "rank": 4,
+      "winners": 0,
+      "amountPerWinner": 0,
+      "totalAmount": 0
+    },
+    {
+      "rank": 5,
+      "winners": 0,
+      "amountPerWinner": 0,
+      "totalAmount": 0
+    }
+  ],
+  "totalSales": 0
+}
